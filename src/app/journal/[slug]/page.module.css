@@ -409,3 +409,31 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Images inside article markdown — e.g. an author portrait in the
+   About the Author section. */
+.articleBody img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: var(--space-md) auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/* Portrait-oriented images shouldn't dominate the column. */
+.articleBody img[src*="/authors/"] {
+  max-width: 320px;
+}
+
+.articleBody a {
+  color: var(--color-accent-rose);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+}
+
+.articleBody a:hover {
+  color: var(--color-primary-navy);
+}

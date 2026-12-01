@@ -33,16 +33,23 @@ export async function generateMetadata({ params }: Props) {
     };
   }
 
+  // seoTitle / seoDescription existed on the interface but were never read,
+  // so a hand-written meta title had no effect. Fall back to the article's
+  // own title and excerpt when they are not set.
+  const metaTitle = article.seoTitle ?? `${article.title} | Bookstagram Club Journal`;
+  const metaDescription = article.seoDescription ?? article.excerpt;
+
   return {
     alternates: { canonical: `/journal/${slug}` },
-    title: { absolute: `${article.title} | Bookstagram Club Journal` },
-    description: article.excerpt,
+    title: { absolute: metaTitle },
+    description: metaDescription,
     openGraph: {
       title: article.title,
-      description: article.excerpt,
+      description: metaDescription,
       images: [{ url: article.coverImage }],
       type: "article",
       publishedTime: article.publishedAt,
+      modifiedTime: article.updatedAt ?? article.publishedAt,
       authors: [article.authorName],
     },
   };
@@ -178,7 +185,26 @@ export default async function JournalArticlePage({ params }: Props) {
       <div className={`container ${styles.contentContainer}`}>
         <FadeIn direction="up">
           <div className={styles.articleBody}>
-            <ReactMarkdown>{article.content}</ReactMarkdown>
+            <ReactMarkdown
+              components={{
+                // Retailer and author links should not navigate the reader
+                // away from the article.
+                a: ({ href, children, ...props }) => {
+                  const external = typeof href === "string" && href.startsWith("http");
+                  return (
+                    <a
+                      href={href}
+                      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                      {...props}
+                    >
+                      {children}
+                    </a>
+                  );
+                },
+              }}
+            >
+              {article.content}
+            </ReactMarkdown>
           </div>
 
           {/* Tags */}
