@@ -205,7 +205,7 @@ Beyond the Rumors: The Journey from Innocence to Wisdom is available in eBook, p
 
 > "Because beyond every rumor lies a truth. Beyond every scar lies strength. And beyond every ending lies the possibility of a beautiful new beginning."
     `,
-    coverImage: "/images/books/beyond-the-rumors.webp",
+    coverImage: "/images/books/beyond-the-rumors-banner.webp",
     category: "new-releases",
     tags: ["New Releases", "Contemporary Fiction", "Author Spotlight", "Beyond the Rumors"],
     authorName: "Bookstagram Club Editorial",
