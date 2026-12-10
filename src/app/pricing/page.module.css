@@ -109,7 +109,23 @@
   margin-bottom: var(--space-xs);
 }
 
-.price span {
+.price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.currency {
+  font-family: var(--font-body);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-primary-navy);
+  align-self: flex-start;
+  margin-top: 0.45rem;
+}
+
+.term {
   font-size: 1.2rem;
   color: var(--color-text-muted);
   font-family: var(--font-body);

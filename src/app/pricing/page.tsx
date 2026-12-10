@@ -89,7 +89,7 @@ export default function PricingPage() {
           <FadeIn direction="up" delay={0.1} className={styles.pricingCard}>
             <div className={styles.cardHeader}>
               <h3>Spotlight</h3>
-              <p className={styles.price}>$329<span> one-time</span></p>
+              <p className={styles.price}><span className={styles.currency}>$</span>329<span className={styles.term}>one-time</span></p>
               <p className={styles.description}>A focused promotional push for a single book — ideal for a book already published that deserves more visibility.</p>
             </div>
             <ul className={styles.featureList}>
@@ -109,7 +109,7 @@ export default function PricingPage() {
             <div className={styles.badge}>Most Popular</div>
             <div className={styles.cardHeader}>
               <h3>Signature Launch</h3>
-              <p className={styles.price}>$649<span> one-time</span></p>
+              <p className={styles.price}><span className={styles.currency}>$</span>649<span className={styles.term}>one-time</span></p>
               <p className={styles.description}>Our complete launch campaign, running across pre-launch, release week, and the period after.</p>
             </div>
             <ul className={styles.featureList}>
@@ -129,7 +129,7 @@ export default function PricingPage() {
           <FadeIn direction="up" delay={0.3} className={styles.pricingCard}>
             <div className={styles.cardHeader}>
               <h3>Author Brand</h3>
-              <p className={styles.price}>$1,199<span> one-time</span></p>
+              <p className={styles.price}><span className={styles.currency}>$</span>1,199<span className={styles.term}>one-time</span></p>
               <p className={styles.description}>For authors building a long-term presence, not just promoting one title.</p>
             </div>
             <ul className={styles.featureList}>
