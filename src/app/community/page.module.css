@@ -331,3 +331,24 @@
     height: 180px;
   }
 }
+
+.textContent dl {
+  margin-top: var(--space-sm);
+}
+
+.textContent dt {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary-navy);
+  margin-top: var(--space-md);
+  margin-bottom: 6px;
+}
+
+.textContent dd {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-text-body);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--glass-border);
+}

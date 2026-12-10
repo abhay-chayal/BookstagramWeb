@@ -13,9 +13,68 @@ export const metadata = {
     "Join the Bookstagram community — over 10,000 readers, reviewers and book influencers sharing honest reviews, advance reader copies and genuine literary conversation.",
 };
 
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the Bookstagram community?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bookstagram is the book community on Instagram: readers, reviewers and authors who post about what they are reading. It has no central organisation and no membership. It runs on hashtags, shared photography conventions and genre-specific reading habits, and it is one of the few places online where readers actively seek out books they have never heard of."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I join the Bookstagram community?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You start posting about books and talking to people who post about the same books. There is nothing to sign up for. The accounts that grow are the ones that behave like readers rather than advertisers, which means commenting, recommending other people's books, and being specific about what you liked and did not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a big following to be part of it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Reviewer accounts with a few hundred engaged followers routinely influence what their readers buy more than accounts with tens of thousands of passive ones. For authors, campaigns work through other people's audiences anyway, so your own follower count is rarely the limiting factor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the community expect from authors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Participation rather than broadcasting. Authors who read, review and engage with other people's books are treated very differently from accounts that appear only when they have something to sell. The community is unusually quick to notice the difference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is an ARC, and how does it work here?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An ARC is an Advance Reader Copy — a finished but unreleased version of a book sent to readers before publication, in the hope they review it near release day. Reviewers read it in their own time and post honestly. No reviewer is asked to promise a rating, and we would not work with anyone who did."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which genres are most active on Bookstagram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Romance, fantasy, romantasy, thriller and young adult have the largest and most active reader bases. Literary fiction, memoir and non-fiction have smaller but real communities. A campaign that ignores which segment a book belongs to reaches people, but not the right ones."
+      }
+    }
+  ]
+};
+
 export default function CommunityPage() {
   return (
     <div className={styles.page}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       {/* Header */}
       <header className={styles.header}>
         <div className={`container ${styles.headerContainer}`}>
@@ -90,6 +149,57 @@ export default function CommunityPage() {
       </section>
 
       {/* The ARC Reviewer Journey */}
+      {/* Depth for the "bookstagram community" query. */}
+      <section className={styles.introSection}>
+        <div className="container">
+          <div className={styles.textContent}>
+            <h2>What the Bookstagram Community Actually Is</h2>
+            <p>
+              Bookstagram is not a platform, a company or a club you can join. It is the
+              very large number of people who use Instagram primarily to talk about books,
+              and who over the years have built their own conventions for doing it:
+              recognizable photography styles, shared hashtags, and reading habits that
+              cluster tightly by genre.
+            </p>
+            <p>
+              That informality is the point. There is no gatekeeper, which means a debut
+              novelist and a twenty-year veteran reach readers the same way — by being
+              worth talking about. It also means the community reacts badly to being
+              treated as an advertising channel, because it was never built as one.
+            </p>
+
+            <h2>Why Readers Trust It More Than Advertising</h2>
+            <p>
+              A reader scrolling past an advertisement knows someone paid to put it there.
+              A reader seeing a book in the hands of someone whose taste they have followed
+              for two years is getting a recommendation. Those are different events, and
+              they convert differently.
+            </p>
+            <p>
+              This is why reviews matter more than reach here, and why we treat
+              credibility as the first problem to solve rather than the last. A book with
+              honest reader reactions behind it gives a stranger enough to take a chance
+              on. A book without them is asking for blind trust.
+            </p>
+
+            <h2>Readers, Reviewers and Authors</h2>
+            <p>
+              The community holds three overlapping groups, and most people are more than
+              one of them. <strong>Readers</strong> are here to find their next book.{" "}
+              <strong>Reviewers</strong> read early and post honestly, often specializing
+              tightly by genre. <strong>Authors</strong> are readers too, and the ones who
+              do best are visibly part of the community rather than visiting it.
+            </p>
+            <p>
+              Our reviewer circle sits in the middle of that. We match books to readers who
+              already read in the genre, because a thriller reader reviewing a thriller
+              tells other thriller readers something useful, and a reluctant reader
+              reviewing outside their taste tells them nothing.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className={styles.arcSection}>
         <div className="container">
           <div className={styles.sectionHeader}>
@@ -191,6 +301,30 @@ export default function CommunityPage() {
               </div>
             </div>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* Question-shaped headings with direct answers: the format featured
+          snippets and AI answer engines quote from. */}
+      <section className={styles.introSection}>
+        <div className="container">
+          <div className={styles.textContent}>
+            <h2>Bookstagram Community: Common Questions</h2>
+            <dl>
+              <dt>What is the Bookstagram community?</dt>
+              <dd>Bookstagram is the book community on Instagram: readers, reviewers and authors who post about what they are reading. It has no central organisation and no membership. It runs on hashtags, shared photography conventions and genre-specific reading habits, and it is one of the few places online where readers actively seek out books they have never heard of.</dd>
+              <dt>How do I join the Bookstagram community?</dt>
+              <dd>You start posting about books and talking to people who post about the same books. There is nothing to sign up for. The accounts that grow are the ones that behave like readers rather than advertisers, which means commenting, recommending other people&rsquo;s books, and being specific about what you liked and did not.</dd>
+              <dt>Do I need a big following to be part of it?</dt>
+              <dd>No. Reviewer accounts with a few hundred engaged followers routinely influence what their readers buy more than accounts with tens of thousands of passive ones. For authors, campaigns work through other people&rsquo;s audiences anyway, so your own follower count is rarely the limiting factor.</dd>
+              <dt>What does the community expect from authors?</dt>
+              <dd>Participation rather than broadcasting. Authors who read, review and engage with other people&rsquo;s books are treated very differently from accounts that appear only when they have something to sell. The community is unusually quick to notice the difference.</dd>
+              <dt>What is an ARC, and how does it work here?</dt>
+              <dd>An ARC is an Advance Reader Copy — a finished but unreleased version of a book sent to readers before publication, in the hope they review it near release day. Reviewers read it in their own time and post honestly. No reviewer is asked to promise a rating, and we would not work with anyone who did.</dd>
+              <dt>Which genres are most active on Bookstagram?</dt>
+              <dd>Romance, fantasy, romantasy, thriller and young adult have the largest and most active reader bases. Literary fiction, memoir and non-fiction have smaller but real communities. A campaign that ignores which segment a book belongs to reaches people, but not the right ones.</dd>
+            </dl>
+          </div>
         </div>
       </section>
     </div>
