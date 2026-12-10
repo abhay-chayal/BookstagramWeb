@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import styles from "./page.module.css";
 import { getSolutionById, getAllSolutions } from "@/data/solutions";
+import { getSolutionSeo } from "@/data/solutionSeo";
 import { absoluteUrl, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import StaggeredText from "@/components/StaggeredText";
@@ -28,15 +29,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: "Service Not Found" };
   }
 
+  const seo = getSolutionSeo(solution.id);
+  const title = seo?.headline ?? solution.name;
   const description =
-    solution.purpose.length > 155 ? `${solution.purpose.slice(0, 152).trimEnd()}...` : solution.purpose;
+    seo?.description ??
+    (solution.purpose.length > 155 ? `${solution.purpose.slice(0, 152).trimEnd()}...` : solution.purpose);
 
   return {
-    title: solution.name,
+    title,
     description,
     alternates: { canonical: `/solutions/${solution.id}` },
     openGraph: {
-      title: `${solution.name} | ${SITE_NAME}`,
+      title: `${title} | ${SITE_NAME}`,
       description,
       url: absoluteUrl(`/solutions/${solution.id}`),
       type: "article",
@@ -57,10 +61,26 @@ export default async function ServicePage({ params }: PageProps) {
     notFound();
   }
 
+  const seo = getSolutionSeo(solution.id);
+  const headline = seo?.headline ?? solution.name;
+  const faqs = seo?.faqs ?? [];
+
+  const faqJsonLd = faqs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
+
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: solution.name,
+    name: headline,
     serviceType: solution.categoryTitle,
     description: solution.purpose,
     url: absoluteUrl(`/solutions/${solution.id}`),
@@ -96,6 +116,12 @@ export default async function ServicePage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <header className={styles.header}>
         <div className="container">
           <Breadcrumbs
@@ -107,7 +133,7 @@ export default async function ServicePage({ params }: PageProps) {
           <FadeIn direction="up">
             <span className={styles.categoryTag}>{solution.categoryTitle}</span>
           </FadeIn>
-          <StaggeredText text={solution.name} as="h1" className={styles.title} />
+          <StaggeredText text={headline} as="h1" className={styles.title} />
           <FadeIn delay={0.2} direction="up">
             <p className={styles.purpose}>{solution.purpose}</p>
           </FadeIn>
@@ -149,6 +175,21 @@ export default async function ServicePage({ params }: PageProps) {
                   <p className={styles.text}>{solution.integration}</p>
                 </div>
               </FadeIn>
+
+              {faqs.length > 0 && (
+                <>
+                  <div className={styles.spacer}></div>
+                  <FadeIn direction="up">
+                    <h2 className={styles.sectionTitle}>Common Questions</h2>
+                    {faqs.map((f) => (
+                      <div key={f.q} className={styles.cardBlock}>
+                        <h3 className={styles.faqQuestion}>{f.q}</h3>
+                        <p className={styles.text}>{f.a}</p>
+                      </div>
+                    ))}
+                  </FadeIn>
+                </>
+              )}
             </div>
             
             <aside className={styles.sidebar}>
