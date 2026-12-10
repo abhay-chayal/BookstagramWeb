@@ -14,7 +14,7 @@ function ContactFormContent() {
 
   // Deep links such as /contact?plan=launch preselect the enquiry type.
   // Derived at init rather than synced from an effect.
-  const PLANS = ["launch", "brand", "promotion", "editorial", "review", "website", "tech"];
+  const PLANS = ["launch", "brand", "promotion", "editorial", "review", "website", "tech", "ads"];
   const initialInterest = planParam && PLANS.includes(planParam) ? planParam : "launch";
 
   const [name, setName] = useState("");
@@ -185,6 +185,7 @@ function ContactFormContent() {
               <option value="launch">Signature Launch Campaign ($649)</option>
               <option value="promotion">Spotlight Promotion Package ($329)</option>
               <option value="brand">Author Brand &amp; Website Ecosystem ($1,199)</option>
+              <option value="ads">Facebook &amp; Instagram Ads (from $179)</option>
               <option value="review">Book Review &amp; Editorial Feature</option>
               <option value="editorial">Editorial &amp; Manuscript Support</option>
               <option value="website">Standalone Custom Author Website</option>

@@ -131,6 +131,32 @@ export const solutions: Solution[] = [
     integration: "Trailers are a powerful anchor for Instagram Promotion and Website Book Promotion, increasing time-on-page and conversion rates."
   },
   {
+    id: "meta-ads",
+    category: "engagement",
+    categoryTitle: "Drive Deep Engagement",
+    name: "Facebook & Instagram Ads",
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+    purpose: "Ready-to-run ad creative for your book on Facebook and Instagram, and, for series and launches, a one-time campaign set up and tested on your own ad account.",
+    problemSolved: "Paid ads put a book in front of readers who have never heard of the author, but most authors don't have the time to make ad videos, write ad copy and choose audiences. We do that part, and you keep everything.",
+    deliverables: [
+      {
+        category: "Ad Creative Pack",
+        items: ["3 to 5 ad videos and images", "Sized for Reels, Stories and Feed (9:16, 4:5, 1:1)", "3 versions of ad copy", "2 to 3 suggested reader audiences"]
+      },
+      {
+        category: "Launch Campaign Setup (series & launches)",
+        items: ["One campaign on your own Meta ad account", "14 days of monitoring and adjustments", "A short report: spend, reach, clicks and best ad", "Your ad budget is paid by you, straight to Meta"]
+      }
+    ],
+    workflow: [
+      { id: "w1", stepNumber: 1, title: "Brief", description: "We learn your book, its readers and the comparable authors they already love." },
+      { id: "w2", stepNumber: 2, title: "Create", description: "We make the ad videos, images and copy in every format Meta needs." },
+      { id: "w3", stepNumber: 3, title: "Launch", description: "For a Launch Campaign Setup, we build the campaign on your account with your budget." },
+      { id: "w4", stepNumber: 4, title: "Report", description: "After 14 days we send an honest report on what the ads did and which one worked best." }
+    ],
+    integration: "Built from the same work as our Cinematic Trailers and Promotional Graphics. We don't run monthly ad management or promise sales: ad results for books vary widely, so we focus on the creative and an honest test."
+  },
+  {
     id: "author-website",
     category: "brand-building",
     categoryTitle: "Build Long-Term Value",

@@ -14,20 +14,21 @@ export default function SolutionsPage() {
   const solutions = getAllSolutions();
 
   // Asymmetrical bento layout across a 12-column grid.
-  // Each row sums to 12: 8+4, 4+4+4, 6+6, 4+4+4, 12.
+  // Each row sums to 12: 8+4, 4+4+4, 6+6, 4+4+4, 4+8.
   const getSpanClass = (index: number) => {
     switch (index) {
       case 0: return styles.span8; // Book Reviews (large featured)
       case 1: return styles.span4; // Instagram Promotion
       case 2: return styles.span4; // Promotional Graphics
       case 3: return styles.span4; // Cinematic Trailers
-      case 4: return styles.span4; // Author Website
-      case 5: return styles.span6; // Website Promotion
-      case 6: return styles.span6; // Newsletter Promotion
-      case 7: return styles.span4; // Editorial & Manuscript Support
-      case 8: return styles.span4; // Full-Lifecycle Launch Strategy
-      case 9: return styles.span4; // AI & Tech Solutions
-      case 10: return styles.span12; // Author Features (full width)
+      case 4: return styles.span4; // Facebook & Instagram Ads
+      case 5: return styles.span6; // Author Website
+      case 6: return styles.span6; // Website Promotion
+      case 7: return styles.span4; // Newsletter Promotion
+      case 8: return styles.span4; // Editorial & Manuscript Support
+      case 9: return styles.span4; // Full-Lifecycle Launch Strategy
+      case 10: return styles.span4; // AI & Tech Solutions
+      case 11: return styles.span8; // Author Features
       default: return styles.span4;
     }
   };

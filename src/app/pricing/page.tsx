@@ -145,7 +145,51 @@ export default function PricingPage() {
             </div>
           </FadeIn>
         </div>
-        
+
+        <div className="container">
+          <FadeIn direction="up">
+            <div className={styles.addonsHeader}>
+              <h2>Add-ons: Facebook &amp; Instagram Ads</h2>
+              <p>Add to any package, or book on their own. You keep every ad, and your ad budget always goes straight from you to Meta.</p>
+            </div>
+          </FadeIn>
+          <div className={styles.addonsGrid}>
+            <FadeIn direction="up" delay={0.1} className={styles.pricingCard}>
+              <div className={styles.cardHeader}>
+                <h3>Ad Creative Pack</h3>
+                <p className={styles.price}><span className={styles.currency}>$</span>179<span className={styles.term}>one-time</span></p>
+                <p className={styles.description}>$129 when added to any package. Ready-to-run ads you can use on your own account, or hand to anyone you choose.</p>
+              </div>
+              <ul className={styles.featureList}>
+                <li>3 to 5 ad videos and images</li>
+                <li>Sized for Reels, Stories &amp; Feed</li>
+                <li>3 versions of ad copy</li>
+                <li>2 to 3 suggested reader audiences</li>
+              </ul>
+              <div className={styles.cardFooter}>
+                <Button href="/contact?plan=ads" variant="outline" className={styles.fullWidthBtn}>Get Started</Button>
+              </div>
+            </FadeIn>
+
+            <FadeIn direction="up" delay={0.2} className={styles.pricingCard}>
+              <div className={styles.cardHeader}>
+                <h3>Launch Campaign Setup</h3>
+                <p className={styles.price}><span className={styles.currency}>$</span>179<span className={styles.term}>+ ad budget</span></p>
+                <p className={styles.description}>For series authors and launches or price promotions. Requires the Ad Creative Pack and a minimum $150 ad budget, paid by you to Meta.</p>
+              </div>
+              <ul className={styles.featureList}>
+                <li>One campaign on your own Meta ad account</li>
+                <li>14 days of monitoring &amp; adjustments</li>
+                <li>A short report: spend, reach, clicks &amp; best ad</li>
+                <li>One-time, with no monthly commitment</li>
+              </ul>
+              <div className={styles.cardFooter}>
+                <Button href="/contact?plan=ads" variant="outline" className={styles.fullWidthBtn}>Get Started</Button>
+              </div>
+            </FadeIn>
+          </div>
+        </div>
+
         <div className="container">
           <FadeIn direction="up" delay={0.4}>
             <div className={styles.customQuote}>
