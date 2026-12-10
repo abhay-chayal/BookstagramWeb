@@ -2,12 +2,14 @@ import Image from "next/image";
 import Button from "@/components/Button";
 import FadeIn from "@/components/FadeIn";
 import StaggeredText from "@/components/StaggeredText";
+import LiveWork from "@/components/LiveWork";
+import Testimonials from "@/components/Testimonials";
 import styles from "./page.module.css";
 
 export const metadata = {
   alternates: { canonical: "/portfolio" },
-  title: "Author Case Studies & Portfolio",
-  description: "Books we have worked on, the campaigns we built around them, and the editorial reviews we published.",
+  title: "Our Work & Author Case Studies",
+  description: "Author websites we have built, editorial features we have published, and the campaigns behind them — all of it live and open to inspect."
 };
 
 interface CaseStudy {
@@ -73,7 +75,7 @@ const CASE_STUDIES: CaseStudy[] = [
     campaignType: "Spotlight Campaign",
     stage: "Published \u2014 focused visibility push",
     image: "/images/books/space-travellers-lover.webp",
-    reviewSlug: "space-travellers",
+    reviewSlug: "space-travellers-lover",
     challenge:
       "Bridging two reading fandoms \u2014 space opera readers and romance readers \u2014 without writing copy that alienates either one.",
     strategy:
@@ -123,6 +125,8 @@ export default function PortfolioPage() {
       </header>
 
       {/* Aggregate Impact Stats */}
+      <LiveWork />
+
       <section className={styles.statsBar}>
         <div className={`container ${styles.statsGrid}`}>
           <div className={styles.statItem}>
@@ -238,6 +242,10 @@ export default function PortfolioPage() {
           </FadeIn>
         </div>
       </section>
+
+      {/* Renders nothing until real, permissioned quotes exist in
+          src/data/testimonials.ts. */}
+      <Testimonials />
     </div>
   );
 }
