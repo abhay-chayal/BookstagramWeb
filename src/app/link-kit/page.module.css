@@ -1,0 +1,84 @@
+.main {
+  padding: 120px 0 var(--space-2xl);
+  background-color: var(--color-bg-base);
+}
+
+.header {
+  max-width: 62ch;
+  margin-bottom: var(--space-lg);
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-accent-rose);
+  margin-bottom: var(--space-xs);
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--color-primary-navy);
+  margin-bottom: var(--space-sm);
+}
+
+.standfirst {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-text-body);
+}
+
+.section {
+  max-width: 70ch;
+  margin-bottom: var(--space-lg);
+}
+
+.section h2 {
+  font-size: 1.15rem;
+  color: var(--color-primary-navy);
+  margin-bottom: 6px;
+}
+
+.snippet {
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.note {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.code {
+  background: var(--color-primary-navy);
+  color: #e2e8f0;
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  /* Long URLs shouldn't force the page to scroll sideways on a phone. */
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.asks {
+  padding-left: 1.2rem;
+}
+
+.asks li {
+  line-height: 1.75;
+  color: var(--color-text-body);
+  margin-bottom: var(--space-xs);
+}
+
+.asks code {
+  background: var(--color-bg-alt);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
