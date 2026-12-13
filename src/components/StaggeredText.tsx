@@ -1,74 +1,47 @@
-"use client";
-
-import { motion, Variants } from "framer-motion";
 import { ElementType, Fragment } from "react";
+import styles from "./StaggeredText.module.css";
 
 interface StaggeredTextProps {
   text: string;
   className?: string;
   as?: ElementType;
+  /** Kept for call-site compatibility; the CSS animation runs once anyway. */
   once?: boolean;
 }
 
+/**
+ * Heading that reveals word by word.
+ *
+ * This was a framer-motion client component, which meant the animation
+ * library shipped on every page carrying a heading, and the heading text only
+ * rendered after JS executed. It is now a server component animating in CSS:
+ * no JavaScript, and the words are in the HTML for crawlers immediately.
+ *
+ * The space between words is a real text node, not a margin — with margin-only
+ * spacing the heading reads as "WhatWeDo" to search engines and on copy-paste.
+ */
 export default function StaggeredText({
   text,
   className = "",
   as: Wrapper = "h1",
-  once = true,
 }: StaggeredTextProps) {
-  const textArray = text.split(" ");
-
-  const container: Variants = {
-    hidden: { opacity: 0 },
-    visible: (i = 1) => ({
-      opacity: 1,
-      transition: { staggerChildren: 0.12, delayChildren: 0.04 * i },
-    }),
-  };
-
-  const child: Variants = {
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        type: "spring",
-        damping: 12,
-        stiffness: 100,
-      },
-    },
-    hidden: {
-      opacity: 0,
-      y: 20,
-      transition: {
-        type: "spring",
-        damping: 12,
-        stiffness: 100,
-      },
-    },
-  };
+  const words = text.split(" ");
 
   return (
-    <Wrapper className={className} aria-label={text}>
-      <motion.span
-        aria-hidden="true"
-        style={{ display: "inline-block", overflow: "hidden" }}
-        variants={container}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once, margin: "-10%" }}
-      >
-        {textArray.map((word, index) => (
-          // The space is a real text node, not a margin: with margin-only
-          // spacing the rendered heading reads as "WhatWeDo" to search
-          // engines and to anyone copying the text.
+    <Wrapper className={className}>
+      <span className={styles.wrap}>
+        {words.map((word, index) => (
           <Fragment key={index}>
-            <motion.span style={{ display: "inline-block" }} variants={child}>
+            <span
+              className={styles.word}
+              style={{ animationDelay: `${0.04 + index * 0.08}s` }}
+            >
               {word}
-            </motion.span>
-            {index < textArray.length - 1 ? " " : null}
+            </span>
+            {index < words.length - 1 ? " " : null}
           </Fragment>
         ))}
-      </motion.span>
+      </span>
     </Wrapper>
   );
 }

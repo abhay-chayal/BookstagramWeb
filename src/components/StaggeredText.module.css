@@ -1,0 +1,32 @@
+/* Word-by-word reveal in pure CSS.
+   This replaced a framer-motion implementation, which meant the component had
+   to be a client component and the heading text only appeared once JS ran.
+   Now it is server-rendered and animates on load. */
+
+.wrap {
+  display: inline-block;
+}
+
+.word {
+  display: inline-block;
+  /* `both` holds the from-state during the delay, so words appear in sequence
+     rather than all at once. */
+  animation: wordRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes wordRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    animation: none;
+  }
+}

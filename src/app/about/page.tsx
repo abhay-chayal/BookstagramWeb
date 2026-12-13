@@ -1,11 +1,18 @@
 import styles from "./page.module.css";
+import dynamic from "next/dynamic";
+
+// These two use scroll-linked animation and are the only remaining
+// framer-motion consumers. Loading them dynamically keeps the library
+// off every other page in the site.
+const BehindEveryBook = dynamic(() => import("@/components/BehindEveryBook"));
+const OurVisionScroll = dynamic(() => import("@/components/OurVisionScroll"));
 import FadeIn from "@/components/FadeIn";
 import StaggeredText from "@/components/StaggeredText";
 import Button from "@/components/Button";
 import Link from "next/link";
 import Image from "next/image";
-import BehindEveryBook from "@/components/BehindEveryBook";
-import OurVisionScroll from "@/components/OurVisionScroll";
+
+
 
 export const metadata = {
   alternates: { canonical: "/about" },

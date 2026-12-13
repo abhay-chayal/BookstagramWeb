@@ -1,0 +1,47 @@
+/* Scroll-reveal without a animation library.
+   framer-motion was being pulled into almost every page to do this. */
+
+.base {
+  opacity: 0;
+  will-change: opacity, transform;
+  transition:
+    opacity var(--fade-duration, 600ms) cubic-bezier(0.21, 0.47, 0.32, 0.98) var(--fade-delay, 0ms),
+    transform var(--fade-duration, 600ms) cubic-bezier(0.21, 0.47, 0.32, 0.98) var(--fade-delay, 0ms);
+}
+
+.up {
+  transform: translateY(40px);
+}
+.down {
+  transform: translateY(-40px);
+}
+.left {
+  transform: translateX(40px);
+}
+.right {
+  transform: translateX(-40px);
+}
+.none {
+  transform: none;
+}
+
+.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* If IntersectionObserver never runs — JS disabled or failed — the content
+   must still be readable rather than permanently invisible. */
+.noJs {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .base {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

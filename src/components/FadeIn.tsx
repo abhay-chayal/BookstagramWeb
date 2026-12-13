@@ -1,7 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ReactNode } from "react";
+import { ReactNode, useEffect, useRef, useState } from "react";
+import styles from "./FadeIn.module.css";
 
 interface FadeInProps {
   children: ReactNode;
@@ -11,6 +11,16 @@ interface FadeInProps {
   className?: string;
 }
 
+/**
+ * Scroll-reveal wrapper.
+ *
+ * Previously this used framer-motion, which meant a ~100KB animation library
+ * shipped on nearly every page to fade elements in. An IntersectionObserver
+ * and a CSS transition do the same job in a few lines.
+ *
+ * Behaviour is unchanged: reveal once, on entering the viewport, with the
+ * same easing, offsets and delay semantics as before.
+ */
 export default function FadeIn({
   children,
   delay = 0,
@@ -18,34 +28,50 @@ export default function FadeIn({
   direction = "up",
   className = "",
 }: FadeInProps) {
-  const directionOffset = {
-    up: { y: 40, x: 0 },
-    down: { y: -40, x: 0 },
-    left: { x: 40, y: 0 },
-    right: { x: -40, y: 0 },
-    none: { x: 0, y: 0 },
-  };
+  const ref = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    // Older browsers without the API: reveal on the next frame. Deferring
+    // keeps the state update out of the effect body.
+    if (typeof IntersectionObserver === "undefined") {
+      const id = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(id);
+    }
+
+    // IntersectionObserver fires immediately for elements already on screen,
+    // so above-the-fold content needs no special case.
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      // Matches the previous viewport margin: reveal slightly before fully
+      // in view.
+      { rootMargin: "0px 0px -10% 0px" }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <motion.div
-      initial={{
-        opacity: 0,
-        ...directionOffset[direction],
-      }}
-      whileInView={{
-        opacity: 1,
-        x: 0,
-        y: 0,
-      }}
-      viewport={{ once: true, margin: "-10%" }}
-      transition={{
-        duration,
-        delay,
-        ease: [0.21, 0.47, 0.32, 0.98], // Custom premium easing
-      }}
-      className={className}
+    <div
+      ref={ref}
+      className={`${styles.base} ${styles[direction]} ${visible ? styles.visible : ""} ${className}`}
+      style={
+        {
+          "--fade-delay": `${delay * 1000}ms`,
+          "--fade-duration": `${duration * 1000}ms`,
+        } as React.CSSProperties
+      }
     >
       {children}
-    </motion.div>
+    </div>
   );
 }
