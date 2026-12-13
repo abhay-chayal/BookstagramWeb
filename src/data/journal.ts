@@ -143,7 +143,6 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Meet Beyond the Rumors: The Journey from Innocence to Wisdom, a work of fiction by Sri Lekha Vempati about healing, trust and becoming someone new.",
     content: `
 
-# Introducing Beyond the Rumors: The Journey from Innocence to Wisdom
 
 Some stories begin with a crisis. Beyond the Rumors begins with happiness, and that is exactly why it lingers.
 
@@ -232,7 +231,6 @@ Beyond the Rumors: The Journey from Innocence to Wisdom is available in eBook, p
     subtitle: "In an era of frictionless digital feeds, the tactile weight of paper has transformed from nostalgia into a deliberate act of mindfulness.",
     excerpt: "While technology promised that screens would replace paper, modern readers are building home libraries with unprecedented devotion. Here is why the physical codex remains the greatest reading technology ever invented.",
     content: `
-# The Silent Rebellion: Why the Physical Book Refuses to Die
 
 In 2011, the prevailing narrative of digital futurists was unambiguous: within a decade, physical books would join vinyl records and cassette tapes as niche collector curiosities. E-readers offered infinite shelf space in a four-ounce rectangle. Algorithms promised effortless reading queues.
 
@@ -293,7 +291,6 @@ The future of reading is not a zero-sum war between digital convenience and phys
     subtitle: "From Agatha Christie to Gillian Flynn, how authors construct narratives where the narrator is the greatest mystery of all.",
     excerpt: "What makes a reader love being lied to? An exploration into the subtle clues, psychological fractures, and narrative brilliance of fiction's greatest untrustworthy storytellers.",
     content: `
-# The Architecture of Deception: Mastering the Unreliable Narrator
 
 Nothing in fiction is more exhilarating than the sudden realization that the voice whispering in your ear has been misleading you from page one. 
 
@@ -332,7 +329,6 @@ The cardinal rule of deceptive narrative is that **the author must never cheat**
     subtitle: "Why the most memorable fantasy worlds are anchored in cultural rituals, culinary traditions, and linguistic rhythms rather than rigid magical rulebooks.",
     excerpt: "A deep dive into how modern fantasy authors breathe genuine life into secondary worlds by prioritizing lived human texture over mathematical magic charts.",
     content: `
-# Beyond Magic Systems: The Soul of Contemporary Worldbuilding
 
 In recent decades, the conversation around fantasy worldbuilding has often tilted toward 'hard magic systems'—precise rules, costs, and limitations. But what truly makes an imaginary realm linger in a reader's heart years after the final chapter?
 
@@ -368,7 +364,6 @@ When worldbuilding operates as an organic reflection of human culture, magic cea
     subtitle: "Deconstructing the opening lines and initial scenes that demand the reader surrender their evening.",
     excerpt: "What happens in the first two minutes of reading a novel? Analyzing iconic opening chapters to reveal the precise balance between tone, mystery, and character stakes.",
     content: `
-# The First Five Hundred Words: How Masterpieces Hook Us
 
 A reader deciding whether to buy your book usually reads the opening. Not the
 blurb, not the reviews — the sample. Whatever happens in those first few hundred
@@ -467,7 +462,6 @@ That is worth more than any individual sentence in it.
     subtitle: "The harrowing real-life story behind 'Infectious Injustice' and the resilience required to document institutional corruption.",
     excerpt: "An intimate interview with author Justin Cook discussing the psychological toll of writing through catastrophe, truth-telling inside correctional systems, and finding an authentic literary voice.",
     content: `
-# Author Spotlight: Justin Cook on Survival, Justice, and Raw Memoir
 
 Writing a memoir is rarely an exercise in vanity; for Justin Cook, author of *Infectious Injustice*, it was a vital act of survival and historical preservation.
 
@@ -500,7 +494,6 @@ Read our full case study on the release campaign and discover the emotional core
     subtitle: "How Toni Morrison, Haruki Murakami, and Virginia Woolf sculpted their days to summon narrative magic.",
     excerpt: "Creativity is not lightning; it is a discipline. Examining the peculiar, rigorous, and inspiring rituals behind history's most celebrated literature.",
     content: `
-# The Daily Routines of Great Writers
 
 Murakami wakes at 4:00 AM, writes for five hours, runs ten kilometers, and listens to jazz. Toni Morrison wrote in the quiet dark before dawn, watching the sun rise with a cup of black coffee before her children woke.
 
@@ -525,7 +518,6 @@ Ritual is not restrictive; it is the scaffolding within which inspiration feels 
     subtitle: "The emotional rollercoaster from finished draft to publication day, as shared by five debut novelists.",
     excerpt: "Overcoming imposter syndrome, navigating developmental edits, and surviving the vulnerable leap of putting your soul into bookstores.",
     content: `
-# The Debut Novel Odyssey: What Nobody Tells You About Your First Book
 
 Most debut authors are prepared for the writing and almost nothing else. The
 craft advice is everywhere; the rest arrives as a series of surprises, usually
@@ -620,7 +612,6 @@ does not get is the single most useful habit of a first book.
     subtitle: "How to connect with dedicated readers without sacrificing your peace, sanity, or creative energy.",
     excerpt: "You do not need to dance on TikTok to build a thriving readership. How to create thoughtful, sustainable connection through aesthetic storytelling and editorial newsletters.",
     content: `
-# The Introverted Author's Guide to Digital Presence
 
 Most authors write because they prefer the quiet intimacy of words to crowded
 rooms. Then they are told that publishing now requires a platform, and the
@@ -718,7 +709,6 @@ is a career. The second is a number.
     subtitle: "How creative partnerships manage voice, structure, and ego to produce seamless cooperative storytelling.",
     excerpt: "From Neil Gaiman and Terry Pratchett to contemporary fantasy duos, exploring the rare alchemy of collaborative novel writing.",
     content: `
-# When Two Minds Write as One: The Art of Co-Authored Fiction
 
 Co-writing a novel sounds like halving the work. It is not. It is a different
 job, with its own failure modes, and the pairs who make it work have usually
@@ -814,7 +804,6 @@ ending.
     subtitle: "Gothic campuses, ancient secrets, moral ambiguity, and dusty library stacks to accompany the rainy season.",
     excerpt: "A hand-curated selection of novels capturing the obsessive beauty of scholarly intrigue, clandestine societies, and timeless prose.",
     content: `
-# 10 Atmosphere-Drenched Novels for the Dark Academia Soul
 
 When the leaves turn amber and the mornings grow crisp, literature calls for leather armchairs, flickering candles, and ancient collegiate secrets.
 
@@ -847,7 +836,6 @@ When the leaves turn amber and the mornings grow crisp, literature calls for lea
     subtitle: "Space operas, planetary ecosystems, and future civilizations crafted with breathtaking depth.",
     excerpt: "From Frank Herbert's desert politics to Andy Weir's survival science, the definitive science fiction novels that transport you completely.",
     content: `
-# 7 Sci-Fi Masterpieces with Unrivaled Worldbuilding
 
 Science fiction at its pinnacle does not merely predict gadgets; it interrogates what it means to be human across vast gulfs of time and space.
     `,
@@ -870,7 +858,6 @@ Science fiction at its pinnacle does not merely predict gadgets; it interrogates
     subtitle: "Twisted domestic secrets, unreliable perspectives, and pacing that leaves you breathless.",
     excerpt: "The sharpest, most gripping psychological suspense novels engineered to keep you turning pages until 3 AM.",
     content: `
-# 6 Psychological Thrillers You Cannot Put Down
 
 A truly great thriller doesn't rely on cheap jump scares; it builds a suffocating psychological tension that makes putting the book down physically impossible.
     `,
@@ -893,7 +880,6 @@ A truly great thriller doesn't rely on cheap jump scares; it builds a suffocatin
     subtitle: "Wholesome fiction, cozy magic, and tender stories that feel like a warm cup of tea on a stormy evening.",
     excerpt: "When the modern world feels too loud, retreat into these gentle, healing narratives celebrated for their warmth and emotional refuge.",
     content: `
-# 8 Comforting Books for Tired Minds and Busy Days
 
 Sometimes we do not want high-stakes violence or catastrophic tragedy. We seek books that remind us of human kindness, quiet triumph, and the solace of simple pleasures.
     `,
@@ -916,7 +902,6 @@ Sometimes we do not want high-stakes violence or catastrophic tragedy. We seek b
     subtitle: "Bypassing mainstream algorithmic homogeny to unearth courageous, boundary-pushing independent books.",
     excerpt: "Indie publishing is where the most daring literary experimentation is happening right now. Meet the 5 indie gems defining this season.",
     content: `
-# 5 Dazzling Indie Releases Deserving Your Spotlight
 
 Independent authors and boutique presses take the artistic risks that corporate conglomerates avoid. Discover the five standout indie titles captivating literary circles right now.
     `,
@@ -939,7 +924,6 @@ Independent authors and boutique presses take the artistic risks that corporate 
     subtitle: "How contemporary cover designers merge heritage typography with digital thumbnail clarity.",
     excerpt: "Book cover design has never been more vibrant. A breakdown of the artistic shifts transforming bookstore tables into museum-quality galleries.",
     content: `
-# The Visual Trends of This Season’s Covers
 
 A book cover must perform a dual miracle: it must look exquisite as an embossed physical jacket in a reader's hand, and it must arrest attention as a 120-pixel thumbnail on an Instagram explore feed.
     `,
@@ -962,7 +946,6 @@ A book cover must perform a dual miracle: it must look exquisite as an embossed 
     subtitle: "How high-fantasy worldbuilding and high-stakes character dynamics captured 48,000+ reader impressions.",
     excerpt: "Exploring the narrative triumphs and strategic release momentum behind one of the season's standout indie fantasy triumphs.",
     content: `
-# Inside 'The Queen of Nordern: Warriors of Mirral'
 
 High fantasy demands grand scope, but memorable fantasy requires intimate emotional stakes. Discover the story and reader response behind *The Queen of Nordern*.
     `,
@@ -985,7 +968,6 @@ High fantasy demands grand scope, but memorable fantasy requires intimate emotio
     subtitle: "A personal bookshelf is not furniture; it is an autobiography written in paper and spines.",
     excerpt: "Why the arrangement of our personal libraries reveals our past transformations, current passions, and the people we hope to become.",
     content: `
-# The Architecture of Memory: Why We Curate Personal Libraries
 
 To step into someone's living room and browse their bookshelf is to read their private diary with their permission. Every volume represents a specific era of curiosity, healing, or intellectual rebellion.
     `,
@@ -1008,7 +990,6 @@ To step into someone's living room and browse their bookshelf is to read their p
     subtitle: "Why returning to 'The Great Gatsby', 'Jane Eyre', or '1984' in your thirties is a completely different novel than reading it at eighteen.",
     excerpt: "Books do not change as they sit on our shelves. We do. Exploring the emotional revelation of meeting an old story with new eyes.",
     content: `
-# The Books That Change When We Do: The Profound Gift of Re-Reading
 
 When you open a classic novel for the second or third time across decades, you are not simply re-experiencing the plot; you are taking the measure of the distance you have traveled as a human being.
     `,
@@ -1031,7 +1012,6 @@ When you open a classic novel for the second or third time across decades, you a
     subtitle: "Dog-ears, pencil underlines, and margin notes as a living dialogue between reader and author across time.",
     excerpt: "Why annotating your books transforms passive reading into an active co-creation of meaning.",
     content: `
-# In Defense of Writing in Your Books
 
 Some readers preserve their volumes like museum relics. Others treat them like maps to be annotated, bracketed, and debated. Here is why marginalia is an act of deep reverence.
     `,
@@ -1054,7 +1034,6 @@ Some readers preserve their volumes like museum relics. Others treat them like m
     subtitle: "Why Advance Reader Copies are the single most critical asset in modern author marketing.",
     excerpt: "Everything authors need to know about ARC distribution, reviewer matching, Goodreads momentum, and generating authentic social proof before release.",
     content: `
-# The Anatomy of an ARC Campaign: How Pre-Release Reviews Are Really Built
 
 An ARC — Advance Reader Copy — is a finished-but-unreleased version of your
 book sent to readers before publication, in the hope they review it on or near
@@ -1162,7 +1141,6 @@ longer new. A campaign that ends on release day throws most of that away.
     subtitle: "Breaking down the real tradeoffs in creative control, royalties, distribution speed, and marketing obligations.",
     excerpt: "The publishing landscape is no longer binary. A transparent breakdown of modern publishing models to help you choose the right path for your literary career.",
     content: `
-# Traditional, Hybrid, or Indie? The Pragmatic Guide for Today's Author
 
 Most advice on this question is really advocacy. Someone who went indie tells
 you traditional publishing is a trap; someone with an agent tells you
@@ -1275,7 +1253,6 @@ not choosing.
     subtitle: "Why older titles often have more profit potential than new releases when given updated hooks and targeted reader blitzes.",
     excerpt: "Most authors abandon a book after release month. Discover how backlist revivals, price promotions, and fresh visual assets can generate reliable passive revenue for years.",
     content: `
-# The Goldmine on Your Shelf: How to Breathe New Life Into a Backlist Title
 
 Most authors treat a book as finished the moment the launch is over. The
 publishing calendar encourages it: attention concentrates on release week, and
@@ -1378,7 +1355,6 @@ in release week. They are the ones who never stopped.
     subtitle: "The science of stopping the scroll: how aesthetic video teasers and character quotes turn passive scrollers into purchasers.",
     excerpt: "Learn how to distill 400 pages of manuscript into a 7-second visual hook that triggers instant reader curiosity on Instagram and TikTok.",
     content: `
-# Visual Hooks and Micro-Tropes: Crafting Bookstagram Assets That Convert
 
 Readers on Instagram do not browse by plot summary. They browse by feeling. A
 reader scrolling at speed is not asking "what is this book about" — they are
@@ -1492,7 +1468,6 @@ books never get.
     subtitle: "Algorithms change constantly; a direct subscriber relationship is forever. The step-by-step guide to your first 1,000 literary subscribers.",
     excerpt: "Social media is rented land. Discover how to create an engaging, story-driven author newsletter that turns casual readers into loyal superfans.",
     content: `
-# The Sovereign Platform: Why Every Author Must Own Their Audience
 
 Every social platform you build on is rented ground. The audience is real, but
 the relationship is not yours — it is mediated by a company whose algorithm,
@@ -1597,7 +1572,6 @@ social work rather than underneath it.
     subtitle: "What bookish content creators look for in author outreach, ARC pitches, and aesthetic collaboration.",
     excerpt: "An insider look into what makes a bookstagrammer fall in love with a manuscript and how authors can build genuine, non-transactional relationships with book influencers.",
     content: `
-# Behind the Lens: A Conversation with @LitAesthetics
 
 With over 85,000 devoted followers, literary curator Clara shares the secrets of what makes a book flat-lay captivating and how authors can pitch reviewers with respect and grace.
     `,
