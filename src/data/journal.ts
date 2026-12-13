@@ -2181,6 +2181,282 @@ Because beyond every rumor lies a truth. Beyond every scar lies strength. And be
       amazonUrl: "https://a.co/d/09p0pnDO",
     },
   },
+
+  // 29. BOOK MARKETING (cost guide)
+  {
+    id: "art-029",
+    slug: "how-much-does-book-marketing-cost",
+    title: "How Much Does Book Marketing Cost in 2026? Real Prices for Indie Authors",
+    subtitle: "What authors actually pay for websites, trailers, Amazon page work, social media and full launch packages, and where the money is worth spending.",
+    excerpt: "A plain-English price guide to book marketing in 2026: typical US prices for every common service, what you get at each level, and how to spend a small budget well.",
+    content: `
+Most authors start looking for marketing help with one question: what is this
+going to cost? The honest answer is "anywhere from nothing to several thousand
+dollars", which is not much use. So here are the real ranges, service by
+service, as US authors are paying them in late 2026.
+
+The figures below come from public price lists and published surveys (Reedsy,
+BookBaby, publishing service directories and freelance marketplaces). Many of
+those sources sell the service they are pricing, so treat each range as a
+guide, not a quote.
+
+## The short answer
+
+| Service | Typical US price (2026) |
+|---|---|
+| Author website (custom) | $1,500 to $4,500; template sites a few hundred |
+| Amazon page optimisation | $140 to $525; full tune-up with A+ content around $700 |
+| Book trailer or video ad | $800 to $3,000 freelance; marketplace gigs from about $90 |
+| Social media content | $300 to $1,500 a month from freelancers |
+| Paid feature on a book Instagram account | $50 to $400 a post for mid-size accounts |
+| Facebook / Instagram ad setup | About $199 plus 15% of the ad budget at author-focused services |
+| Full book marketing package | $300 to $3,000; Reedsy's median month-long publicity campaign is about $1,370 |
+
+## Author website: $1,500 to $4,500
+
+A website is the one marketing asset you own outright. Social platforms change
+their rules; your site and your email list stay yours.
+
+- **Template site, a few hundred dollars.** Fine for a first book. You will do
+  most of the setup yourself.
+- **Custom site, $1,500 to $4,500.** Reedsy's reported average sits around
+  $1,640 to $1,740. You get a design built for your genre, a page for each book,
+  series order, an author bio, and a newsletter signup.
+
+**Worth it when** you have, or plan, more than one book. A series without a
+website makes readers hunt for book two.
+
+## Amazon page optimisation: $140 to $700
+
+This covers your book description, keywords, categories and Author Central
+profile, and sometimes A+ content (the image panels below the description).
+
+- Basic and mid-level packages: **$140 to $525**.
+- A+ content on its own: around **$350**.
+- A full tune-up including A+ content: around **$700**.
+
+**Worth it when** readers already reach your page but do not buy. A weak
+description wastes every other dollar you spend sending people there.
+
+## Book trailers and video ads: $90 to $3,000
+
+Short video now does most of the discovery work on Instagram, TikTok and
+YouTube Shorts.
+
+- **Marketplace gigs from about $90.** Quality varies widely; check samples in
+  your genre.
+- **Freelance trailers, $800 to $3,000** for a polished 60-second piece.
+- **AI video tools, about $19 to $29 a video** if you want to make your own.
+
+**Worth it when** the video is short (15 to 45 seconds), opens with a hook in
+the first two seconds, and comes in vertical format. A beautiful two-minute
+trailer that nobody finishes does little.
+
+## Social media content: $300 to $1,500 a month
+
+Freelance social media management usually runs **$300 to $1,500 a month**. A set
+of four custom Instagram reels costs **$800 to $1,500** at general business
+rates.
+
+**Worth it when** you will keep posting after the paid month ends. Content
+bursts that stop suddenly rarely build an audience.
+
+## Paid features on book accounts: $50 to $5,000+
+
+- Mid-size accounts (5,000 to 50,000 followers): **$50 to $400 a post**.
+- Very large accounts: **$500 to $5,000+**.
+
+**Before you pay**, look past the follower count. Open the account's last ten
+posts and check the likes and real comments. An account with 100,000 followers
+and twelve comments a post is not reaching 100,000 readers. Ask for recent
+reach numbers, and expect the post to be labelled as a paid partnership.
+
+## Facebook and Instagram ads: $150+ ad budget, plus setup
+
+Author-focused services typically charge a setup fee of around **$199 plus 15%
+of the ad budget**, and ask for at least **$150** of ad spend for a first month.
+General ad agencies charge $1,200 to $2,500 a month, which rarely makes sense
+for a single book.
+
+Ads can work, especially for series and price promotions, but the numbers are
+tight. We broke them down in
+[Facebook Ads for Authors: The Honest Numbers](/journal/facebook-ads-for-authors-honest-numbers).
+
+## Full packages: $300 to $3,000
+
+Bundled campaigns are the most common way authors buy marketing:
+
+- **BookBaby:** from $399.
+- **Smaller studios:** around $299 for a one-month campaign.
+- **Mid-market agencies:** roughly $800 to $3,000 for tiered packages.
+- **Reedsy:** a median of about $1,370 for a month of publicity.
+
+Our own [packages](/pricing) sit in the middle of that range: **Spotlight at
+$329, Signature Launch at $649, and Author Brand at $1,199**, all one-time with
+no monthly retainer.
+
+## How to spend a small budget
+
+If you have **under $500**, spend it in this order:
+
+1. **Fix the Amazon page first.** Every other effort sends readers there.
+2. **Get honest reviews.** An [ARC campaign](/journal/demystifying-the-arc-campaign)
+   costs time more than money.
+3. **One strong short video**, used everywhere: your own posts, your website,
+   and later in ads.
+
+If you have **$500 to $1,500**, add a website (if you have more than one book)
+or a full launch campaign around your release date.
+
+## Red flags at any price
+
+- **Guaranteed sales, rankings or bestseller status.** Nobody can honestly
+  promise these.
+- **Reach based only on follower counts.** Ask for real views and engagement.
+- **Paid reviews.** Paying for reviews breaks Amazon's rules and can get your
+  book's reviews removed.
+- **Monthly contracts with no clear deliverables.** You should know exactly
+  what you will receive.
+
+Good book marketing is not the most expensive option. It is the one where you
+know what you are paying for, and you own what you get.
+`,
+    coverImage: "/images/stock/u-1488190211105-8b0e65b80b4e-1200.jpg",
+    category: "book-marketing",
+    tags: ["Book Marketing", "Author Marketing", "Pricing", "Indie Authors"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-13",
+    readingTimeMinutes: 6,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "How Much Does Book Marketing Cost in 2026? Real Prices for Authors",
+    seoDescription:
+      "Real 2026 prices for book marketing: author websites, Amazon page optimisation, book trailers, social media, paid features, Facebook ads and full packages.",
+    relatedArticleSlugs: ["facebook-ads-for-authors-honest-numbers", "demystifying-the-arc-campaign", "the-backlist-revival-strategy"],
+  },
+
+  // 30. BOOK MARKETING (Facebook ads)
+  {
+    id: "art-030",
+    slug: "facebook-ads-for-authors-honest-numbers",
+    title: "Facebook Ads for Authors: The Honest Numbers",
+    subtitle: "What a click costs, what a sale costs, what you earn per book, and the kinds of books where Facebook and Instagram ads actually pay off.",
+    excerpt: "Before you spend on Facebook or Instagram ads, run the numbers: royalties per sale, cost per click, conversion rates, and why series and price promotions are where ads work.",
+    content: `
+Facebook and Instagram ads are the most common paid tool authors try, and the
+most common one they give up on. Usually that is not because ads "don't work".
+It is because nobody ran the numbers first.
+
+Here they are. Most come from author-marketing guides and published price
+lists, not independent studies, so use them as a starting point and test with a
+small budget.
+
+## What you earn per sale
+
+On Amazon KDP:
+
+- **Ebooks priced $2.99 to $12.99** earn a **70% royalty** in most US sales,
+  minus a small delivery fee. A $3.99 ebook earns about **$2.70**.
+- Below $2.99 or above $12.99, the rate drops to **35%**.
+- **Kindle Unlimited** (now called Kindle+) pays per page read, at roughly
+  **$0.0045 a page** in 2025 and 2026. A full read of a 300-page book earns
+  about **$1.35**.
+
+That $1.35 to $2.70 is what each new reader is worth from book one. Keep it in
+mind for everything below.
+
+## What a click and a sale cost
+
+- **Cost per click** for book ads is commonly reported between **$0.30 and
+  $1.20**.
+- Only **2% to 5%** of people who click from Facebook through to Amazon usually
+  buy.
+
+So one sale from a Facebook ad typically costs somewhere between **$6 and
+$60**, and many guides put the typical range at $20 or more.
+
+Compare that with the $2.70 royalty. For a single book at full price, **ads
+usually cost more than they earn**.
+
+## Where ads do pay off
+
+The maths changes when one new reader is worth more than one book.
+
+**Series.** Take a five-book series at $3.99 each. If 70% of readers go from
+each book to the next, one new reader earns about $2.70 + $1.89 + $1.32 +
+$0.93 + $0.65, or roughly **$7.50** across the series, instead of $2.70.
+Authors call this read-through, and it is the main reason ads work in genres
+like romance, fantasy and thrillers.
+
+**Price promotions.** A $0.99 deal or a free first book converts far more
+clicks into downloads, then earns its money on the rest of the series.
+
+**Newsletter growth.** Ads that offer a free chapter or short story in
+exchange for an email address can cost $1 to $3 per subscriber, and that list
+is something you own.
+
+**Launches.** A short burst around release day, combined with reviews and
+organic posts, gives every other effort a push.
+
+## Why ads are hard to measure for books
+
+Amazon does not report sales back to Facebook. You cannot see directly which
+ad led to which sale. In practice, authors:
+
+- compare daily ad spend with daily sales in the KDP dashboard,
+- send clicks through a page on their own website first, to count them,
+- judge a campaign over two to four weeks, not day by day.
+
+## What it costs to get help
+
+- **Author-focused services:** typically around **$199 setup plus 15% of the
+  ad budget**, with a minimum of about **$150** in ad spend for the first
+  month.
+- **General ad agencies:** $1,200 to $2,500 a month, which is rarely sensible
+  for a single book.
+
+Whoever runs your ads, **pay the ad budget to Meta yourself**, on your own ad
+account. Nobody else needs to hold your money.
+
+## A simple test before you commit
+
+1. Choose a book where the numbers can work: book one of a series, or a
+   discounted title.
+2. Make three to five short vertical videos or images and three versions of
+   the ad text.
+3. Spend **$100 to $150 over two to three weeks**.
+4. Turn off the weakest ads every few days.
+5. At the end, compare total spend with total royalties from that period.
+
+If a sale costs less than what a new reader is worth to you, scale slowly. If
+not, stop, and put the money into your book page, reviews or website instead.
+
+## How we handle ads
+
+We make ready-to-run ad creative (videos, images, copy and suggested
+audiences) that you keep, and for series authors and launches we set up and
+test one campaign on your own ad account for 14 days. We do not run monthly ad
+management or promise sales. Details are on our
+[Facebook & Instagram Ads](/solutions/meta-ads) page.
+
+For the wider picture of what each kind of marketing costs, see
+[How Much Does Book Marketing Cost in 2026?](/journal/how-much-does-book-marketing-cost)
+`,
+    coverImage: "/images/stock/u-1512820790803-83ca734da794-1200.jpg",
+    category: "book-marketing",
+    tags: ["Facebook Ads", "Instagram Ads", "Book Marketing", "Indie Authors"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-13",
+    readingTimeMinutes: 5,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Facebook Ads for Authors: Real Costs, Royalties and When Ads Pay Off",
+    seoDescription:
+      "The honest numbers behind Facebook and Instagram ads for books: royalties per sale, cost per click, cost per sale, and why series and promotions are where ads work.",
+    relatedArticleSlugs: ["how-much-does-book-marketing-cost", "the-backlist-revival-strategy", "building-an-author-newsletter-ecosystem"],
+  },
 ];
 
 /**
