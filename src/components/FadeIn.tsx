@@ -51,13 +51,23 @@ export default function FadeIn({
           observer.disconnect();
         }
       },
-      // Matches the previous viewport margin: reveal slightly before fully
-      // in view.
-      { rootMargin: "0px 0px -10% 0px" }
+      // threshold 0 with no negative margin: fires as soon as any part of the
+      // element enters. A negative bottom margin looked tidier but meant an
+      // element taller than the viewport could sit mostly on screen and stay
+      // hidden — several case-study cards here are 650-900px tall.
+      { threshold: 0 }
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
+
+    // Last resort. Content that fails to reveal is far worse than content
+    // that reveals without animating, so nothing stays hidden indefinitely.
+    const safety = setTimeout(() => setVisible(true), 3000);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(safety);
+    };
   }, []);
 
   return (
