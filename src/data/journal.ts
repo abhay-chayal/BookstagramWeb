@@ -2291,9 +2291,33 @@ Bundled campaigns are the most common way authors buy marketing:
 - **Mid-market agencies:** roughly $800 to $3,000 for tiered packages.
 - **Reedsy:** a median of about $1,370 for a month of publicity.
 
-Our own [packages](/pricing) sit in the middle of that range: **Spotlight at
-$329, Signature Launch at $649, and Author Brand at $1,199**, all one-time with
-no monthly retainer.
+## A full launch campaign: bought separately vs. as a package
+
+Most of the services above are bought one at a time, from different people.
+Here is what the pieces of a typical launch campaign cost that way, using the
+ranges in this guide, next to our Signature Launch package, which includes
+all of them.
+
+| What the campaign includes | Bought separately (typical US price) |
+|---|---|
+| Short cinematic promotional reel | $90 to $800 |
+| Launch-month social content: feed posts, stories, quote graphics | $300 to $1,500 |
+| Review and feature on a book account | $50 to $400 |
+| Launch strategy and campaign timeline (month-long publicity) | about $1,370 (Reedsy median) |
+| Author feature and interview, newsletter feature | usually sold separately |
+| **Total** | **about $1,800 to $4,000** |
+| **Signature Launch package** | **$649, one-time** |
+
+Two honest notes on that comparison. First, our reel is a short, cinematic
+piece made for Reels, TikTok and Shorts, not a 60-second film from a
+high-end studio; if you need the latter, budget for it separately. Second, the
+reason we cost less is not a shortcut on the work: we are a small studio that
+uses AI-assisted production for video and design, without US agency
+overheads, and we sell fixed packages instead of hourly time.
+
+All our [packages](/pricing) are one-time, with no monthly retainer:
+**Spotlight at $329, Signature Launch at $649, and Author Brand at $1,199**
+(which adds a custom author website, normally $1,500 to $4,500 on its own).
 
 ## How to spend a small budget
 
@@ -2320,6 +2344,11 @@ or a full launch campaign around your release date.
 
 Good book marketing is not the most expensive option. It is the one where you
 know what you are paying for, and you own what you get.
+
+> **Want the whole campaign handled for you?** Our one-time packages bundle
+> the content, the reel, the review and the launch plan for less than buying
+> them separately, with no monthly retainer.
+> [See our packages and prices →](/pricing)
 `,
     coverImage: "/images/stock/u-1488190211105-8b0e65b80b4e-1200.jpg",
     category: "book-marketing",
@@ -2442,6 +2471,11 @@ management or promise sales. Details are on our
 
 For the wider picture of what each kind of marketing costs, see
 [How Much Does Book Marketing Cost in 2026?](/journal/how-much-does-book-marketing-cost)
+
+> **Want ads that are ready to run?** Our Ad Creative Pack gives you 3 to 5
+> ad videos and images, three versions of ad copy and suggested audiences for
+> $179, or $129 when added to any package.
+> [See our packages and prices →](/pricing)
 `,
     coverImage: "/images/stock/u-1512820790803-83ca734da794-1200.jpg",
     category: "book-marketing",
