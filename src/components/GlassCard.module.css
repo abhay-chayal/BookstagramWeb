@@ -9,3 +9,9 @@
   display: flex;
   flex-direction: column;
 }
+
+/* The FadeIn wrapper is the grid item, so it has to stretch for the card's
+   height: 100% to fill the row and keep cards level. */
+.wrapper {
+  height: 100%;
+}
