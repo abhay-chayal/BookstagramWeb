@@ -3,6 +3,7 @@ import Link from "next/link";
 import Button from "@/components/Button";
 import FadeIn from "@/components/FadeIn";
 import GlassCard from "@/components/GlassCard";
+import ClientBooks from "@/components/ClientBooks";
 import { getPublishedArticles } from "@/data/journal";
 import styles from "./page.module.css";
 
@@ -57,6 +58,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <ClientBooks />
 
       {/* How We Get Your Book Seen */}
       <section className={styles.pillars}>
