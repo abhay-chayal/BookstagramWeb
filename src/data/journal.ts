@@ -2122,6 +2122,97 @@ With over 85,000 devoted followers, literary curator Clara shares the secrets of
     isFeatured: false,
     status: "published",
   },
+  {
+    id: "art-027",
+    slug: "beyond-the-rumors-sri-lekha-vempati",
+    title: "Beyond the Rumors: A Story About the Wounds No One Sees",
+    subtitle:
+      "Sri Lekha Vempati's novel asks what happens when certainty is taken away early, and what it takes to become someone new.",
+    excerpt:
+      "A closer look at Beyond the Rumors by Sri Lekha Vempati: a work of fiction about healing that is not a straight line, and the courage to rebuild trust.",
+    content: `
+Some novels open with a crisis. Beyond the Rumors: The Journey from Innocence to Wisdom opens with happiness, and that is exactly what makes it hurt.
+
+At fifteen years old, Grace believes she lives in the happiest family in the world. She has no reason to think otherwise. Sri Lekha Vempati’s novel begins in that untroubled place and then asks the question every reader quietly carries into a story like this: what happens to a person when that kind of certainty is taken away, long before they have the words to explain it?
+
+## The Story
+
+A single afternoon, a forgotten yoga mat, and one classmate’s obsession are all it takes to end Grace’s innocence. What happens to her is something she is too young to understand, and its wounds follow her long after the whispers around her have died down.
+
+By the time she is an adult, Grace has learned to survive in silence. She has loved someone whose selflessness cost him everything. She has left behind a home that promised safety and gave her fear instead. And just as she finds her footing, in a new city, a new career and a new version of herself, the past she thought she had outrun walks back into her life, as the book’s description puts it, “wearing a name tag and a smile.”
+
+From there, Beyond the Rumors follows Grace across cities, careers and heartbreaks, tracing a life rather than a single event.
+
+## Healing Is Not a Straight Line
+
+The idea at the centre of the book is one many readers will recognise from their own lives: that recovery rarely moves forward neatly.
+
+> “Healing rarely looks like the straight line we hope for. It is messier, slower, and demands far more bravery than we expect.”
+
+Rather than offering a tidy arc, the novel is built around harder questions:
+
+- What happens when the people meant to protect us cannot?
+- What does it cost to finally say enough?
+- Can trust, once broken, ever be rebuilt on our own terms?
+
+Those questions are what give the title its weight. Rumors are, by nature, someone else’s version of your story. The journey the book describes is the slow work of reclaiming your own.
+
+## What the Novel Explores
+
+Sri describes Beyond the Rumors as a work of fiction exploring:
+
+- Rumors and misunderstandings, and what they do to the people at their centre
+- Relationships and friendship, and the people who shape us
+- Trust: how it breaks, and whether it can be rebuilt
+- Self-discovery and personal growth
+- The journey from innocence to wisdom
+
+## Who It’s For
+
+In Sri’s own description, the novel is written for young adults and adults who enjoy emotional, character-driven fiction: stories built around relationships, unexpected situations and life lessons. If you read for characters first and like stories about healing and second chances, this is one to add to your list.
+
+Reader note: Beyond the Rumors deals with harm experienced in childhood and its long-term effects. It handles these themes as part of a story about healing and hope.
+
+## About the Author
+
+Sri Lekha Vempati writes stories inspired by human emotions, relationships, personal growth and life experiences. Writing and publishing a book had long been one of her dreams, and Beyond the Rumors made it real. For Sri, becoming a published author is not only an achievement but the beginning of a journey she hopes to continue through future stories.
+
+In her words:
+
+> “Writing a book has always been my dream. I enjoy creating fictional worlds, characters, and emotional stories that entertain readers and leave a meaningful impression.”
+
+## Where to Find the Book
+
+Beyond the Rumors: The Journey from Innocence to Wisdom is available in eBook, paperback and hardcover.
+
+- [Amazon](https://a.co/d/09p0pnDO)
+- [Barnes & Noble](https://www.barnesandnoble.com/w/beyond-the-rumors-sri-lekha-vempati/1151180464?ean=9798902352433)
+- [Goodreads](https://www.goodreads.com/book/show/257610588-beyond-the-rumors)
+- [Official author website](https://sri-lekha-vempati.vercel.app)
+- [Follow Sri on Instagram](https://www.instagram.com/sri_vempati1) (@Sri_Vempati1)
+
+Because beyond every rumor lies a truth. Beyond every scar lies strength. And beyond every ending lies the possibility of a beautiful new beginning.
+    `,
+    coverImage: "/images/books/beyond-the-rumors-banner.webp",
+    category: "books",
+    tags: ["Contemporary Fiction", "Healing", "Author Spotlight", "Beyond the Rumors"],
+    authorName: "Bookstagram Club Editorial",
+    authorRole: "Editorial Team",
+    publishedAt: "2026-12-13",
+    readingTimeMinutes: 3,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Beyond the Rumors: A Story About the Wounds No One Sees | Bookstagram Club",
+    seoDescription:
+      "Inside Beyond the Rumors by Sri Lekha Vempati, a work of fiction about healing, trust, friendship and the journey from innocence to wisdom.",
+    relatedArticleSlugs: ["introducing-beyond-the-rumors"],
+    featuredBook: {
+      title: "Beyond the Rumors: The Journey from Innocence to Wisdom",
+      author: "Sri Lekha Vempati",
+      coverImage: "/images/books/beyond-the-rumors.webp",
+      amazonUrl: "https://a.co/d/09p0pnDO",
+    },
+  },
 ];
 
 /**
