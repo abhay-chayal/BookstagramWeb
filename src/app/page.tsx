@@ -74,7 +74,7 @@ export default function Home() {
           <div className={styles.pillarGrid}>
             <GlassCard delay={0.1} className={styles.pillarCard}>
               <div className={styles.pillarImageContainer}>
-                <Image src="/images/stock/u-1495446815901-a7297e633e8d-800.jpg" alt="Instagram & content promotion" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
+                <Image src="/images/work/quote-graphic.webp" alt="Quote graphic made for Beyond the Rumors by Sri Lekha Vempati" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
               </div>
               <h3>Instagram & Content Promotion</h3>
               <p>Dedicated feed posts, stories, reels, and quote graphics — designed around your book&rsquo;s genre, themes, and readers, never a recycled template.</p>
@@ -83,7 +83,7 @@ export default function Home() {
 
             <GlassCard delay={0.2} className={styles.pillarCard}>
               <div className={styles.pillarImageContainer}>
-                <Image src="/images/stock/u-1524995997946-a1c2e315a42f-800.jpg" alt="Book launch campaigns" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
+                <Image src="/images/work/launch-carousel.webp" alt="Launch carousel made for Beyond the Rumors" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
               </div>
               <h3>Book Launch Campaigns</h3>
               <p>Structured promotion before, during, and after release — teasers, countdowns, launch-day content, and continued post-launch visibility.</p>
@@ -92,7 +92,7 @@ export default function Home() {
 
             <GlassCard delay={0.3} className={styles.pillarCard}>
               <div className={styles.pillarImageContainer}>
-                <Image src="/images/stock/u-1512820790803-83ca734da794-800.jpg" alt="Reviews, author features and digital reach" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
+                <Image src="/images/work/author-feature.webp" alt="Author feature post made for Sri Lekha Vempati" fill sizes="(max-width: 768px) 100vw, 33vw" className={styles.pillarImage} />
               </div>
               <h3>Reviews, Features & Digital Reach</h3>
               <p>Book reviews, author features, website promotion, and newsletter exposure — additional touchpoints where readers can discover your book.</p>

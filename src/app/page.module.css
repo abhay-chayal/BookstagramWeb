@@ -176,14 +176,19 @@
 .pillarImageContainer {
   position: relative;
   width: 100%;
-  aspect-ratio: 4/3;
+  /* Square, to suit the Instagram assets these now show rather than the
+     landscape stock photos they replaced. */
+  aspect-ratio: 1/1;
+  /* Matches the graphics' own background (249,246,240), so "contain" shows
+     each post whole with no visible letterboxing. */
+  background-color: #f9f6f0;
   margin-bottom: var(--space-md);
   border-radius: 8px;
   overflow: hidden;
 }
 
 .pillarImage {
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.5s ease;
 }
 
