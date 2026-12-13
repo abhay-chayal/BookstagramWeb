@@ -21,12 +21,61 @@ interface CaseStudy {
   stage: string;
   image: string;
   reviewSlug?: string;
+  /** Website projects link to the live site and a case study rather than a
+   *  review, so the glance strip and buttons adapt. */
+  liveUrl?: string;
+  caseStudySlug?: string;
+  handover?: string;
   challenge: string;
   strategy: string;
   deliverables: string[];
 }
 
 const CASE_STUDIES: CaseStudy[] = [
+  {
+    id: "encouraging-poetics",
+    title: "Encouraging Poetics",
+    author: "Kalandice Thomas",
+    genre: "Faith & Inspirational Poetry",
+    campaignType: "Author Website & Content Dashboard",
+    stage: "Published \u2014 long-term author platform",
+    handover: "Author-managed, no retainer",
+    image: "/images/books/encouraging-poetics.webp",
+    liveUrl: "https://encouragingpoetics.com",
+    caseStudySlug: "case-study-encouraging-poetics",
+    challenge:
+      "A published poet with a website she could not change. Every new event, every blog post, every corrected link meant waiting on a developer. Her contact form displayed a thank-you message but sent nothing \u2014 messages from readers were being lost silently. And the site carried no search metadata, so readers looking for her by name were not finding her.",
+    strategy:
+      "Rebuild the site around a dashboard she controls, then prove it works before handing it over. Every public page now reads from her own content store, so publishing a post or hiding an event takes her seconds and needs nobody else. Search metadata, structured data and a sitemap were added so her name, her book and her events are legible to Google. Then we tested the result the way an attacker would, before she ever logged in.",
+    deliverables: [
+      "Author-Managed Content Dashboard",
+      "Working Contact, Prayer & Speaking Forms",
+      "Full Search & Structured Data Setup",
+      "Security Verified By Attack Test",
+    ],
+  },
+  {
+    id: "beyond-the-rumors",
+    title: "Beyond the Rumors",
+    author: "Sri Lekha Vempati",
+    genre: "Contemporary Fiction",
+    campaignType: "Author Website & Editorial Feature",
+    stage: "Debut \u2014 launch and introduction",
+    handover: "Live author site",
+    image: "/images/books/beyond-the-rumors.webp",
+    liveUrl: "https://sri-lekha-vempati.vercel.app",
+    caseStudySlug: "introducing-beyond-the-rumors",
+    challenge:
+      "A debut novelist with a finished book and no public presence. No author site for readers to land on, nothing for retailers or reviewers to link to, and no published writing about the book beyond its own blurb.",
+    strategy:
+      "Build the author site first, so everything else has somewhere to point, then publish an editorial feature introducing the novel \u2014 its story, its themes, who it is for, and where to buy it \u2014 with links out to every retailer carrying it.",
+    deliverables: [
+      "Custom Author Website",
+      "Published Editorial Feature",
+      "Retailer & Goodreads Link Routing",
+      "Promotional Graphics & Carousel",
+    ],
+  },
   {
     id: "queen-of-nordern",
     title: "The Queen of Nordern: Warriors of Mirral",
@@ -189,6 +238,12 @@ export default function PortfolioPage() {
                             <strong>Published on site</strong>
                           </div>
                         )}
+                        {study.handover && (
+                          <div className={styles.glanceItem}>
+                            <span className={styles.glanceLabel}>Handover</span>
+                            <strong>{study.handover}</strong>
+                          </div>
+                        )}
                       </div>
 
                       {/* The Challenge */}
@@ -216,6 +271,21 @@ export default function PortfolioPage() {
                       {study.reviewSlug && (
                         <Button href={`/reviews/${study.reviewSlug}`} variant="primary">
                           Read the Full Review &rarr;
+                        </Button>
+                      )}
+                      {study.liveUrl && (
+                        <a
+                          href={study.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={styles.liveLink}
+                        >
+                          Visit the live site &#8599;
+                        </a>
+                      )}
+                      {study.caseStudySlug && (
+                        <Button href={`/journal/${study.caseStudySlug}`} variant="primary">
+                          Read the Case Study &rarr;
                         </Button>
                       )}
                       <Button href="/contact?plan=launch" variant="outline">
