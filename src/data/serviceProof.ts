@@ -26,11 +26,11 @@ export const serviceProof: Record<string, ServiceProof> = {
     intro:
       "We built encouragingpoetics.com for poet Kalandice Thomas — and then handed her the keys. She writes posts, adds events and updates her book page herself, without us in the loop.",
     points: [
-      "Images she uploads are compressed automatically — a 3.4 MB phone photo became 17 KB",
-      "The whole site's image weight: 42 MB reduced to 2.8 MB",
-      "9 pages submitted and indexed, with structured data for her book and events",
-      "Running cost after handover: the domain. Around $15 a year",
-      "Built, tested and live in about a week",
+      "She adds posts, events and book updates herself — no email to us, no fee for a change",
+      "Reader messages reach both her inbox and a private area only she can open",
+      "Her book and events are set up so search engines understand them — nine pages indexed",
+      "Photos she uploads are resized automatically, so the site stays fast",
+      "After handover, her only running cost is the domain — no monthly fee to us",
     ],
     visitUrl: "https://encouragingpoetics.com",
     visitLabel: "Visit the site",

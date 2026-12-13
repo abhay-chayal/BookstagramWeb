@@ -44,14 +44,14 @@ const CASE_STUDIES: CaseStudy[] = [
     liveUrl: "https://encouragingpoetics.com",
     caseStudySlug: "case-study-encouraging-poetics",
     challenge:
-      "A published poet with a website she could not change. Every new event, every blog post, every corrected link meant waiting on a developer. Her contact form displayed a thank-you message but sent nothing \u2014 messages from readers were being lost silently. And the site carried no search metadata, so readers looking for her by name were not finding her.",
+      "A published poet with a website she could not change. Every new event, every new poem, every small correction meant waiting on somebody else \u2014 and a reader who wrote to her could not be sure the message had arrived. Her own name did not reliably bring up her own site.",
     strategy:
-      "Rebuild the site around a dashboard she controls, then prove it works before handing it over. Every public page now reads from her own content store, so publishing a post or hiding an event takes her seconds and needs nobody else. Search metadata, structured data and a sitemap were added so her name, her book and her events are legible to Google. Then we tested the result the way an attacker would, before she ever logged in.",
+      "Rebuild the site around something she controls, then prove it works before handing it over. Publishing a poem, adding an event or taking one down now takes her seconds and needs nobody else. Her pages, her book and her events were set up so search engines can understand them. Then we tested every part of it ourselves \u2014 including that her readers\u2019 messages stay private \u2014 before she ever signed in.",
     deliverables: [
-      "Author-Managed Content Dashboard",
-      "Working Contact, Prayer & Speaking Forms",
-      "Full Search & Structured Data Setup",
-      "Security Verified By Attack Test",
+      "A Site She Updates Herself",
+      "Reader Messages That Reach Her",
+      "Set Up To Be Found On Search",
+      "Tested End To End Before Handover",
     ],
   },
   {
