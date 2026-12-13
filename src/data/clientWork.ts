@@ -20,6 +20,19 @@ export interface ClientWork {
 
 export const CLIENT_WORK: ClientWork[] = [
   {
+    id: "encouraging-poetics",
+    kind: "Author Website & Content Dashboard",
+    title: "Encouraging Poetics",
+    author: "Kalandice Thomas",
+    summary:
+      "A complete author website with a dashboard she runs herself \u2014 blog, events, book pages, reader quotes and a private inbox for reader messages. Built, tested and handed over in a week, and it has not needed us since.",
+    links: [
+      { label: "Visit the author website", href: "https://encouragingpoetics.com" },
+      { label: "Read the case study", href: "/journal/case-study-encouraging-poetics" },
+    ],
+    image: "/images/books/encouraging-poetics.webp",
+  },
+  {
     id: "sri-lekha-vempati",
     kind: "Author Website & Editorial Feature",
     title: "Beyond the Rumors",

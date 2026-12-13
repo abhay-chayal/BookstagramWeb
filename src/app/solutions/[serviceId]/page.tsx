@@ -10,6 +10,7 @@ import DeliverablesList from "@/components/DeliverablesList";
 import RelatedServices from "@/components/RelatedServices";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import WorkflowTimeline from "@/components/WorkflowTimeline";
+import ServiceProof from "@/components/ServiceProof";
 import Link from "next/link";
 
 interface PageProps {
@@ -166,6 +167,9 @@ export default async function ServicePage({ params }: PageProps) {
                 <p className={styles.text}>Our proven process from discovery to final delivery.</p>
               </FadeIn>
               <WorkflowTimeline steps={solution.workflow} />
+
+              {/* Live example, where one exists. */}
+              <ServiceProof serviceId={solution.id} />
 
               <div className={styles.spacer}></div>
 

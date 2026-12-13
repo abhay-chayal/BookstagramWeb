@@ -12,6 +12,7 @@ import styles from "./ClientBooks.module.css";
  * stock photo is decoration.
  */
 const BOOKS = [
+  { title: "Encouraging Poetics", author: "Kalandice Thomas", cover: "/images/books/encouraging-poetics.webp", href: "/journal/case-study-encouraging-poetics" },
   { title: "Beyond the Rumors", author: "Sri Lekha Vempati", cover: "/images/books/beyond-the-rumors.webp", href: "/journal/introducing-beyond-the-rumors" },
   { title: "The Queen of Nordern", author: "Zari", cover: "/images/books/queen-of-nordern.webp", href: "/reviews/queen-of-nordern" },
   { title: "Faucet", author: "Mara Aurora", cover: "/images/books/faucet.webp", href: "/reviews/faucet" },

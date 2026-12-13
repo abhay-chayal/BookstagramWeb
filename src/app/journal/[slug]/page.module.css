@@ -437,3 +437,42 @@
 .articleBody a:hover {
   color: var(--color-primary-navy);
 }
+
+/* Case studies use tables; nothing did before remark-gfm was added. */
+.articleBody table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-md) 0;
+  font-size: 0.97rem;
+}
+
+.articleBody th,
+.articleBody td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--glass-border);
+  vertical-align: top;
+}
+
+.articleBody th {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent-rose);
+  border-bottom: 2px solid var(--color-accent-rose);
+}
+
+.articleBody tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Narrow screens: let the table scroll rather than break the layout. */
+@media (max-width: 600px) {
+  .articleBody table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

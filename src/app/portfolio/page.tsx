@@ -118,7 +118,7 @@ export default function PortfolioPage() {
           <StaggeredText text="The Books We’ve Worked On." className={styles.headerTitle} />
           <FadeIn delay={0.3}>
             <p className={styles.headerSubtitle}>
-              Every campaign below was built around one specific book and the readers it was written for. Each one has a full editorial review published on this site — read them and judge the work for yourself.
+              Every project below was built around one specific book and the readers it was written for — editorial reviews, launch campaigns and author websites. All of it is live. Click through and judge the work for yourself.
             </p>
           </FadeIn>
         </div>

@@ -43,7 +43,9 @@
 
 @media (min-width: 700px) {
   .row {
-    grid-template-columns: repeat(6, 1fr);
+    /* auto-fit rather than a fixed count, so adding a client does not
+       require touching the layout. */
+    grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
   }
 }
 

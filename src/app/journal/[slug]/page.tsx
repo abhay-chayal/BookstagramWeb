@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
+// GFM adds tables, which the case studies use and react-markdown ignores by default.
+import remarkGfm from "remark-gfm";
 import FadeIn from "@/components/FadeIn";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JOURNAL_CATEGORIES, JournalArticle, getPublishedArticles } from "@/data/journal";
@@ -186,6 +188,7 @@ export default async function JournalArticlePage({ params }: Props) {
         <FadeIn direction="up">
           <div className={styles.articleBody}>
             <ReactMarkdown
+              remarkPlugins={[remarkGfm]}
               components={{
                 // Retailer and author links should not navigate the reader
                 // away from the article.

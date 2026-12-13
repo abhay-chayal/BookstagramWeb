@@ -134,6 +134,136 @@ export const JOURNAL_CATEGORIES: JournalCategory[] = [
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "art-027",
+    slug: "case-study-encouraging-poetics",
+    title: "Case Study: Building Encouraging Poetics for Kalandice Thomas",
+    subtitle:
+      "An author website with a dashboard she runs herself \u2014 what we built, what we measured, and what we deliberately do not claim.",
+    excerpt:
+      "A poet who could not change her own website, a contact form silently discarding reader messages, and no search metadata. What we built instead, with every figure measured on the live site.",
+    content: `
+Kalandice Thomas is a poet writing about faith, hope and healing. She had a website. What she did not have was any way to change it.
+
+Every new event, every blog post, every corrected link meant waiting on somebody else. Her contact form showed a cheerful thank-you message and sent nothing — readers had been writing to her, and those messages were being discarded silently. And the site carried no search metadata at all, so readers looking for her by name were not finding her.
+
+This is what we built instead, and what we measured.
+
+## Where she started
+
+Three problems, in order of how much they cost her.
+
+**She could not publish.** A poet who cannot post a poem without an email to a developer will stop posting. The site was effectively frozen.
+
+**Her contact form was losing readers.** It displayed a confirmation and then dropped the message. Readers who had taken the time to write to her believed they had been heard. They had not.
+
+**She was invisible to search.** No metadata, no structured data, no sitemap. Her own name did not reliably bring up her own site.
+
+## What we set out to do
+
+Rebuild the site around a dashboard she controls — then prove it works before handing it over.
+
+## The dashboard
+
+Every public page now reads from her own content store. Publishing a post, adding an event or hiding one takes her seconds and needs nobody else.
+
+She manages blog posts and devotionals, events, her book page, resources, and reader quotes. Reader messages — including confidential prayer requests — arrive in a private inbox she alone can open, and in her email.
+
+## Making it fast
+
+Images were the whole problem. The site carried **42 MB** of them; it now carries **2.8 MB**.
+
+More importantly, that stays true after handover. Anything she uploads is compressed automatically — in testing, a **3.4 MB phone photo became 17 KB**. She does not have to think about it, which is the only way an optimisation survives contact with a real user.
+
+A return visit now loads around **24 KB**, with first paint near **1.4 seconds**.
+
+## Making it findable
+
+Page titles and descriptions throughout, plus structured data: an author record, a Book record for her collection, a BlogPosting record for each devotional, and Event records for anything with a real date.
+
+The sitemap generates from her live content, so unpublishing a post removes it rather than pointing Google at a dead page. **Nine pages submitted through Search Console and indexed.**
+
+## Making it safe
+
+Her readers send her confidential prayer requests. So rather than assume the database was configured correctly, we attacked it.
+
+Every site that talks to a database exposes a public key in its source — that is normal and by design. The question is what that key can do. We took hers and queried her database directly with it.
+
+| Attempt | Result |
+|---|---|
+| Read her private messages | **0 rows** — five existed |
+| Read her subscriber list | **0 rows** |
+| Read her published posts | 2 rows, correct — both drafts stayed invisible |
+| Publish a post as an anonymous visitor | **Rejected** |
+| Delete her book | **0 rows affected** |
+| Open any dashboard page while signed out | **Redirected to login** |
+
+The administrative key — the one that can read everything — exists only on the server and never reaches a browser.
+
+We would rather find a hole by looking for it than be told about one later.
+
+## Making it readable
+
+Her palette uses a warm gold on cream. At small sizes that measured **2.2:1** against text — well below the 4.5:1 accessibility standards ask for, and genuinely hard to read for older eyes, which describes a meaningful share of her readership.
+
+Text on light backgrounds moved to a deeper bronze at **5.7:1**, and the sage labels from 4.1:1 to **5.6:1**. Icons and anything on her dark green panels kept the original colours. The site still looks like hers. The small print can now be read.
+
+Alongside that: heading levels corrected so screen readers can navigate, descriptive alternative text on every image, and tap targets raised to the 44-pixel minimum on mobile.
+
+## Handover
+
+She was invited by email and chose her own password. Nobody else knows it — not us — and no password was ever sent in a message.
+
+Before she logged in, the dashboard was tested end to end on the live site: creating, editing, publishing, unpublishing and deleting a post, an event, a book, a resource and a reader quote; uploading an image; submitting every public form and confirming it arrived in both her inbox and the dashboard; downloading the subscriber spreadsheet. Every piece of test content was removed afterwards.
+
+She received a written guide in plain language and a walkthrough.
+
+## What it costs her to run
+
+The domain. Around **$15 a year.**
+
+Hosting, database, file storage and transactional email all sit on free tiers that comfortably cover an author's traffic. There is no monthly subscription and no fee to change her own content, because she changes it herself.
+
+## What we measured, and what we don't claim
+
+Measured on the live site:
+
+- Image weight: 42 MB to 2.8 MB
+- Uploads compressed automatically: 3.4 MB to 17 KB in testing
+- Return-visit page weight around 24 KB; first paint around 1.4 seconds
+- 9 pages indexed, with structured data for author, book and events
+- Text contrast raised from 2.2:1 to 5.7:1
+- No horizontal scrolling, one correct heading and complete alternative text on all 9 pages at phone width
+- Private data unreadable with the public key, confirmed by direct testing
+- Dashboard to live site in about a week
+
+**What we do not claim:** we did not install analytics on this project, so we have no visitor numbers, no traffic comparison and no sales figures — and we will not invent them. We can tell you precisely what was built and what was measured. For any site we build now, analytics goes on from day one with a baseline, so the next conversation includes those numbers too.
+
+## Six weeks on
+
+Live, stable, and it has not needed us once since handover.
+
+[Visit encouragingpoetics.com](https://encouragingpoetics.com) · [Plan a similar project](/contact)
+    `,
+    coverImage: "/images/work/encouraging-poetics-banner.webp",
+    category: "book-marketing",
+    tags: ["Case Study", "Author Website", "Client Work"],
+    authorName: "Bookstagram Club Editorial",
+    authorRole: "Editorial Team",
+    publishedAt: "2026-12-13",
+    readingTimeMinutes: 4,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Case Study: An Author Website the Author Actually Runs | Bookstagram Club",
+    seoDescription:
+      "How we built encouragingpoetics.com for poet Kalandice Thomas \u2014 a dashboard she manages herself, 42MB of images cut to 2.8MB, and a security test we ran against our own build.",
+    featuredBook: {
+      title: "Encouraging Poetics",
+      author: "Kalandice Thomas",
+      coverImage: "/images/books/encouraging-poetics.webp",
+      amazonUrl: "https://encouragingpoetics.com/book",
+    },
+  },
+  {
     id: "art-026",
     slug: "introducing-beyond-the-rumors",
     title: "Introducing Beyond the Rumors: The Journey from Innocence to Wisdom",
