@@ -134,7 +134,7 @@ export const JOURNAL_CATEGORIES: JournalCategory[] = [
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
-    id: "art-027",
+    id: "art-028",
     slug: "case-study-encouraging-poetics",
     title: "An Author Website the Author Actually Runs",
     subtitle:

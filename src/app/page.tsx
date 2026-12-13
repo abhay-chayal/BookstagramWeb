@@ -4,6 +4,7 @@ import Button from "@/components/Button";
 import FadeIn from "@/components/FadeIn";
 import GlassCard from "@/components/GlassCard";
 import ClientBooks from "@/components/ClientBooks";
+import FeedPreview from "@/components/FeedPreview";
 import { getPublishedArticles } from "@/data/journal";
 import styles from "./page.module.css";
 
@@ -101,6 +102,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <FeedPreview />
 
       {/* Our Process */}
       <section className={styles.process}>
