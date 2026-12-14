@@ -45,7 +45,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const entries: MetadataRoute.Sitemap = staticPaths.map(
     ({ path, priority, changeFrequency }) => ({
-      url: `${BASE_URL}${path}`,
+      // The homepage canonical resolves to the bare origin with no trailing
+        // slash, so the sitemap must say the same. Listing "/" here while the
+        // page declares the slashless form is exactly what puts a URL in
+        // Search Console's "Alternate page with proper canonical tag".
+        url: path === "/" ? BASE_URL : `${BASE_URL}${path}`,
       lastModified: now,
       changeFrequency,
       priority,
