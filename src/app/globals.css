@@ -3,6 +3,17 @@
   --color-primary-navy: #1C2530; /* Charcoal Navy from wings */
   --color-accent-rose: #C89B7B; /* Rose gold from circle */
   --color-accent-rose-hover: #b08567;
+  /* Text-only accent. #C89B7B measures 2.49:1 on white and 2.29:1 on cream,
+     well under the 4.5:1 readable text needs — the same failure we fixed on
+     a client's site and described in the Encouraging Poetics case study.
+     Same hue, darkened until it clears: 4.90:1 on white, 4.51:1 on cream.
+     Dark surfaces re-point this variable back to the light rose below,
+     because #C89B7B on navy is already 6.21:1 and the dark version is not. */
+  --color-accent-text: #996540;
+  /* The same darkened rose, for surfaces that carry white text: buttons,
+     badges, numbered steps. White on #C89B7B is 2.49:1; on this it is
+     4.90:1. Decorative fills with no text on them keep the light rose. */
+  --color-accent-solid: #996540;
   --color-bg-base: #FFFFFF; /* Clean white */
   --color-bg-alt: #F9F5F0; /* Soft cream/beige from book pages */
   /* Utility Gradients & Glassmorphism */
@@ -14,7 +25,8 @@
   --glass-border: rgba(200, 155, 123, 0.15);
   --glass-blur: blur(16px);
   --color-text-main: #1C2530;
-  --color-text-muted: #64748B;
+  --color-text-muted: #5A687C; /* was #64748B: 4.38:1 on the cream
+     background, just under the 4.5:1 bar. This clears it on both surfaces. */
   /* Body copy: softer than headings, but darker than muted for readability */
   --color-text-body: #475569;
   /* Alias kept for stylesheets that reference the rose accent by this name */

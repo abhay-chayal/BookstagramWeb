@@ -32,10 +32,13 @@
 }
 
 .breadcrumbLink:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .issueNumberBadge {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: var(--color-primary-navy);
   color: #ffffff;
   padding: 3px 10px;
@@ -124,7 +127,7 @@
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-bottom: 4px;
@@ -153,7 +156,7 @@
 
 .featuredBookAuthor {
   font-size: 0.95rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
   margin-bottom: var(--space-md);
 }
@@ -165,6 +168,9 @@
 }
 
 .bookImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   flex-shrink: 0;
   width: 140px;
   height: 210px;
@@ -223,7 +229,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, #C89B7B 0%, #B88562 100%);
+  background: linear-gradient(135deg, #996540 0%, #8A5A39 100%);
   color: #ffffff !important;
   padding: 10px 22px;
   border-radius: var(--radius-full);
@@ -286,7 +292,7 @@
   gap: 6px;
   font-size: 0.9rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
@@ -324,6 +330,9 @@
 }
 
 .artThumbWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   flex-shrink: 0;
   width: 120px;
   height: 80px;
@@ -347,7 +356,7 @@
 .artCategory {
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   display: block;
@@ -367,7 +376,7 @@
 }
 
 .artRowContent h4 a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .artRowContent p {
@@ -404,7 +413,7 @@
 
 .recAuthor {
   font-size: 0.8rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
   display: block;
   margin-bottom: 4px;
@@ -440,6 +449,9 @@
 
 /* SUBSCRIBE FOOTER */
 .subscribeFooter {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: #ffffff;
   border-radius: var(--radius-2xl);
@@ -454,7 +466,7 @@
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   margin-bottom: var(--space-xs);
@@ -482,7 +494,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: linear-gradient(135deg, #C89B7B 0%, #B88562 100%);
+  background: linear-gradient(135deg, #996540 0%, #8A5A39 100%);
   color: #ffffff !important;
   padding: 14px 34px;
   border-radius: var(--radius-full);

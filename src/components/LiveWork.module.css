@@ -14,7 +14,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -93,7 +93,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .title {
@@ -127,7 +127,7 @@
 .link {
   font-size: 0.92rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   transition: color var(--transition-fast);
 }
 

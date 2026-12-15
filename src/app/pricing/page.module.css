@@ -80,7 +80,7 @@
   top: -12px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: var(--color-accent-rose);
+  background-color: var(--color-accent-solid);
   color: var(--color-white);
   padding: 4px 16px;
   border-radius: 20px;
@@ -155,7 +155,7 @@
 
 .featureList li::before {
   content: "✓";
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-right: 12px;
   font-weight: bold;
 }
@@ -268,7 +268,7 @@
 
 .faqItem summary::after {
   content: "+";
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-size: 1.5rem;
   font-weight: normal;
   transition: transform 0.3s;

@@ -17,7 +17,7 @@
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--color-secondary-rose);
+  color: var(--color-accent-text);
   font-weight: 700;
   margin-bottom: var(--space-sm);
   padding: 4px 12px;
@@ -108,6 +108,9 @@
 }
 
 .actionCard {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: var(--color-white);
   padding: clamp(1.5rem, 4vw, 2.5rem);

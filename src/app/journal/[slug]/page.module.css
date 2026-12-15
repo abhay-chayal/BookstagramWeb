@@ -30,7 +30,7 @@
 }
 
 .breadcrumbLink:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .breadcrumbDivider {
@@ -38,7 +38,7 @@
 }
 
 .categoryBreadcrumb {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -78,6 +78,9 @@
 }
 
 .authorAvatar {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   width: 44px;
   height: 44px;
   border-radius: var(--radius-full);
@@ -118,6 +121,9 @@
 }
 
 .heroImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: relative;
   width: 100%;
   height: 480px;
@@ -242,6 +248,9 @@
 }
 
 .authorBoxAvatar {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   width: 60px;
   height: 60px;
   border-radius: var(--radius-full);
@@ -306,6 +315,9 @@
 }
 
 .relatedImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: relative;
   width: 100%;
   height: 170px;
@@ -323,7 +335,7 @@
 .relatedCategory {
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   display: block;
@@ -343,7 +355,7 @@
 }
 
 .relatedBody h3 a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .relatedBody p {
@@ -362,6 +374,9 @@
 }
 
 .newsletterCard {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: #ffffff;
   border-radius: var(--radius-2xl);
@@ -375,7 +390,7 @@
 .newsletterTag {
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   display: inline-block;
@@ -427,7 +442,7 @@
 }
 
 .articleBody a {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -460,7 +475,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   border-bottom: 2px solid var(--color-accent-rose);
 }
 

@@ -1,4 +1,7 @@
 .footer {
+  /* This surface is navy, so the darkened text accent (3.16:1 here) is the
+     wrong one; the light rose is 6.21:1 on it. */
+  --color-accent-text: var(--color-accent-rose);
   background-color: var(--color-primary-navy);
   color: var(--color-white);
   padding: var(--space-xl) 0 var(--space-md);
@@ -40,7 +43,7 @@
 .tagline {
   font-size: 0.85rem;
   letter-spacing: 0.1em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
 }
 
@@ -81,7 +84,7 @@
 }
 
 .linkGroup a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .footerBottom {

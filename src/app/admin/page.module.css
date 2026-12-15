@@ -31,7 +31,7 @@
 }
 
 .primaryBtn {
-  background-color: var(--color-accent-rose);
+  background-color: var(--color-accent-solid);
   color: #ffffff;
   padding: 10px 18px;
   border-radius: var(--radius-md);
@@ -120,7 +120,7 @@
 }
 
 .viewAllLink {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-size: 0.9rem;
   text-decoration: none;
   font-weight: 600;
@@ -176,7 +176,7 @@
 
 .categoryBadge {
   background-color: #0f172a;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   padding: 4px 10px;
   border-radius: var(--radius-sm);
   font-size: 0.75rem;
@@ -204,7 +204,7 @@
 }
 
 .tableActionLink {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-decoration: none;
   font-weight: 600;
   font-size: 0.85rem;

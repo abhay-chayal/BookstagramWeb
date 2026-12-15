@@ -13,7 +13,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -54,6 +54,9 @@
 }
 
 .code {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: var(--color-primary-navy);
   color: #e2e8f0;
   padding: var(--space-sm);

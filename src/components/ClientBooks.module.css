@@ -27,7 +27,7 @@
 .allLink {
   font-size: 0.9rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .allLink:hover {

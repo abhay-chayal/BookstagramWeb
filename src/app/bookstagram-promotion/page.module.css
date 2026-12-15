@@ -14,7 +14,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -55,7 +55,7 @@
 }
 
 .body a {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;

@@ -62,7 +62,7 @@
   font-family: monospace;
   font-weight: 700;
   background-color: #0f172a;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   padding: 3px 8px;
   border-radius: var(--radius-sm);
 }
@@ -105,7 +105,7 @@
 }
 
 .viewLink {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-decoration: none;
   font-weight: 600;
   font-size: 0.85rem;

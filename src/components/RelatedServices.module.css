@@ -48,7 +48,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .name {
@@ -69,6 +69,6 @@
 .more {
   font-size: 0.88rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-top: 4px;
 }

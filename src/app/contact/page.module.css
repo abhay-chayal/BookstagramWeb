@@ -94,7 +94,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--color-accent-rose);
+  background: var(--color-accent-solid);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -215,7 +215,7 @@
   width: 64px;
   height: 64px;
   background-color: rgba(200, 155, 123, 0.15);
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   border-radius: 50%;
   display: flex;
   align-items: center;

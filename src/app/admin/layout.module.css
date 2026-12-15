@@ -35,7 +35,7 @@
 
 .brandSubtitle {
   font-size: 0.75rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   font-weight: 600;

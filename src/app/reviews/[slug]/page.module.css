@@ -137,7 +137,7 @@
   line-height: 0.8;
   padding-top: 0.5rem;
   padding-right: 0.5rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 800;
 }
 
@@ -160,7 +160,7 @@
   position: absolute;
   left: 0;
   top: 0.1rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-size: 1.2rem;
 }
 
@@ -183,6 +183,9 @@
 }
 
 .authorBannerBadge {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   display: inline-block;
   background: var(--color-primary-navy);
   color: #ffffff;
@@ -211,7 +214,7 @@
 
 .authorBannerBtn {
   display: inline-block;
-  background: var(--color-accent-rose);
+  background: var(--color-accent-solid);
   color: #ffffff;
   padding: 0.85rem 1.75rem;
   border-radius: var(--radius-full);
@@ -269,7 +272,7 @@
 }
 
 .floatingBuyButton {
-  background: var(--color-accent-rose);
+  background: var(--color-accent-solid);
   color: var(--color-white);
   text-decoration: none;
   font-weight: 600;

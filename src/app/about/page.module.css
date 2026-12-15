@@ -44,7 +44,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -142,7 +142,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -183,7 +183,7 @@
 .problemCardNum {
   font-family: var(--font-heading);
   font-size: 2.2rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
   display: block;
 }
@@ -297,7 +297,7 @@
   gap: 6px;
   padding: 4px 12px;
   background: var(--color-bg-alt);
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   border-radius: var(--radius-full);
   font-size: 0.8rem;
   font-weight: 700;
@@ -429,7 +429,7 @@
 }
 
 .dualSideFeatures li span {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: bold;
 }
 
@@ -485,7 +485,7 @@
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-lg);
 }
 
@@ -572,6 +572,9 @@
 }
 
 .ecoSourceBadge {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   display: inline-block;
   background: var(--color-primary-navy);
   color: #ffffff;
@@ -637,7 +640,7 @@
   background: var(--color-bg-alt);
   border: 1px solid rgba(200, 155, 123, 0.3);
   border-radius: var(--radius-full);
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-sm);
   transition: transform var(--transition-normal), background-color var(--transition-normal);
 }
@@ -660,6 +663,9 @@
 }
 
 .ecoDestinationNode {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: var(--color-primary-navy);
   color: #ffffff;
   border-radius: var(--radius-xl);
@@ -690,6 +696,9 @@
    SECTION 7: OUR VISION (HORIZONTAL TRACK)
    ========================================================================== */
 .visionSection {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   padding: var(--space-xl) 0;
   background-color: var(--color-primary-navy);
   color: #ffffff;
@@ -709,7 +718,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -763,7 +772,7 @@
   display: block;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: 4px;
 }
 
@@ -788,7 +797,7 @@
   display: flex;
   align-items: center;
   gap: 4px;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-size: 1.4rem;
 }
 
@@ -852,6 +861,9 @@
 }
 
 .teamImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: relative;
   width: 100%;
   height: 320px;
@@ -882,7 +894,7 @@
 .teamRole {
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: var(--space-xs);
@@ -960,14 +972,14 @@
   background: rgba(200, 155, 123, 0.1);
   border: 1px solid rgba(200, 155, 123, 0.3);
   border-radius: var(--radius-full);
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-md);
   transition: transform var(--transition-normal), background-color var(--transition-normal), color var(--transition-normal);
 }
 
 .promiseCard:hover .promiseIcon {
   transform: scale(1.1);
-  background: var(--color-accent-rose);
+  background: var(--color-accent-solid);
   color: #ffffff;
 }
 
@@ -998,6 +1010,9 @@
 }
 
 .finalCtaBox {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: #ffffff;
   border-radius: var(--radius-2xl);

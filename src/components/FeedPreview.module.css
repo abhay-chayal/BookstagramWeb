@@ -30,7 +30,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: 10px;
 }
 
@@ -62,6 +62,9 @@
 }
 
 .primary {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   display: inline-block;
   padding: 13px 26px;
   border-radius: var(--radius-full);
@@ -73,13 +76,16 @@
 }
 
 .primary:hover {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: #2a3f5c;
 }
 
 .secondary {
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .secondary:hover {

@@ -57,6 +57,9 @@
 }
 
 .button {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   padding: 12px 14px;
   border-radius: var(--radius-sm);
   background: var(--color-primary-navy);
@@ -67,6 +70,9 @@
 }
 
 .button:hover:not(:disabled) {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: #2A3F5C;
 }
 

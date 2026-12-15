@@ -24,7 +24,7 @@
 }
 
 .link:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .current {

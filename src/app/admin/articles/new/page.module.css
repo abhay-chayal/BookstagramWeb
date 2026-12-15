@@ -15,7 +15,7 @@
 }
 
 .breadcrumbs a {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-size: 0.85rem;
   text-decoration: none;
   font-weight: 600;
@@ -34,7 +34,7 @@
 }
 
 .primaryBtn {
-  background-color: var(--color-accent-rose);
+  background-color: var(--color-accent-solid);
   color: #ffffff;
   padding: 10px 20px;
   border-radius: var(--radius-md);

@@ -104,6 +104,9 @@
 }
 
 .ctaButton {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   display: inline-block;
   padding: 14px 32px;
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);

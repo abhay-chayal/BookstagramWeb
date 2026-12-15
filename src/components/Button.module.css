@@ -13,6 +13,9 @@
 }
 
 .primary {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background-color: var(--color-primary-navy);
   color: var(--color-white);
   box-shadow: var(--shadow-md);
@@ -25,7 +28,7 @@
 }
 
 .secondary {
-  background-color: var(--color-accent-rose);
+  background-color: var(--color-accent-solid);
   color: var(--color-white);
   box-shadow: var(--shadow-md);
 }
@@ -43,6 +46,9 @@
 }
 
 .outline:hover {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background-color: var(--color-primary-navy);
   color: var(--color-white);
 }

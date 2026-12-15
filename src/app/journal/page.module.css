@@ -20,7 +20,7 @@
   display: inline-block;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   margin-bottom: var(--space-xs);
@@ -62,6 +62,9 @@
 }
 
 .featuredImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: relative;
   min-height: 380px;
   background: #1c2530;
@@ -77,6 +80,9 @@
 }
 
 .featuredBadge {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: absolute;
   top: 20px;
   left: 20px;
@@ -110,7 +116,7 @@
 }
 
 .categoryBadge {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -133,7 +139,7 @@
 }
 
 .featuredTitle a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .featuredSubtitle {
@@ -178,7 +184,7 @@
 .readMoreBtn {
   font-size: 0.95rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   transition: transform var(--transition-fast);
 }
 
@@ -233,6 +239,9 @@
 }
 
 .activePill {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: var(--color-primary-navy);
   color: #ffffff;
   border-color: var(--color-primary-navy);
@@ -291,6 +300,9 @@
 }
 
 .articleImageWrapper {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   position: relative;
   width: 100%;
   height: 220px;
@@ -312,7 +324,7 @@
   left: 12px;
   background: rgba(15, 23, 34, 0.85);
   backdrop-filter: blur(6px);
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   padding: 4px 10px;
   border-radius: var(--radius-sm);
   font-size: 0.75rem;
@@ -351,7 +363,7 @@
 }
 
 .articleTitle a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .articleExcerpt {
@@ -384,7 +396,7 @@
 .cardReadLink {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .emptyState {
@@ -414,6 +426,9 @@
 }
 
 .newsletterBox {
+  /* Dark surface: the darkened text accent is only 3.16:1 here, while
+     the light rose is 6.21:1. Re-point it for everything inside. */
+  --color-accent-text: var(--color-accent-rose);
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: #ffffff;
   border-radius: var(--radius-2xl);
@@ -428,7 +443,7 @@
   display: inline-block;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   margin-bottom: var(--space-xs);
@@ -462,7 +477,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: linear-gradient(135deg, #C89B7B 0%, #B88562 100%);
+  background: linear-gradient(135deg, #996540 0%, #8A5A39 100%);
   color: #ffffff !important;
   padding: 14px 32px;
   border-radius: var(--radius-full);

@@ -15,7 +15,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -98,7 +98,7 @@
 }
 
 .name a:hover {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .role {
@@ -108,7 +108,7 @@
 
 .work {
   font-size: 0.8rem;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
   font-weight: 600;
   margin-top: 2px;
 }
@@ -116,7 +116,7 @@
 .reviewLink {
   font-size: 0.9rem;
   font-weight: 700;
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .reviewLink:hover {

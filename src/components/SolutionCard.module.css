@@ -62,7 +62,7 @@
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--color-secondary-rose);
+  color: var(--color-accent-text);
   font-weight: 700;
   margin-bottom: 6px;
 }
@@ -103,7 +103,7 @@
 }
 
 .link:hover .footer {
-  color: var(--color-accent-rose);
+  color: var(--color-accent-text);
 }
 
 .link:hover .arrowIcon {
