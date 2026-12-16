@@ -14,7 +14,7 @@ function ContactFormContent() {
 
   // Deep links such as /contact?plan=launch preselect the enquiry type.
   // Derived at init rather than synced from an effect.
-  const PLANS = ["launch", "brand", "promotion", "editorial", "review", "website", "tech", "ads"];
+  const PLANS = ["starter-website", "reel-pack", "launch", "brand", "promotion", "editorial", "review", "website", "tech", "ads"];
   const initialInterest = planParam && PLANS.includes(planParam) ? planParam : "launch";
 
   // /contact?topic=indie-release comes from the free monthly releases list,
@@ -191,6 +191,8 @@ function ContactFormContent() {
               value={interest}
               onChange={(e) => setInterest(e.target.value)}
             >
+              <option value="starter-website">Starter Author Website ($199)</option>
+              <option value="reel-pack">Reel Pack: 3 Reels + 2 Graphics ($99)</option>
               <option value="launch">Signature Launch Campaign ($649)</option>
               <option value="promotion">Spotlight Promotion Package ($329)</option>
               <option value="brand">Author Brand &amp; Website Ecosystem ($1,199)</option>

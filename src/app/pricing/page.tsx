@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export const metadata = {
   alternates: { canonical: "/pricing" },
   title: "Pricing",
-  description: "One-time book promotion packages with no monthly retainer and no lock-in. Campaign pricing for launches, backlist promotion, and author brand building.",
+  description: "One-time book promotion packages, with starter offers from $99. No monthly retainer and no lock-in. Campaign pricing for launches, backlist promotion, and author brand building.",
 };
 
 
@@ -59,7 +59,7 @@ const faqJsonLd = {
       "name": "I only need a website, or only AI/tech work.",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That is fine — those can be booked on their own. Author websites, and our AI & technology work for bookstores, publishers, and book businesses, are scoped and quoted individually. Get in touch and tell us what you need."
+        "text": "That is fine — those can be booked on their own. Our Starter Author Website is $199. Larger custom author websites, and our AI & technology work for bookstores, publishers, and book businesses, are scoped and quoted individually. Get in touch and tell us what you need."
       }
     }
   ]
@@ -84,6 +84,59 @@ export default function PricingPage() {
       </header>
 
       <section className={styles.pricingSection}>
+        <div className="container">
+          <FadeIn direction="up">
+            <div className={styles.starterHeader}>
+              <h2>Start Here: Starter Offers</h2>
+              <p>A simple, affordable way to work with us. One-time, and everything we make is yours to keep.</p>
+            </div>
+          </FadeIn>
+          <div className={styles.addonsGrid}>
+            <FadeIn direction="up" delay={0.1} className={`${styles.pricingCard} ${styles.starterCard}`}>
+              <div className={styles.badge}>Starter</div>
+              <div className={styles.cardHeader}>
+                <h3>Starter Author Website</h3>
+                <p className={styles.price}><span className={styles.currency}>$</span>199<span className={styles.term}>one-time</span></p>
+                <p className={styles.description}>An author website that gives you a professional, central home online: one place for readers, media and bookstores to find you and your books.</p>
+              </div>
+              <ul className={styles.featureList}>
+                <li>Your books, author bio &amp; photo</li>
+                <li>Buy links to Amazon &amp; other stores</li>
+                <li>Mobile-friendly, professional design</li>
+                <li>Contact or newsletter sign-up</li>
+                <li>Set up on your own domain (you own it)</li>
+              </ul>
+              <div className={styles.cardFooter}>
+                <Button href="/contact?plan=starter-website" variant="primary" className={styles.fullWidthBtn}>Get Started</Button>
+              </div>
+            </FadeIn>
+
+            <FadeIn direction="up" delay={0.2} className={`${styles.pricingCard} ${styles.starterCard}`}>
+              <div className={styles.badge}>Starter</div>
+              <div className={styles.cardHeader}>
+                <h3>Reel Pack</h3>
+                <p className={styles.price}><span className={styles.currency}>$</span>99<span className={styles.term}>one-time</span></p>
+                <p className={styles.description}>Ready-made content for your book that you keep and can post anywhere.</p>
+              </div>
+              <ul className={styles.featureList}>
+                <li>3 short reels made for your book</li>
+                <li>2 custom graphics for your book</li>
+                <li>Sized for Instagram, TikTok &amp; Facebook</li>
+                <li>Yours to keep and post anywhere</li>
+              </ul>
+              <div className={styles.cardFooter}>
+                <Button href="/contact?plan=reel-pack" variant="primary" className={styles.fullWidthBtn}>Get Started</Button>
+              </div>
+            </FadeIn>
+          </div>
+
+          <FadeIn direction="up">
+            <div className={styles.addonsHeader}>
+              <h2>Full Campaign Packages</h2>
+            </div>
+          </FadeIn>
+        </div>
+
         <div className={`container ${styles.pricingGrid}`}>
           {/* Plan 1 */}
           <FadeIn direction="up" delay={0.1} className={styles.pricingCard}>
@@ -258,7 +311,7 @@ export default function PricingPage() {
               <details className={styles.faqItem}>
                 <summary>I only need a website, or only AI/tech work.</summary>
                 <div className={styles.faqAnswer}>
-                  <p>That is fine — those can be booked on their own. Author websites, and our AI &amp; technology work for bookstores, publishers, and book businesses, are scoped and quoted individually. Get in touch and tell us what you need.</p>
+                  <p>That is fine — those can be booked on their own. Our Starter Author Website is $199. Larger custom author websites, and our AI &amp; technology work for bookstores, publishers, and book businesses, are scoped and quoted individually. Get in touch and tell us what you need.</p>
                 </div>
               </details>
             </FadeIn>

@@ -287,3 +287,26 @@
   color: var(--color-text-muted);
   line-height: 1.6;
 }
+
+.starterHeader {
+  text-align: center;
+  margin: 0 auto var(--space-md);
+  max-width: 640px;
+}
+
+.starterHeader h2 {
+  font-size: 2rem;
+  color: var(--color-primary-navy);
+  margin-bottom: var(--space-xs);
+}
+
+.starterHeader p {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.starterCard {
+  background-color: var(--color-white);
+  border: 2px solid var(--color-accent-rose);
+  box-shadow: var(--shadow-md);
+}
