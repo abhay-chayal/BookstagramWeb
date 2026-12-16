@@ -1,0 +1,257 @@
+.planner {
+  display: block;
+}
+
+/* ---------- Input ---------- */
+.inputRow {
+  background: var(--color-bg-base);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-md);
+  max-width: 48rem;
+}
+
+.label {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.75rem;
+}
+
+.input {
+  width: 100%;
+  max-width: 20rem;
+  padding: 0.85rem 1rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-main);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+}
+
+.help {
+  margin-top: 0.6rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Verdict ---------- */
+.verdict {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+  border-left: 4px solid var(--color-text-muted);
+  max-width: 64ch;
+}
+
+.verdictWarn {
+  border-left-color: #B4532A;
+  background: #FDF4EF;
+}
+
+.verdictOk {
+  border-left-color: #2F6B4F;
+  background: #F1F7F3;
+}
+
+.verdictHeading {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.5rem;
+}
+
+.verdict p {
+  color: var(--color-text-body);
+  line-height: 1.7;
+}
+
+.verdict p + p {
+  margin-top: 0.7rem;
+}
+
+/* ---------- Summary ---------- */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+  max-width: 48rem;
+}
+
+.summaryItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: var(--space-sm);
+  background: var(--color-bg-alt);
+  border-radius: var(--radius-sm);
+}
+
+.summaryValue {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-text-main);
+}
+
+.summaryLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Actions ---------- */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.copyButton {
+  padding: 0.8rem 1.75rem;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-white);
+  background: var(--color-accent-solid);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.copyButton:hover {
+  background: var(--color-primary-navy);
+  transform: translateY(-2px);
+}
+
+.copyButton:focus-visible {
+  outline: 2px solid var(--color-primary-navy);
+  outline-offset: 3px;
+}
+
+.helpLink {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--color-accent-text);
+  text-decoration: none;
+}
+
+.helpLink:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Timeline ---------- */
+.timeline {
+  margin-top: var(--space-lg);
+}
+
+.phase + .phase {
+  margin-top: var(--space-lg);
+}
+
+.phaseHead {
+  margin-bottom: var(--space-md);
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--color-accent-rose);
+}
+
+.phaseTitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-text-main);
+}
+
+.phaseBlurb {
+  margin-top: 0.3rem;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-md);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+/* A date that has gone by is dimmed, not hidden: the user still needs to see
+   what the schedule wanted, to judge what to do about it. */
+.itemPast {
+  opacity: 0.55;
+}
+
+.itemDate {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.15rem;
+}
+
+.itemDateValue {
+  font-weight: 600;
+  color: var(--color-text-main);
+  font-size: 0.9375rem;
+}
+
+.itemRelative {
+  font-size: 0.8125rem;
+  color: var(--color-accent-text);
+  font-weight: 600;
+}
+
+.itemTitle {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.3rem;
+}
+
+.itemDetail {
+  color: var(--color-text-body);
+  line-height: 1.7;
+}
+
+.itemNote {
+  margin-top: 0.5rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--glass-border);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .itemDate {
+    flex-direction: row;
+    gap: 0.6rem;
+    align-items: baseline;
+  }
+  .inputRow {
+    padding: var(--space-sm);
+  }
+}

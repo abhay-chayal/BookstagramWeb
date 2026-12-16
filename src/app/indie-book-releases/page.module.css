@@ -1,0 +1,196 @@
+.main {
+  padding-top: 0;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--gradient-subtle);
+  /* The navbar is fixed, not sticky, so every page reserves its own top
+     space. 6rem matches the rest of the site; 4rem put the breadcrumbs
+     under the nav bar. */
+  padding: 6rem 0 var(--space-md);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+  line-height: 1.08;
+  color: var(--color-text-main);
+  margin: var(--space-sm) 0 var(--space-xs);
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-text-body);
+  max-width: 62ch;
+}
+
+.gapNote {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-bg-base);
+  border: 1px solid var(--glass-border);
+  border-left: 3px solid var(--color-accent-rose);
+  border-radius: var(--radius-md);
+  max-width: 72ch;
+}
+
+.gapHeading {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--color-text-main);
+  margin-bottom: var(--space-xs);
+}
+
+.gapNote p {
+  color: var(--color-text-body);
+  line-height: 1.75;
+}
+
+.gapNote p + p {
+  margin-top: 0.85rem;
+}
+
+/* ---------- Open call ----------
+   Dark surface, so the accent token points back at the light rose:
+   #996540 on navy is 3.16:1, while #C89B7B is 6.21:1. */
+.openCall {
+  --color-accent-text: var(--color-accent-rose);
+  background: var(--gradient-primary);
+  padding: var(--space-lg) 0;
+}
+
+.openCallInner {
+  max-width: 64ch;
+}
+
+.openEyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent-text);
+  margin-bottom: 0.75rem;
+}
+
+.openHeading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  line-height: 1.2;
+  color: var(--color-white);
+  margin-bottom: var(--space-xs);
+}
+
+.openBody {
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.75;
+  margin-bottom: var(--space-md);
+}
+
+.openCta {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  background: var(--color-accent-rose);
+  color: var(--color-primary-navy);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.openCta:hover {
+  background: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* ---------- Editions ---------- */
+.editions {
+  padding: var(--space-lg) 0 var(--space-md);
+}
+
+.sectionHeading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--color-text-main);
+  margin-bottom: var(--space-md);
+}
+
+.editionList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--space-sm);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.editionItem {
+  margin: 0;
+}
+
+.editionLink {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.editionLink:hover {
+  border-color: var(--color-accent-rose);
+  transform: translateY(-2px);
+}
+
+.editionMonth {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--color-text-main);
+}
+
+.editionMeta {
+  font-size: 0.875rem;
+  color: var(--color-accent-text);
+  font-weight: 600;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  padding: var(--space-md) 0 var(--space-lg);
+  background: var(--color-bg-alt);
+}
+
+.faqList {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 76ch;
+  margin: 0;
+}
+
+.faqItem {
+  border-top: 1px solid var(--glass-border);
+  padding-top: var(--space-sm);
+}
+
+.faqQ {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.4rem;
+}
+
+.faqA {
+  margin: 0;
+  color: var(--color-text-body);
+  line-height: 1.75;
+}
+
+@media (max-width: 640px) {
+  .gapNote {
+    padding: var(--space-sm);
+  }
+}

@@ -1,0 +1,91 @@
+.main {
+  padding-top: 0;
+  min-height: 60vh;
+}
+
+.hero {
+  background: var(--gradient-subtle);
+  /* The navbar is fixed, not sticky, so every page reserves its own top
+     space. 6rem matches the rest of the site; 4rem put the breadcrumbs
+     under the nav bar. */
+  padding: 6rem 0 var(--space-md);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  color: var(--color-text-main);
+  margin: var(--space-sm) 0 var(--space-xs);
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-text-body);
+  max-width: 58ch;
+}
+
+.grid {
+  padding: var(--space-lg) 0;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.item {
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: var(--space-md);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-accent-rose);
+  transform: translateY(-3px);
+}
+
+.status {
+  align-self: flex-start;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-full);
+  background: var(--color-accent-solid);
+  color: var(--color-white);
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--color-text-main);
+}
+
+.cardBlurb {
+  color: var(--color-text-body);
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.cardCta {
+  font-weight: 600;
+  color: var(--color-accent-text);
+}

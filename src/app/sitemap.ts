@@ -3,6 +3,7 @@ import { getAllSolutions } from "@/data/solutions";
 import { reviewsData } from "@/data/reviews";
 import { getPublishedArticles } from "@/data/journal";
 import { NEWSLETTER_ISSUES } from "@/data/newsletter";
+import { getLiveEditions } from "@/data/releases";
 import { SITE_URL } from "@/lib/site";
 
 // Regenerated daily so scheduled articles appear on their publication date
@@ -40,6 +41,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/journal", priority: 0.7, changeFrequency: "weekly" },
     { path: "/reviews", priority: 0.7, changeFrequency: "weekly" },
     { path: "/newsletter", priority: 0.6, changeFrequency: "weekly" },
+    { path: "/indie-book-releases", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/tools", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/tools/book-launch-timeline", priority: 0.8, changeFrequency: "monthly" },
     { path: "/community", priority: 0.5, changeFrequency: "monthly" },
   ];
 
@@ -83,6 +87,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     });
   }
+  // Monthly release editions. Each carries its own publication date so a
+  // crawler can see which month actually changed.
+  for (const edition of getLiveEditions()) {
+    entries.push({
+      url: `${BASE_URL}/indie-book-releases/${edition.slug}`,
+      lastModified: publishedDate(edition.publishedAt),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+  }
+
   // Client campaign reviews outrank the classics archive.
   for (const review of reviewsData) {
     entries.push({

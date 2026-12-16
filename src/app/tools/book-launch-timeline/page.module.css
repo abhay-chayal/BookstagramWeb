@@ -1,0 +1,120 @@
+.main {
+  padding-top: 0;
+}
+
+.hero {
+  background: var(--gradient-subtle);
+  /* The navbar is fixed, not sticky, so every page reserves its own top
+     space. 6rem matches the rest of the site; 4rem put the breadcrumbs
+     under the nav bar. */
+  padding: 6rem 0 var(--space-md);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  color: var(--color-text-main);
+  margin: var(--space-sm) 0 var(--space-xs);
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-text-body);
+  max-width: 60ch;
+}
+
+.freeNote {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  max-width: 60ch;
+}
+
+.plannerSection {
+  padding: var(--space-md) 0 var(--space-lg);
+}
+
+/* ---------- Method ---------- */
+.method {
+  background: var(--color-bg-alt);
+  padding: var(--space-lg) 0;
+}
+
+.methodInner {
+  max-width: 70ch;
+}
+
+.methodHeading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--color-text-main);
+  margin-bottom: var(--space-sm);
+}
+
+.method p {
+  color: var(--color-text-body);
+  line-height: 1.8;
+}
+
+.method p + p {
+  margin-top: 1rem;
+}
+
+.methodCaveat {
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-bg-base);
+  border-left: 3px solid var(--color-accent-rose);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  padding: var(--space-lg) 0;
+}
+
+.faqHeading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--color-text-main);
+  margin-bottom: var(--space-md);
+}
+
+.faqList {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 76ch;
+  margin: 0;
+}
+
+.faqItem {
+  border-top: 1px solid var(--glass-border);
+  padding-top: var(--space-sm);
+}
+
+.faqQ {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.4rem;
+}
+
+.faqA {
+  margin: 0;
+  color: var(--color-text-body);
+  line-height: 1.75;
+}
+
+.related {
+  margin-top: var(--space-md);
+  max-width: 76ch;
+  color: var(--color-text-body);
+  line-height: 1.7;
+}
+
+.related a {
+  color: var(--color-accent-text);
+  font-weight: 600;
+}
