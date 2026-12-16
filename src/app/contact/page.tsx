@@ -17,11 +17,20 @@ function ContactFormContent() {
   const PLANS = ["launch", "brand", "promotion", "editorial", "review", "website", "tech", "ads"];
   const initialInterest = planParam && PLANS.includes(planParam) ? planParam : "launch";
 
+  // /contact?topic=indie-release comes from the free monthly releases list,
+  // which is not a service enquiry. Prefilling the message means the
+  // submission arrives with the fields we need instead of as a blank note.
+  const topicParam = searchParams.get("topic");
+  const initialMessage =
+    topicParam === "indie-release"
+      ? "Submitting a book for the indie releases list.\n\nTitle:\nAuthor name:\nGenre:\nRelease date:\nOne sentence about the book:\nWhere it can be bought:\nYour Instagram handle (optional):"
+      : "";
+
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [bookTitle, setBookTitle] = useState("");
   const [interest, setInterest] = useState(initialInterest);
-  const [message, setMessage] = useState("");
+  const [message, setMessage] = useState(initialMessage);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
