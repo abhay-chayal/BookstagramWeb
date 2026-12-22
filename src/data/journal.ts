@@ -223,7 +223,7 @@ Live, stable, and it hasn't needed us once since handover. Which, for an author 
     status: "published",
     seoTitle: "An Author Website the Author Actually Runs | Bookstagram Club",
     seoDescription:
-      "How we built encouragingpoetics.com for poet Kalandice Thomas \u2014 a site she updates herself, loads fast, and can be found on. What we measured, and what we will not claim.",
+      "How we built encouragingpoetics.com for poet Kalandice Thomas: a site she updates herself, loads fast and can be found on. With what we measured.",
     featuredBook: {
       title: "Encouraging Poetics",
       author: "Kalandice Thomas",
@@ -378,6 +378,8 @@ The future of reading is not a zero-sum war between digital convenience and phys
     readingTimeMinutes: 6,
     isFeatured: true,
     status: "published",
+    seoDescription:
+      "Screens were supposed to replace paper. Instead readers are building home libraries. Why the physical book is still the best reading technology made.",
     relatedArticleSlugs: ["the-art-of-the-bookshelf", "why-we-reread-classics"],
   },
 
@@ -447,6 +449,8 @@ That involvement is the pleasure. The twist is just the moment you find out whet
     readingTimeMinutes: 2,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "What makes a reader love being lied to? The subtle clues, psychological fractures and craft behind fiction's greatest untrustworthy storytellers.",
   },
 
   // 3. BOOKS (Feature 2)
@@ -605,6 +609,8 @@ That is worth more than any individual sentence in it.
     readingTimeMinutes: 2,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "What happens in the first two minutes of a novel? Iconic opening chapters analysed for the balance between tone, mystery and character stakes.",
   },
 
   // 5. AUTHORS (Feature 1)
@@ -637,6 +643,8 @@ Read our full case study on the release campaign and discover the emotional core
     readingTimeMinutes: 5,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "Author Justin Cook on writing through catastrophe, truth-telling inside correctional systems, and finding an authentic literary voice.",
   },
 
   // 6. AUTHORS (Feature 2)
@@ -852,6 +860,8 @@ is a career. The second is a number.
     readingTimeMinutes: 3,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "You do not need to dance on TikTok to build a readership. How to build lasting connection through aesthetic storytelling and editorial newsletters.",
   },
 
   // 9. AUTHORS (Feature 5)
@@ -1850,6 +1860,8 @@ in release week. They are the ones who never stopped.
     readingTimeMinutes: 3,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "Most authors abandon a book after release month. How backlist revivals, price promotions and fresh visual assets earn money for years afterwards.",
   },
 
   // 23. BOOK MARKETING (Strategy 1)
@@ -2089,6 +2101,8 @@ With over 85,000 devoted followers, literary curator Clara shares the secrets of
     readingTimeMinutes: 5,
     isFeatured: false,
     status: "published",
+    seoDescription:
+      "What makes a bookstagrammer fall for a manuscript, and how authors can build genuine, non-transactional relationships with book influencers.",
   },
   {
     id: "art-027",
