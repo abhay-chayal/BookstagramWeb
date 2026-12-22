@@ -91,7 +91,7 @@ export default async function JournalArticlePage({ params }: Props) {
     "@type": "BlogPosting",
     headline: article.title,
     description: article.excerpt,
-    image: [article.coverImage],
+    image: [absoluteUrl(article.coverImage)],
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: [

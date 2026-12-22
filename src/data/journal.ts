@@ -2261,6 +2261,9 @@ rates.
 **Worth it when** you will keep posting after the paid month ends. Content
 bursts that stop suddenly rarely build an audience.
 
+For Instagram specifically, priced route by route with worked budgets, see
+[How Much Does It Cost to Promote a Book on Instagram?](/journal/cost-to-promote-a-book-on-instagram).
+
 ## Paid features on book accounts: $50 to $5,000+
 
 - Mid-size accounts (5,000 to 50,000 followers): **$50 to $400 a post**.
@@ -2270,6 +2273,10 @@ bursts that stop suddenly rarely build an audience.
 posts and check the likes and real comments. An account with 100,000 followers
 and twelve comments a post is not reaching 100,000 readers. Ask for recent
 reach numbers, and expect the post to be labelled as a paid partnership.
+
+Rate ranges by account size, the engagement sum to run before you pay, and the
+disclosure rules are in
+[What Do Bookstagrammers Charge to Promote a Book?](/journal/what-do-bookstagrammers-charge).
 
 ## Facebook and Instagram ads: $150+ ad budget, plus setup
 
@@ -2362,7 +2369,7 @@ know what you are paying for, and you own what you get.
     seoTitle: "How Much Does Book Marketing Cost in 2026? Real Prices for Authors",
     seoDescription:
       "Real 2026 prices for book marketing: author websites, Amazon page optimisation, book trailers, social media, paid features, Facebook ads and full packages.",
-    relatedArticleSlugs: ["facebook-ads-for-authors-honest-numbers", "demystifying-the-arc-campaign", "the-backlist-revival-strategy"],
+    relatedArticleSlugs: ["cost-to-promote-a-book-on-instagram", "what-do-bookstagrammers-charge", "facebook-ads-for-authors-honest-numbers"],
   },
 
   // 30. BOOK MARKETING (Facebook ads)
@@ -2488,8 +2495,353 @@ For the wider picture of what each kind of marketing costs, see
     status: "published",
     seoTitle: "Facebook Ads for Authors: Real Costs, Royalties and When Ads Pay Off",
     seoDescription:
-      "The honest numbers behind Facebook and Instagram ads for books: royalties per sale, cost per click, cost per sale, and why series and promotions are where ads work.",
-    relatedArticleSlugs: ["how-much-does-book-marketing-cost", "the-backlist-revival-strategy", "building-an-author-newsletter-ecosystem"],
+      "The honest numbers behind Facebook and Instagram ads for books: royalties per sale, cost per click, cost per sale, and where ads actually pay off.",
+    relatedArticleSlugs: ["how-much-does-book-marketing-cost", "cost-to-promote-a-book-on-instagram", "the-backlist-revival-strategy"],
+  },
+
+  // 31. BOOK MARKETING (Instagram promotion cost)
+  {
+    id: "art-031",
+    slug: "cost-to-promote-a-book-on-instagram",
+    title: "How Much Does It Cost to Promote a Book on Instagram?",
+    subtitle: "Every route, priced: free review copies, paid posts from book accounts, ads you run yourself, content production and done-for-you campaigns.",
+    excerpt: "What it really costs to promote a book on Instagram in 2026, from a free ARC campaign to a $3,000 launch, with worked budgets at $0, $200, $500 and $1,000.",
+    content: `
+Instagram is where most indie authors try first, and the price range there is
+wider than for almost any other kind of book marketing. You can promote a book
+for nothing but your own time, or spend $3,000 in a launch month. Both are
+real options, and the cheap one is not always the weaker one.
+
+Here is what each route costs in late 2026, and what you get for it.
+
+The figures below come from published price lists, author-marketing guides and
+freelance marketplaces. Most of those sources sell the service they are
+pricing, and a few of the numbers come from a single author's campaign rather
+than a survey. Treat every range as a starting point, not a quote.
+
+## The short answer
+
+| How you promote | What it costs |
+|---|---|
+| Review copies sent to book accounts (ARCs) | Free, or up to about $60 in postage for print |
+| A paid post or reel from a mid-size book account | $50 to $400 |
+| A paid post from a very large account | $500 to $5,000+ |
+| Instagram ads you run yourself | From $5 a day; $200 to $1,000 across a launch |
+| Ads set up by an author-focused service | About $199 setup plus 15% of the ad budget |
+| Content production: reels, feed posts, captions | $90 to $1,500, depending who makes it |
+| A done-for-you launch campaign | $300 to $3,000 |
+
+Most authors combine two or three of these. The order you buy them in matters
+more than the total.
+
+## Route one: review copies, free to about $60
+
+Send advance copies to book accounts in your genre and ask for an honest
+review. Ebook copies cost nothing to send. Print copies cost postage, so a
+batch of ten paperbacks in the US runs to roughly $40 to $60.
+
+Guides that run these campaigns report that **30% to 50%** of accounts who
+accept a free copy go on to post about it. That figure comes from people who
+sell ARC services, so treat it as optimistic, and assume you need to contact
+three accounts for every post you want.
+
+**Worth it when** you have four to six weeks before release and the time to
+write individual messages. A copy-pasted pitch to fifty accounts gets ignored.
+
+**The hidden cost is your time.** Finding accounts that genuinely read your
+genre, writing to each one, tracking who said yes and following up is a real
+job. Budget a few hours a week.
+
+## Route two: paid posts from book accounts, $50 to $5,000
+
+Paid features are the biggest single line item for most authors on Instagram,
+and the one where money is most often wasted.
+
+- Mid-size accounts, roughly 5,000 to 50,000 followers: **$50 to $400** a post.
+- Very large accounts: **$500 to $5,000+**.
+- Accounts under about 5,000 followers mostly do not charge at all, and
+  usually prefer a free copy.
+
+Published rates disagree wildly, and no source is authoritative. One UK guide
+lists £100 to £500 a reel. Another estimate works out at $100 to $200 per
+10,000 followers. A creator-marketing firm quotes $20,000 to $80,000 for
+accounts above two million followers, which tells you those figures are
+written for publishers, not authors.
+
+**The follower count is the wrong thing to pay for.** We wrote a full guide to
+pricing and vetting these accounts in
+[What Do Bookstagrammers Charge to Promote a Book?](/journal/what-do-bookstagrammers-charge),
+including how to check whether an account's followers are real before you send
+anyone money.
+
+## Route three: ads you run yourself, from $5 a day
+
+Instagram ads start at about **$5 a day**. Launch budgets suggested by author
+guides land between **$200 and $1,000** across a campaign, with $150 a common
+minimum for a first test.
+
+On cost, one author published their own Instagram figures from late 2026: a
+cost per lead of about **€1.50** from reels, and **€15 to €20 per 1,000
+impressions**. That is one campaign in one niche, not a benchmark, but it is at
+least a real number rather than an agency estimate.
+
+What matters more than the cost per click is what happens after it. Several
+guides make the same point, and it matches what the royalty maths says:
+**Instagram ads rarely pay for themselves on direct sales of a single book
+under about $15.** A $3.99 ebook earns you roughly $2.70. If a sale costs $6 to
+$60 to buy, the arithmetic does not close.
+
+Ads do work for three things:
+
+1. **Building an email list.** A free chapter or short story in exchange for an
+   address commonly costs $1 to $3 a subscriber, and the list is yours.
+2. **Series.** When one reader is worth five books instead of one, the sums
+   change completely.
+3. **Price promotions.** A $0.99 or free first book converts far more clicks.
+
+The full breakdown is in
+[Facebook Ads for Authors: The Honest Numbers](/journal/facebook-ads-for-authors-honest-numbers).
+
+## Route four: content production, $90 to $1,500
+
+Whichever route you choose, something has to be posted. Making it costs:
+
+- **Marketplace reels from about $90.** Quality varies hugely; always check
+  samples in your genre.
+- **Freelance video, $800 to $3,000** for a polished trailer.
+- **Social media management, $300 to $1,500 a month** at general freelance
+  rates.
+- **Four custom reels, $800 to $1,500** at general business rates.
+- **AI video tools, about $19 to $29 a video** if you make your own.
+
+**Vertical and short wins.** A 15 to 45 second reel that hooks in the first two
+seconds outperforms a beautiful two-minute trailer that nobody finishes.
+
+## Four budgets that actually work
+
+**$0.** Set up your own account properly, post three times a week, and run an
+ARC campaign by hand. Send ebook copies. This is the slowest route and the one
+most authors underrate.
+
+**$200.** One good reel (roughly $90 to $150) plus postage for ten print ARCs.
+Use the reel everywhere: your own posts, your website, your newsletter, and
+later in an ad.
+
+**$500.** A reel, a set of launch-month feed posts, and one paid feature on a
+mid-size account you have actually vetted. Keep $100 back for a small ad test
+on whichever post performs best organically.
+
+**$1,000 and up.** Either a done-for-you launch campaign, or ads plus content
+if you have a series. At this level, pick one or the other. Splitting $1,000
+across both usually buys too little of each to learn anything.
+
+## What Instagram promotion cannot do
+
+Being straight about this saves money:
+
+- It will not reliably sell a standalone, full-price book at a profit through
+  ads alone.
+- It will not fix a weak Amazon page. Every post sends readers there. Fix the
+  description and categories first.
+- It will not produce reviews on demand. Paid reviews break Amazon's rules and
+  can get your existing reviews removed.
+- It will not work in a two-week burst. Discovery compounds, or it does not
+  happen.
+
+## Red flags at any price
+
+- **Guaranteed sales, rankings or bestseller status.** Nobody can promise these.
+- **Pricing quoted purely on follower count**, with no reach or engagement
+  figures offered.
+- **No paid-partnership label.** Paid posts have to be disclosed. If an account
+  offers to hide that, both of you have a problem.
+- **Monthly retainers with no listed deliverables.**
+
+If you want the broader picture, with websites, Amazon pages and full
+packages priced alongside this,
+[How Much Does Book Marketing Cost in 2026?](/journal/how-much-does-book-marketing-cost)
+covers every service.
+
+> **Want the Instagram side handled for you?** Our one-time packages bundle the
+> reel, the launch-month content, the review and the campaign plan, with no
+> monthly retainer. [See our packages and prices →](/pricing)
+`,
+    coverImage: "/images/stock/u-1481627834876-b7833e8f5570-1200.jpg",
+    category: "book-marketing",
+    tags: ["Instagram Marketing", "Book Marketing", "Pricing", "Indie Authors"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-22",
+    readingTimeMinutes: 7,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "How Much Does It Cost to Promote a Book on Instagram?",
+    seoDescription:
+      "What promoting a book on Instagram really costs: free ARC campaigns, paid posts from $50, ads from $5 a day, and budgets at $200, $500 and $1,000.",
+    relatedArticleSlugs: ["what-do-bookstagrammers-charge", "how-much-does-book-marketing-cost", "facebook-ads-for-authors-honest-numbers"],
+  },
+
+  // 32. BOOK MARKETING (bookstagrammer rates)
+  {
+    id: "art-032",
+    slug: "what-do-bookstagrammers-charge",
+    title: "What Do Bookstagrammers Charge to Promote a Book?",
+    subtitle: "Real rate ranges by account size, why the follower count is the wrong thing to pay for, and how to check an account is genuine before you send money.",
+    excerpt: "Typical bookstagrammer rates in 2026, how to work out what a post is actually worth from engagement rather than followers, and the checks to run before you pay.",
+    content: `
+Somewhere between finishing your book and launching it, an account with a
+hundred thousand followers will offer to feature it for $300. Whether that is
+a bargain or a waste depends entirely on numbers that are not in the pitch.
+
+This is what book accounts charge, and how to work out what any particular one
+is worth to you.
+
+A warning on sources first. There is no rate card for this industry. The
+figures below are gathered from marketing guides, creator directories and
+author forums, they disagree with each other, and many are years old. Use them
+to know when you are being quoted something strange, not as a price list.
+
+## The ranges, by account size
+
+| Account size | Typical asking price per post or reel |
+|---|---|
+| Under 5,000 followers (nano) | Usually nothing; a free copy is the norm |
+| 5,000 to 50,000 (micro to mid) | $50 to $400 |
+| 50,000 to 500,000 | $300 to $1,000 |
+| Over 500,000 | $500 to $5,000+ |
+
+Two useful cross-checks appear in the sources. One guide prices mid-tier posts
+at £20 to £200. Another works out to roughly **$100 to $200 per 10,000
+followers**, which is a reasonable sanity test: an account with 40,000
+followers asking $1,200 is asking three times the going rate.
+
+Accounts under about 5,000 followers mostly do not charge, and in much of the
+community being asked to pay for a review is considered poor form. That is
+worth knowing before you open with money.
+
+## The follower count is the wrong thing to pay for
+
+This is the single most expensive mistake authors make.
+
+Follower counts can be bought. They have been cheap for years, they are sold
+openly, and an account that bought them four years ago still shows the number
+today. What it does not show is that nobody is watching.
+
+So before you pay anyone, work out the engagement rate:
+
+**(average likes + comments on the last ten posts) ÷ followers × 100**
+
+Commonly cited benchmarks for Instagram put a healthy rate somewhere between
+**1% and 3%**, with smaller accounts usually higher than large ones. These are
+rules of thumb from marketing blogs rather than published research, but the
+shape is right, and the extremes are what you are looking for.
+
+What that looks like in practice:
+
+- An account with **10,000 followers and 250 likes a post** is at 2.5%. That is
+  a genuine audience.
+- An account with **100,000 followers and 120 likes a post** is at 0.12%. The
+  followers are almost certainly not real, and you would be paying for a number
+  on a screen.
+
+The second account will still quote you more than the first.
+
+## Five checks to run before you pay
+
+1. **Open the last ten posts and look at the comments.** Real readers write
+   about the book. Bought engagement writes "nice", "great post" and emoji, or
+   nothing at all.
+2. **Check the follower-to-engagement ratio** using the sum above. Anything
+   under about 0.5% deserves a direct question.
+3. **Ask for reach and views, not followers.** Every account can see its own
+   insights. An account that will not screenshot them is telling you something.
+4. **Look at who follows them.** If a large share of followers have no posts,
+   no profile picture and follow thousands of accounts, that is a bought
+   audience.
+5. **Check whether they read your genre.** An account posting dark romance
+   every day will not sell your literary memoir, however real the audience is.
+
+An account that passes all five and has 8,000 followers is worth more to you
+than one that fails them and has 200,000.
+
+## What you should get for the money
+
+Agree these in writing before you pay:
+
+- **What is posted**: a feed post, a reel, a story, or a set.
+- **When**, and how long a story stays up.
+- **Whether you can reuse it** on your own account and website. This matters
+  more than authors expect; a good reel is worth having permanently.
+- **Whether a review is honest or guaranteed positive.** If it is guaranteed,
+  it is an advertisement, and readers can tell.
+- **Reach figures afterwards**, as a screenshot of the post insights.
+
+## The disclosure rules almost nobody mentions
+
+In the US, paid book posts fall under the FTC's Endorsement Guides, revised in
+June 2023. Three points matter for authors:
+
+- **A free book counts.** Sending a review copy creates a material connection
+  that has to be disclosed, even though no money changed hands. The common
+  belief that gifted collaborations are exempt is wrong.
+- **Instagram's paid-partnership tag on its own may not be enough.** Legal
+  commentary on the guides holds that relying only on the platform label,
+  without a clear disclosure in the post itself, is often insufficient. The
+  disclosure should sit in the first three lines of the caption, before the
+  "more" cut-off.
+- **In video, say it as well as showing it.** A caption alone does not cover a
+  reel, and audio alone does not either, because plenty of people watch on
+  mute.
+
+Responsibility is shared. If you are paying, asking for proper disclosure in
+writing protects you too. None of the sources we found addressed books
+specifically, so for anything consequential read the FTC's Endorsement Guides,
+16 CFR Part 255, directly.
+
+## The free route is not the weak route
+
+Thirty to sixty accounts in your genre, in the 5,000 to 50,000 range, sent a
+free copy four to six weeks before release, with an individual message to each,
+will usually out-perform a single $300 paid feature. It costs you time instead
+of money, and the posts read as genuine because they are.
+
+Our [ARC campaign guide](/journal/demystifying-the-arc-campaign) walks through
+how to run one.
+
+## Red flags
+
+- **A rate quoted before you have said anything about the book.**
+- **Follower counts offered as the only evidence of reach.**
+- **A guaranteed five-star review**, or a guaranteed sales figure.
+- **Any offer to skip the paid-partnership label.**
+- **Payment in full up front** to an account with no track record you can check.
+
+Paying a book account can work well. It works when you have checked that the
+audience exists, agreed what you are getting, and priced it against what a
+reader is actually worth to you.
+
+For the other routes and what each costs, see
+[How Much Does It Cost to Promote a Book on Instagram?](/journal/cost-to-promote-a-book-on-instagram),
+or [How Much Does Book Marketing Cost in 2026?](/journal/how-much-does-book-marketing-cost)
+for every service priced side by side.
+
+> **Prefer it handled by one studio?** Our packages include the content, the
+> review and the launch plan as one one-time fee, and you keep everything we
+> make. [See our packages and prices →](/pricing)
+`,
+    coverImage: "/images/stock/u-1519682337058-a94d519337bc-1200.jpg",
+    category: "book-marketing",
+    tags: ["Bookstagram", "Instagram Marketing", "Pricing", "Indie Authors"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-22",
+    readingTimeMinutes: 7,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "What Do Bookstagrammers Charge to Promote a Book?",
+    seoDescription:
+      "Typical bookstagrammer rates by account size, why follower counts mislead, the engagement sum to run before you pay, and the rules for paid book posts.",
+    relatedArticleSlugs: ["cost-to-promote-a-book-on-instagram", "how-much-does-book-marketing-cost", "demystifying-the-arc-campaign"],
   },
 ];
 
