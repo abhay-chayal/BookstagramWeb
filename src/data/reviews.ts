@@ -9,7 +9,8 @@ export interface Review {
   bookTitle: string;
   author: string;
   reviewer: string;
-  rating: string;
+  /** Leave out until someone has read the book; no badge or schema rating is shown. */
+  rating?: string;
   coverImage: string;
   amazonLink: string;
   /** True for books we ran an actual campaign for, as opposed to the
@@ -19,6 +20,68 @@ export interface Review {
 }
 
 export const reviewsData: Review[] = [
+  {
+    id: "beyond-the-rumors",
+    clientWork: true,
+    bookTitle: "Beyond the Rumors: The Journey from Innocence to Wisdom",
+    author: "Sri Lekha Vempati",
+    reviewer: "Bookstagram Club",
+    coverImage: "/images/books/beyond-the-rumors.webp",
+    amazonLink: "https://a.co/d/09p0pnDO",
+    sections: [
+      {
+        title: "Introduction",
+        type: "text",
+        content: [
+          "Beyond the Rumors: The Journey from Innocence to Wisdom is a work of contemporary fiction by Sri Lekha Vempati about what remains after a childhood is quietly broken, and what it takes to become someone new without forgetting who you used to be. It is a character-driven novel that follows one woman’s life across years, cities and relationships, with healing, trust and self-worth at its heart."
+        ]
+      },
+      {
+        title: "Plot & Narrative",
+        type: "text",
+        content: [
+          "The story begins with Grace at fifteen years old, certain she lives in the happiest family in the world. A single afternoon, a forgotten yoga mat and a classmate’s obsession change that. Her innocence is misused in ways she is too young to understand, and the wounds stay with her long after the whispers fade.",
+          "The novel then follows Grace into adulthood. She has learned to survive in silence, has loved someone whose selflessness cost him everything, and has left a home that promised safety but gave her fear. Just as she builds a new life in a new city and a new career, the past she thought she had escaped returns to her life “wearing a name tag and a smile.” From there the story follows her across cities, careers and heartbreaks."
+        ]
+      },
+      {
+        title: "Themes",
+        type: "list",
+        content: [
+          "**Rumors and misunderstandings:** how other people’s versions of a story can shape a life.",
+          "**Trust:** what happens when the people meant to protect us cannot, and whether broken trust can be rebuilt on our own terms.",
+          "**Healing:** presented not as a straight line but as something messier, slower and braver than we expect.",
+          "**Relationships and friendship:** love, loss and the people who shape our path.",
+          "**Self-discovery:** the move from innocence to wisdom, and the strength it takes to finally say enough."
+        ]
+      },
+      {
+        title: "What Readers Can Expect",
+        type: "text",
+        content: [
+          "The book describes itself as told “with unflinching honesty and quiet hope”, and that pairing sets the tone. The story spans years rather than a single crisis, following Grace through childhood, adulthood, work and love. Readers should expect an emotional, character-led story rather than a fast-paced thriller, with hope running underneath the difficult moments.",
+          "The novel deals with harm experienced in childhood and its long shadow. It treats these themes as part of a larger story about recovery and resilience."
+        ]
+      },
+      {
+        title: "Who Will Enjoy It",
+        type: "list",
+        content: [
+          "Readers of emotional, character-driven contemporary fiction",
+          "Young adult and adult readers drawn to stories about relationships, unexpected turns and life lessons",
+          "Anyone who looks for stories about healing, second chances and rebuilding trust"
+        ]
+      },
+      {
+        title: "Final Word",
+        type: "text",
+        content: [
+          "Beyond the Rumors sets out to tell a story about the wounds people carry without anyone noticing, and the courage it takes to move beyond them. For readers who want a novel about healing that does not pretend healing is simple, it is one to add to the list.",
+          "Because beyond every rumor lies a truth. Beyond every scar lies strength. And beyond every ending lies the possibility of a beautiful new beginning."
+        ]
+      }
+    ]
+  },
   {
     id: "queen-of-nordern",
     clientWork: true,

@@ -15,9 +15,11 @@ export default function ReviewCard({ review }: { review: Review }) {
             className={styles.image}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
-          <div className={styles.ratingBadge}>
-            <span className={styles.star}>⭐</span> {review.rating}
-          </div>
+          {review.rating && (
+            <div className={styles.ratingBadge}>
+              <span className={styles.star}>⭐</span> {review.rating}
+            </div>
+          )}
         </div>
         <div className={styles.content}>
           <h3 className={styles.title}>{review.bookTitle}</h3>

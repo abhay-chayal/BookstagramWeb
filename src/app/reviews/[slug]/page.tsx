@@ -22,7 +22,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     alternates: { canonical: `/reviews/${slug}` },
     title: { absolute: `${review.bookTitle} by ${review.author} | Bookstagram Club Review` },
-    description: `Read our comprehensive editorial review of ${review.bookTitle} by ${review.author}. Rating: ${review.rating}.`,
+    description: review.rating
+      ? `Read our comprehensive editorial review of ${review.bookTitle} by ${review.author}. Rating: ${review.rating}.`
+      : `A spotlight on ${review.bookTitle} by ${review.author}: the story, its themes and who it is for.`,
     openGraph: {
       title: `${review.bookTitle} | Bookstagram Club`,
       description: `Professional editorial review of ${review.bookTitle} by ${review.author}.`,
@@ -40,7 +42,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   }
 
   // Parse rating number for Schema.org (e.g. "4.8/5" -> 4.8)
-  const numericRating = parseFloat(review.rating.split("/")[0]) || 4.5;
+  const numericRating = review.rating ? parseFloat(review.rating.split("/")[0]) : undefined;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -54,11 +56,9 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
       },
       "image": review.coverImage,
     },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": numericRating,
-      "bestRating": "5",
-    },
+    ...(numericRating && {
+      "reviewRating": { "@type": "Rating", "ratingValue": numericRating, "bestRating": "5" },
+    }),
     "author": {
       "@type": "Organization",
       "name": "Bookstagram Club",
@@ -108,9 +108,11 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
           <FadeIn direction="up" delay={0.4}>
             <div className={styles.badges}>
               <div className={styles.badge}>By {review.author}</div>
-              <div className={styles.badge}>
-                <span className={styles.badgeStar}>★</span> {review.rating}
-              </div>
+              {review.rating && (
+                <div className={styles.badge}>
+                  <span className={styles.badgeStar}>★</span> {review.rating}
+                </div>
+              )}
               <div className={styles.badge}>Reviewer: {review.reviewer}</div>
             </div>
           </FadeIn>
