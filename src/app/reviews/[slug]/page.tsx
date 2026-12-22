@@ -8,6 +8,7 @@ import FadeIn from "@/components/FadeIn";
 import PromoteYourBook from "@/components/PromoteYourBook";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ReactMarkdown from "react-markdown";
+import { SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return reviewsData.map((review) => ({
@@ -44,9 +45,32 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   // Parse rating number for Schema.org (e.g. "4.8/5" -> 4.8)
   const numericRating = review.rating ? parseFloat(review.rating.split("/")[0]) : undefined;
 
+  const reviewUrl = absoluteUrl(`/reviews/${review.id}`);
+
+  // Review snippets are the site's fastest-growing search surface — 5
+  // impressions at position 9.2 in mid-December, 32 at 6.44 a week later — so
+  // the markup is worth getting exactly right.
+  //
+  // The cover image was emitted as a site-relative path ("/images/books/x.webp").
+  // Schema.org image values must be absolute, so Google was discarding it and
+  // the snippet lost its thumbnail.
+  //
+  // reviewBody is built from the review we actually published, never a
+  // summary written for the crawler. There is deliberately no datePublished:
+  // the review data carries no date, and inventing one would be telling
+  // Google something untrue to win a recommended field.
+  const reviewBody = review.sections
+    .flatMap((section) => section.content)
+    .join(" ")
+    .slice(0, 1500);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Review",
+    "@id": `${reviewUrl}#review`,
+    "url": reviewUrl,
+    "mainEntityOfPage": { "@type": "WebPage", "@id": reviewUrl },
+    "name": `${review.bookTitle} — review`,
     "itemReviewed": {
       "@type": "Book",
       "name": review.bookTitle,
@@ -54,18 +78,29 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
         "@type": "Person",
         "name": review.author,
       },
-      "image": review.coverImage,
+      "image": absoluteUrl(review.coverImage),
+      // The retail page identifies the same book without claiming it is the
+      // book's canonical home, which `url` would.
+      ...(review.amazonLink ? { "sameAs": review.amazonLink } : {}),
     },
     ...(numericRating && {
-      "reviewRating": { "@type": "Rating", "ratingValue": numericRating, "bestRating": "5" },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": numericRating,
+        "bestRating": "5",
+        "worstRating": "1",
+      },
     }),
+    ...(reviewBody ? { "reviewBody": reviewBody } : {}),
     "author": {
       "@type": "Organization",
-      "name": "Bookstagram Club",
+      "name": SITE_NAME,
+      "url": SITE_URL,
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Bookstagram Club",
+      "name": SITE_NAME,
+      "url": SITE_URL,
     },
   };
 

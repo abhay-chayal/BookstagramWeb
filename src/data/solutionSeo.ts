@@ -24,14 +24,22 @@ export const solutionSeo: Record<string, SolutionSeo> = {
       { q: "Is a review included in a package?", a: "Yes. A professional review and feature page are part of every package, starting with Spotlight." },
     ],
   },
+  // Separated by intent from /bookstagram-promotion, which is the guide. Both
+  // pages carried near-identical titles ("Instagram Book Promotion for
+  // Authors" and "Bookstagram Promotion for Authors") and were splitting one
+  // signal. This page now takes the commercial query — hiring someone — while
+  // the guide takes the informational one. "Hire a bookstagrammer" also has no
+  // agency competition on page one: it is blog posts and freelance listings.
   "instagram-promotion": {
-    headline: "Instagram Book Promotion for Authors",
+    headline: "Hire a Bookstagrammer to Promote Your Book",
     description:
-      "Instagram book promotion built around your book: feed posts, reels, stories and captions made for the readers of your genre, for a launch or a backlist title.",
+      "Hire us to promote your book on Instagram: feed posts, reels, stories and captions made for the readers of your genre. One-time campaigns, no retainer, and the content is yours to keep.",
     faqs: [
+      { q: "What does it cost to hire a bookstagrammer?", a: "Rates across the market vary widely, and many accounts take a free review copy instead of payment. Our own campaign packages are listed on the pricing page with no retainer and no lock-in." },
       { q: "Do you guarantee followers or sales?", a: "No. Nobody can honestly guarantee either. We commit to the work: content made for your book and the readers it was written for." },
       { q: "Will I keep the content?", a: "Yes. Every post, reel and graphic is yours to post on your own accounts and reuse anywhere." },
       { q: "Does it work for older books?", a: "Yes. Backlist books are often the easiest to promote, because there are already reviews and readers to point to." },
+      { q: "How is this different from your Bookstagram guide?", a: "The guide explains how book promotion on Instagram works, free and in full, whether or not you hire anyone. This page is the service: us doing it for your book." },
     ],
   },
   "promotional-graphics": {

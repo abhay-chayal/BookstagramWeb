@@ -2,6 +2,7 @@ import { reviewsData } from "@/data/reviews";
 import ReviewCard from "@/components/ReviewCard";
 import styles from "./page.module.css";
 import StaggeredText from "@/components/StaggeredText";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 
 export const metadata = {
   alternates: { canonical: "/reviews" },
@@ -13,8 +14,37 @@ export default function ReviewsPage() {
   const clientReviews = reviewsData.filter((r) => r.clientWork);
   const shelfReviews = reviewsData.filter((r) => !r.clientWork);
 
+  // The index had no structured data at all while the detail pages it links
+  // to are the site's best-performing search surface. An ItemList tells Google
+  // this is the hub for them rather than 62 unrelated pages that happen to
+  // share a path. Client campaigns lead, matching the order on the page.
+  const ordered = [...clientReviews, ...shelfReviews];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${absoluteUrl("/reviews")}#page`,
+    name: "Editorial Book Reviews",
+    description: metadata.description,
+    url: absoluteUrl("/reviews"),
+    isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}#website` },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: ordered.length,
+      itemListElement: ordered.map((review, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        url: absoluteUrl(`/reviews/${review.id}`),
+        name: `${review.bookTitle} by ${review.author}`,
+      })),
+    },
+  };
+
   return (
     <main className={styles.main}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <section className={styles.hero}>
         <div className={styles.container}>
           <div className={styles.heroContent}>

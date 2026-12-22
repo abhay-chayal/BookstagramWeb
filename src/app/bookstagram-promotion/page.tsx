@@ -5,13 +5,22 @@ import Button from "@/components/Button";
 import { absoluteUrl, SITE_NAME, SITE_URL } from "@/lib/site";
 import styles from "./page.module.css";
 
+// This page and /solutions/instagram-promotion were competing for the same
+// term. Search Console showed both at position ~12 in mid-December and both
+// drifting to 18.75 and 16.55 a week later, while "book promotion instagram"
+// fell from 15.75 to 22.83 — two pages splitting one signal and neither
+// converting it into rank. They are now separated by intent: this page owns
+// the informational query (what it is, how it works), and the service page
+// owns the commercial one (hiring someone to do it).
 export const metadata: Metadata = {
-  title: "Bookstagram Promotion for Authors",
+  title: {
+    absolute: "Book Promotion on Instagram: The Bookstagram Guide for Authors",
+  },
   description:
-    "What Bookstagram is, how book promotion on Instagram actually works, what it can and cannot do for an author, and how to run a campaign that reaches real readers.",
+    "How book promotion on Instagram actually works: what Bookstagram is, what a campaign involves, what it can and cannot do for an author, and how to judge whether one is any good. A guide, not a pitch.",
   alternates: { canonical: "/bookstagram-promotion" },
   openGraph: {
-    title: `Bookstagram Promotion for Authors | ${SITE_NAME}`,
+    title: `Book Promotion on Instagram: The Bookstagram Guide | ${SITE_NAME}`,
     description:
       "A practical guide to promoting a book on Bookstagram — how the community works, what a campaign involves, and what results are realistic.",
     url: absoluteUrl("/bookstagram-promotion"),
@@ -79,7 +88,7 @@ export default function BookstagramPromotionPage() {
       <header className={styles.header}>
         <div className="container">
           <p className={styles.eyebrow}>The Guide</p>
-          <h1 className={styles.title}>Bookstagram Promotion for Authors</h1>
+          <h1 className={styles.title}>Book Promotion on Instagram for Authors</h1>
           <p className={styles.standfirst}>
             What Bookstagram is, how promotion on it actually works, what it can and
             cannot do for a book, and how to judge whether a campaign is any good.
