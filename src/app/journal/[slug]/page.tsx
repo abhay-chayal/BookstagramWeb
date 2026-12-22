@@ -38,8 +38,21 @@ export async function generateMetadata({ params }: Props) {
   // seoTitle / seoDescription existed on the interface but were never read,
   // so a hand-written meta title had no effect. Fall back to the article's
   // own title and excerpt when they are not set.
-  const metaTitle = article.seoTitle ?? `${article.title} | Bookstagram Club Journal`;
-  const metaDescription = article.seoDescription ?? article.excerpt;
+  // "| Bookstagram Club Journal" is 26 characters, which pushed some titles
+  // past 89 and got them truncated in results — the suffix survived and the
+  // end of the actual headline did not. Append it only when the whole title
+  // still fits in what Google displays.
+  const withBrand = `${article.title} | Bookstagram Club Journal`;
+  const metaTitle =
+    article.seoTitle ?? (withBrand.length <= 60 ? withBrand : article.title);
+  // Excerpts are written for the article card, where length does not matter;
+  // one runs to 217 characters, which Google cuts mid-sentence. Trim to a
+  // whole word so the snippet reads as a finished thought.
+  const rawDescription = article.seoDescription ?? article.excerpt;
+  const metaDescription =
+    rawDescription.length <= 158
+      ? rawDescription
+      : `${rawDescription.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:—-]+$/, "")}…`;
 
   return {
     alternates: { canonical: `/journal/${slug}` },

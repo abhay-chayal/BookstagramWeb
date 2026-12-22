@@ -4,13 +4,13 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ClientBooks from "@/components/ClientBooks";
 import StaggeredText from "@/components/StaggeredText";
 import { getLiveEditions, getOpenEdition } from "@/data/releases";
-import { SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: `New Indie Book Releases — Monthly Self-Published List | ${SITE_NAME}` },
+  title: { absolute: "New Indie Book Releases — A Monthly Self-Published List" },
   description:
-    "A monthly list of new self-published and indie-author book releases, by genre. Every title is verified as author-published, with the release date confirmed. Free for authors to submit.",
+    "A monthly list of new self-published book releases, by genre. Every title verified as author-published with a confirmed date. Free for authors to submit.",
   alternates: { canonical: "/indie-book-releases" },
   openGraph: {
     title: "New Indie Book Releases — a monthly self-published list",

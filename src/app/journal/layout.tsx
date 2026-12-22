@@ -6,9 +6,9 @@ import { absoluteUrl, SITE_NAME } from "@/lib/site";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "The Journal",
+  title: { absolute: "The Journal — Book Marketing Advice for Indie Authors" },
   description:
-    "Essays, author spotlights and deep dives into the world of publishing — from the Bookstagram Club editorial team.",
+    "Essays and guides on book marketing, launches and Bookstagram for self-published authors: what works, what it costs, and what nobody can honestly guarantee.",
   alternates: { canonical: "/journal" },
   openGraph: {
     title: `The Journal | ${SITE_NAME}`,

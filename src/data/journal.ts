@@ -311,7 +311,7 @@ Beyond the Rumors: The Journey from Innocence to Wisdom is available in eBook, p
     readingTimeMinutes: 3,
     isFeatured: false,
     status: "published",
-    seoTitle: "Introducing Beyond the Rumors by Sri Lekha Vempati | Bookstagram Club Journal",
+    seoTitle: "Beyond the Rumors by Sri Lekha Vempati — Book Feature",
     seoDescription:
       "Meet Beyond the Rumors: The Journey from Innocence to Wisdom, a work of fiction by Sri Lekha Vempati about healing, trust and becoming someone new.",
     featuredBook: {
@@ -2170,7 +2170,7 @@ Because beyond every rumor lies a truth. Beyond every scar lies strength. And be
     readingTimeMinutes: 3,
     isFeatured: false,
     status: "published",
-    seoTitle: "Beyond the Rumors: A Story About the Wounds No One Sees | Bookstagram Club",
+    seoTitle: "Beyond the Rumors — A Story About the Wounds No One Sees",
     seoDescription:
       "Inside Beyond the Rumors by Sri Lekha Vempati, a work of fiction about healing, trust, friendship and the journey from innocence to wisdom.",
     relatedArticleSlugs: ["introducing-beyond-the-rumors"],

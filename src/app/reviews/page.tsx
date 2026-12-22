@@ -4,10 +4,12 @@ import styles from "./page.module.css";
 import StaggeredText from "@/components/StaggeredText";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 
+// The count is read from the data, so adding a review updates the snippet
+// instead of leaving a stale number in a string.
 export const metadata = {
   alternates: { canonical: "/reviews" },
-  title: "Editorial Book Reviews",
-  description: "Full editorial reviews written by the Bookstagram Club team — books we ran campaigns for, plus the classics our reader community returns to.",
+  title: { absolute: "Editorial Book Reviews — Honest, In Full, Free to Read" },
+  description: `${reviewsData.length} full editorial reviews written by our own team: indie books we ran campaigns for, plus the classics our reader community returns to. No paid praise.`,
 };
 
 export default function ReviewsPage() {

@@ -8,9 +8,9 @@ export const metadata = {
   alternates: { canonical: "/community" },
   // Targets "bookstagram community" — a term this page competes for and
   // previously did not use anywhere in its title, description or H1.
-  title: "The Bookstagram Community",
+  title: { absolute: "The Bookstagram Community — Readers, Reviewers and ARCs" },
   description:
-    "Join the Bookstagram community — over 10,000 readers, reviewers and book influencers sharing honest reviews, advance reader copies and genuine literary conversation.",
+    "Join the Bookstagram community: over 10,000 readers, reviewers and book influencers sharing honest reviews, advance reader copies and real literary talk.",
 };
 
 const faqJsonLd = {

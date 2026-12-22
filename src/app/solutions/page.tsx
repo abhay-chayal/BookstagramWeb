@@ -6,8 +6,9 @@ import { getAllSolutions } from "@/data/solutions";
 
 export const metadata = {
   alternates: { canonical: "/solutions" },
-  title: "Solutions",
-  description: "Book promotion and author marketing across the full life of a book — positioning, content, Instagram promotion, author websites, and AI & tech solutions for book businesses.",
+  title: { absolute: "Book Promotion Services for Authors — All Solutions" },
+  description:
+    "Book promotion across a book's whole life: Instagram campaigns, editorial reviews, launch strategy, author websites and trailers. One-time, no retainer.",
 };
 
 export default function SolutionsPage() {

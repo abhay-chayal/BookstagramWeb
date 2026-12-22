@@ -3,10 +3,16 @@ import FadeIn from "@/components/FadeIn";
 import StaggeredText from "@/components/StaggeredText";
 import styles from "./page.module.css";
 
+// Search Console, 22 Dec 2026: 113 impressions landed at average position 8
+// or better and produced zero clicks, where benchmark CTR for positions 5-7
+// predicts four to six. Rank is not the problem; the snippet is. Titles here
+// lead with what someone searched rather than the brand — there are no brand
+// queries in the data at all, so "| Bookstagram Club" was spending the most
+// valuable characters on a word nobody types.
 export const metadata = {
   alternates: { canonical: "/pricing" },
-  title: "Pricing",
-  description: "One-time book promotion packages, with starter offers from $99. No monthly retainer and no lock-in. Campaign pricing for launches, backlist promotion, and author brand building.",
+  title: { absolute: "Book Promotion Pricing — Packages From $99, No Retainer" },
+  description: "Book promotion packages from $99: a reel pack, author websites from $199, and full launch campaigns. One-time pricing, no monthly retainer, no lock-in.",
 };
 
 

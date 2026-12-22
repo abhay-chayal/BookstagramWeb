@@ -27,10 +27,17 @@ export const metadata: Metadata = {
   // URL, and is what `alternates.canonical` is measured against.
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} | ${SITE_TAGLINE}`,
+    // `${SITE_NAME} | ${SITE_TAGLINE}` ran to 69 characters and spent the
+    // first 16 on a brand nobody searches for — Search Console shows zero
+    // brand queries. The homepage ranks at 9.3; the title is what has to
+    // earn the click, so it leads with what an author is looking for.
+    default: "Book Promotion for Authors — Bookstagram Campaigns That Work",
     template: `%s | ${SITE_NAME}`,
   },
-  description: SITE_DESCRIPTION,
+  // SITE_DESCRIPTION is 170 characters and is reused in JSON-LD, where
+  // length does not matter. The meta tag needs to fit in what Google shows.
+  description:
+    "We get books in front of the readers most likely to want them: Instagram campaigns, editorial reviews and author websites. One-time pricing from $99.",
   keywords: ["Book Promotion", "Author Marketing", "Bookstagram", "Instagram Book Promotion", "Book Launch Campaign", "Book Reviews"],
   alternates: {
     canonical: "/",

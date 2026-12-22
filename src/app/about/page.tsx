@@ -16,8 +16,12 @@ import Image from "next/image";
 
 export const metadata = {
   alternates: { canonical: "/about" },
-  title: "About Us",
-  description: "A premium literary marketing and author growth ecosystem connecting exceptional books with the readers meant to discover them.",
+  // "About Us" ranks for nothing and the old description was pure
+  // positioning language. An author searching for us wants to know who we
+  // are and what we will not promise.
+  title: { absolute: "About Bookstagram Club — Who We Are and How We Work" },
+  description:
+    "The people behind Bookstagram Club, how a campaign actually runs, and what we will and will not promise an author. No guaranteed sales, no guaranteed reach.",
 };
 
 export default function AboutPage() {

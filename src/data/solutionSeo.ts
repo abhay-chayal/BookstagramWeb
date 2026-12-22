@@ -17,7 +17,7 @@ export const solutionSeo: Record<string, SolutionSeo> = {
   "book-reviews": {
     headline: "Editorial Book Reviews for Indie Authors",
     description:
-      "A professional, honest editorial review of your book, published as its own feature page you can quote and link to. For indie and traditionally published authors.",
+      "A professional, honest editorial review of your book, published as its own feature page you can quote and link to. For indie and traditional authors.",
     faqs: [
       { q: "Will the review be positive?", a: "It will be honest. We focus on what the book does well and who it is for, and we never publish a rating or praise we don't mean." },
       { q: "Can I quote the review in my marketing?", a: "Yes. You can quote it on your Amazon page, website, ads and social posts, with a link back to the review." },
@@ -33,7 +33,7 @@ export const solutionSeo: Record<string, SolutionSeo> = {
   "instagram-promotion": {
     headline: "Hire a Bookstagrammer to Promote Your Book",
     description:
-      "Hire us to promote your book on Instagram: feed posts, reels, stories and captions made for the readers of your genre. One-time campaigns, no retainer, and the content is yours to keep.",
+      "Hire us to promote your book on Instagram: feed posts, reels, stories and captions made for readers of your genre. One-time, and the content is yours.",
     faqs: [
       { q: "What does it cost to hire a bookstagrammer?", a: "Rates across the market vary widely, and many accounts take a free review copy instead of payment. Our own campaign packages are listed on the pricing page with no retainer and no lock-in." },
       { q: "Do you guarantee followers or sales?", a: "No. Nobody can honestly guarantee either. We commit to the work: content made for your book and the readers it was written for." },

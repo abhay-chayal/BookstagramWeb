@@ -16,19 +16,66 @@ export function generateStaticParams() {
   }));
 }
 
+/**
+ * Trim review prose to a whole word for use in a meta description.
+ *
+ * The review bodies are markdown, so emphasis markers have to come out
+ * first — otherwise a result reads `Susan Cain's *Quiet: The Power of
+ * Introverts*` with the asterisks shown literally in Google.
+ */
+function clip(text: string, max: number): string {
+  const clean = text
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1") // links and images -> their text
+    .replace(/[*_`]+/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${cut.slice(0, lastSpace > 0 ? lastSpace : max).replace(/[,;:.\u2014-]+$/, "")}…`;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const review = reviewsData.find((r) => r.id === slug);
   if (!review) return { title: "Not Found" };
+
+  // All 62 review pages shared one description — "Read our comprehensive
+  // editorial review of X by Y. Rating: Z." — which says nothing about the
+  // book and reads identically in every result. These pages rank between 4.6
+  // and 7 and take no clicks at all, so the snippet is where the click is
+  // being lost. The opening line of the review we actually published is
+  // specific to each book and already written; use that.
+  const opener = review.sections[0]?.content[0] ?? "";
+  const description = opener
+    ? `${clip(opener, 112)} Our full editorial review${review.rating ? `, rated ${review.rating}` : ""}.`
+    : `A spotlight on ${review.bookTitle} by ${review.author}: the story, its themes and who it is for.`;
+
+  // Brand last was costing space no one searches for — Search Console shows
+  // no brand queries at all. The rating earns the click instead.
+  //
+  // Seven of the 61 books have subtitles long enough to blow past what
+  // Google displays ("Infectious Injustice: The True Story of Survival and
+  // Loss against Corruption by Justin Cook — Review, 4.5/5" is 107
+  // characters). Rather than let the end be cut off mid-word, drop the least
+  // valuable part first: the subtitle, then the rating, then the author.
+  const mainTitle = review.bookTitle.split(":")[0].trim();
+  const suffix = review.rating ? `Review, ${review.rating}` : "Editorial Review";
+  const candidates = [
+    `${review.bookTitle} by ${review.author} — ${suffix}`,
+    `${mainTitle} by ${review.author} — ${suffix}`,
+    `${mainTitle} by ${review.author} — Review`,
+    `${mainTitle} — ${suffix}`,
+  ];
+  const title = candidates.find((c) => c.length <= 62) ?? candidates[candidates.length - 1];
+
   return {
     alternates: { canonical: `/reviews/${slug}` },
-    title: { absolute: `${review.bookTitle} by ${review.author} | Bookstagram Club Review` },
-    description: review.rating
-      ? `Read our comprehensive editorial review of ${review.bookTitle} by ${review.author}. Rating: ${review.rating}.`
-      : `A spotlight on ${review.bookTitle} by ${review.author}: the story, its themes and who it is for.`,
+    title: { absolute: title },
+    description,
     openGraph: {
-      title: `${review.bookTitle} | Bookstagram Club`,
-      description: `Professional editorial review of ${review.bookTitle} by ${review.author}.`,
+      title,
+      description,
       images: [{ url: review.coverImage }],
     },
   };

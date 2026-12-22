@@ -4,15 +4,13 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import StaggeredText from "@/components/StaggeredText";
 import Planner from "./Planner";
 import { LAUNCH_MILESTONES } from "@/data/launchTimeline";
-import { SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: `Book Launch Timeline Planner — Free Schedule From Your Launch Date | ${SITE_NAME}`,
-  },
+  title: { absolute: "Book Launch Timeline Planner — Free, No Sign-Up" },
   description:
-    "Enter your publication date and get a working-back launch schedule: when to lock the manuscript, when ARC outreach has to start, what happens in launch week, and what to do after. Free, no sign-up.",
+    "Enter your publication date and get every launch milestone dated backwards from it, including the ARC outreach deadline most launches miss. Free, no sign-up.",
   alternates: { canonical: "/tools/book-launch-timeline" },
   openGraph: {
     title: "Book Launch Timeline Planner — free, no sign-up",

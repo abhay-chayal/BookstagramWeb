@@ -27,9 +27,16 @@ export async function generateMetadata({ params }: Props) {
     };
   }
 
+  const issueLabel = `Issue #${String(issue.issueNumber).padStart(3, "0")}: ${issue.title}`;
+  const withBrand = `${issueLabel} | Bookstagram Club Dispatch`;
+  const issueTitle = withBrand.length <= 62 ? withBrand : issueLabel;
+
   return {
     alternates: { canonical: `/newsletter/${slug}` },
-    title: { absolute: `Issue #${String(issue.issueNumber).padStart(3, "0")}: ${issue.title} | Bookstagram Club Dispatch` },
+    // "| Bookstagram Club Dispatch" is 27 characters and pushed every issue
+    // title past 65 — on issue 005 it hit 86 and the suffix itself was the
+    // part Google cut. Keep it only when the whole title still fits.
+    title: { absolute: issueTitle },
     description: issue.previewText,
   };
 }

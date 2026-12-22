@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     absolute: "Book Promotion on Instagram: The Bookstagram Guide for Authors",
   },
   description:
-    "How book promotion on Instagram actually works: what Bookstagram is, what a campaign involves, what it can and cannot do for an author, and how to judge whether one is any good. A guide, not a pitch.",
+    "How book promotion on Instagram actually works: what Bookstagram is, what a campaign involves, what it can and cannot do, and how to judge a good one.",
   alternates: { canonical: "/bookstagram-promotion" },
   openGraph: {
     title: `Book Promotion on Instagram: The Bookstagram Guide | ${SITE_NAME}`,
