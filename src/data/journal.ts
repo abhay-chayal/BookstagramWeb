@@ -642,7 +642,7 @@ Read our full case study on the release campaign and discover the emotional core
     publishedAt: "2026-08-10",
     readingTimeMinutes: 5,
     isFeatured: false,
-    status: "published",
+    status: "draft",
     seoDescription:
       "Author Justin Cook on writing through catastrophe, truth-telling inside correctional systems, and finding an authentic literary voice.",
   },
@@ -668,7 +668,7 @@ Ritual is not restrictive; it is the scaffolding within which inspiration feels 
     publishedAt: "2026-08-08",
     readingTimeMinutes: 4,
     isFeatured: false,
-    status: "published",
+    status: "draft",
   },
 
   // 7. AUTHORS (Feature 3)
@@ -1248,7 +1248,7 @@ Independent authors and boutique presses take the artistic risks that corporate 
     publishedAt: "2026-07-12",
     readingTimeMinutes: 5,
     isFeatured: false,
-    status: "published",
+    status: "draft",
   },
 
   // 15. NEW RELEASES & DISCOVERY (Release 2)
@@ -2100,7 +2100,7 @@ With over 85,000 devoted followers, literary curator Clara shares the secrets of
     publishedAt: "2026-05-15",
     readingTimeMinutes: 5,
     isFeatured: false,
-    status: "published",
+    status: "draft",
     seoDescription:
       "What makes a bookstagrammer fall for a manuscript, and how authors can build genuine, non-transactional relationships with book influencers.",
   },
@@ -2380,7 +2380,7 @@ know what you are paying for, and you own what you get.
     readingTimeMinutes: 6,
     isFeatured: false,
     status: "published",
-    seoTitle: "How Much Does Book Marketing Cost in 2026? Real Prices for Authors",
+    seoTitle: "How Much Does Book Marketing Cost in 2026?",
     seoDescription:
       "Real 2026 prices for book marketing: author websites, Amazon page optimisation, book trailers, social media, paid features, Facebook ads and full packages.",
     relatedArticleSlugs: ["cost-to-promote-a-book-on-instagram", "what-do-bookstagrammers-charge", "facebook-ads-for-authors-honest-numbers"],

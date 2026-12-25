@@ -54,6 +54,15 @@ export default async function NewsletterIssuePage({ params }: Props) {
     issue.curatedArticleSlugs.includes(a.slug)
   );
 
+  // The spotlight article may be unpublished (draft, or scheduled for a later
+  // date). Link to it only when it is actually being served, or the issue
+  // carries a link straight to a 404.
+  const spotlightArticle = issue.authorSpotlight
+    ? getPublishedArticles().find(
+        (a) => a.slug === issue.authorSpotlight!.articleSlug
+      )
+    : undefined;
+
   return (
     <article className={styles.page}>
       {/* 1. HEADER */}
@@ -165,13 +174,15 @@ export default async function NewsletterIssuePage({ params }: Props) {
                 <blockquote className={styles.authorQuote}>
                   &ldquo;{issue.authorSpotlight.quote}&rdquo;
                 </blockquote>
-                <Link
-                  href={`/journal/${issue.authorSpotlight.articleSlug}`}
-                  className={styles.authorArticleLink}
-                >
-                  <span>Read Full Author Feature in the Journal</span>
-                  <span className={styles.btnArrow}>&rarr;</span>
-                </Link>
+                {spotlightArticle && (
+                  <Link
+                    href={`/journal/${spotlightArticle.slug}`}
+                    className={styles.authorArticleLink}
+                  >
+                    <span>Read Full Author Feature in the Journal</span>
+                    <span className={styles.btnArrow}>&rarr;</span>
+                  </Link>
+                )}
               </div>
             )}
 
