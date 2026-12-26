@@ -172,7 +172,7 @@ export default function SamplesPage() {
         <div className="container">
           <h2 id="next">Want something like this for your book?</h2>
           <p>
-            Just reply to the message Abhi sent you with what you&rsquo;re planning, whether
+            Just reply to the message we sent you with what you&rsquo;re planning, whether
             that&rsquo;s a launch, a series or a book that&rsquo;s already out. You can also write to{" "}
             <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
           </p>
