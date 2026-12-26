@@ -13,9 +13,9 @@ import styles from "./page.module.css";
  * Deliberately noindex and kept out of the nav and sitemap: it is written for
  * someone who already asked, not for search.
  *
- * Rules for this page: everything shown is real client work, or is labelled
- * plainly as a concept made for our own page. No follower, reach or
- * satisfaction numbers. Add a client's reel here only with their written OK.
+ * Rules for this page: everything shown is work we actually made. No follower,
+ * reach or satisfaction numbers, and no claim that an author hired us unless
+ * they did. Add a client's reel here only with their written OK.
  */
 export const metadata: Metadata = {
   alternates: { canonical: "/samples" },
@@ -25,22 +25,37 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+/*
+ * Our own reels, self-hosted. Instagram's embed renders blank behind tracking
+ * blockers, which is the one failure this page cannot afford, so the files are
+ * served from /public instead.
+ *
+ * The outro card that sends Instagram viewers to our profile is trimmed off
+ * each file: on a web page it is only dead air at the end.
+ *
+ * `ratio` is per video on purpose - these are not all the same shape.
+ */
 const VIDEOS = [
   {
-    id: "cinematic-reel",
-    src: "/videos/cinematic-reel.mp4",
-    poster: "/videos/cinematic-reel.webp",
-    label: "Cinematic reel",
-    title: "Where a book can take you",
-    note: "An 18-second cinematic reel in the style we make for launches: one mood, a few strong images, a line of text per beat. Made for our own page.",
+    id: "beyond-the-rumors-trailer",
+    label: "Book trailer",
+    title: "Beyond the Rumors",
+    ratio: "16 / 9",
+    note: "A cinematic trailer for Sri Lekha Vempati's novel, following Grace from a childhood summer to the day her past catches up with her.",
   },
   {
-    id: "description-fix",
-    src: "/videos/description-fix.mp4",
-    poster: "/videos/description-fix.webp",
-    label: "Video ad · concept",
-    title: "Same book. Now readers stop.",
-    note: "A 13-second ad showing a book description rewritten so it opens with the conflict. The book and its page are invented for the demo; with your book, we use your real cover and your own lines.",
+    id: "beyond-the-rumors-hook",
+    label: "Hook reel",
+    title: "What would you do on Monday?",
+    ratio: "9 / 16",
+    note: "A short vertical reel for the same novel, built around one question aimed straight at the reader.",
+  },
+  {
+    id: "the-time-keeper",
+    label: "Cinematic reel",
+    title: "The Time Keeper",
+    ratio: "16 / 9",
+    note: "A reel built around Mitch Albom's novel: a granddaughter, a glass case and the book her grandfather left behind.",
   },
 ];
 
@@ -92,8 +107,8 @@ export default function SamplesPage() {
           <h1 className={styles.title}>A few examples of our work</h1>
           <p className={styles.standfirst}>
             Thanks for asking to see these. We&rsquo;re a small book marketing studio: we make
-            reels, video ads, posts and author websites. Everything here is either real work for
-            an author or clearly marked as a concept.
+            reels, video ads, posts and author websites. Everything on this page is work we made
+            ourselves.
           </p>
         </div>
       </header>
@@ -106,8 +121,9 @@ export default function SamplesPage() {
               <figure key={v.id} className={styles.videoCard}>
                 <video
                   className={styles.video}
-                  src={v.src}
-                  poster={v.poster}
+                  style={{ aspectRatio: v.ratio }}
+                  src={`/videos/${v.id}.mp4`}
+                  poster={`/videos/${v.id}.webp`}
                   controls
                   playsInline
                   preload="none"

@@ -55,11 +55,17 @@
 }
 
 /* Reels: vertical videos, side by side on wide screens. */
+/*
+ * The reels are not all the same shape: two are 16/9 and one is 9/16. Cards are
+ * allowed up to 460px so a landscape video is still big enough to read the
+ * subtitles burned into it; each video sets its own aspect-ratio inline.
+ */
 .videoGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 340px));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 460px));
   gap: var(--space-md);
   margin-top: var(--space-sm);
+  align-items: start;
 }
 
 .videoCard {
@@ -74,7 +80,6 @@
 .video {
   display: block;
   width: 100%;
-  aspect-ratio: 9 / 16;
   background: var(--color-primary-navy);
   object-fit: cover;
 }
