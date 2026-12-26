@@ -106,10 +106,12 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   // summary written for the crawler. There is deliberately no datePublished:
   // the review data carries no date, and inventing one would be telling
   // Google something untrue to win a recommended field.
-  const reviewBody = review.sections
-    .flatMap((section) => section.content)
-    .join(" ")
-    .slice(0, 1500);
+  // clip() also strips the markdown the sections are written in. Without it
+  // the asterisks and link syntax go to Google inside reviewBody.
+  const reviewBody = clip(
+    review.sections.flatMap((section) => section.content).join(" "),
+    1500
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
