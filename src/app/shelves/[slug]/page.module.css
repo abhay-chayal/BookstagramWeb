@@ -1,0 +1,162 @@
+.page {
+  min-height: 100vh;
+}
+
+/* 6rem clears the fixed navbar; anything less puts the breadcrumbs under it. */
+.header {
+  padding: 6rem 0 var(--space-md);
+  background: var(--color-bg-alt);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.eyebrow {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+  margin-bottom: var(--space-xs);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  color: var(--color-primary-navy);
+  margin-bottom: var(--space-sm);
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 68ch;
+  color: var(--color-text-body);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.intro + .intro {
+  margin-top: var(--space-sm);
+}
+
+.section {
+  padding: var(--space-lg) 0;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: var(--space-md);
+}
+
+.card {
+  margin: 0;
+  background: var(--color-bg-alt);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-accent-rose);
+  transform: translateY(-3px);
+}
+
+.cardLink {
+  display: flex;
+  gap: var(--space-sm);
+  height: 100%;
+  padding: var(--space-sm);
+  text-decoration: none;
+  min-width: 0;
+}
+
+.cover {
+  position: relative;
+  flex: 0 0 104px;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--color-primary-navy);
+}
+
+.coverImg {
+  object-fit: cover;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  /* Long titles would otherwise set the floor for the whole grid track. */
+  min-width: 0;
+}
+
+.bookTitle {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: var(--color-primary-navy);
+}
+
+.bookAuthor {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.tags {
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-accent-text);
+}
+
+.readMore {
+  margin-top: auto;
+  padding-top: var(--space-xs);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-accent-text);
+}
+
+.more {
+  padding: var(--space-lg) 0 var(--space-xl);
+  border-top: 1px solid var(--glass-border);
+}
+
+.moreTitle {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--color-primary-navy);
+  margin-bottom: var(--space-sm);
+}
+
+.moreList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.moreList a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-alt);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-body);
+  text-decoration: none;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.moreList a:hover {
+  border-color: var(--color-accent-rose);
+  color: var(--color-primary-navy);
+}

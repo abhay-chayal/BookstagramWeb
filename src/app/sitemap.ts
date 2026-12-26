@@ -4,6 +4,7 @@ import { reviewsData } from "@/data/reviews";
 import { getPublishedArticles } from "@/data/journal";
 import { NEWSLETTER_ISSUES } from "@/data/newsletter";
 import { getLiveEditions } from "@/data/releases";
+import { getLiveShelves } from "@/data/shelves";
 import { SITE_URL } from "@/lib/site";
 
 // Regenerated daily so scheduled articles appear on their publication date
@@ -40,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about", priority: 0.7, changeFrequency: "yearly" },
     { path: "/journal", priority: 0.7, changeFrequency: "weekly" },
     { path: "/reviews", priority: 0.7, changeFrequency: "weekly" },
+    { path: "/shelves", priority: 0.8, changeFrequency: "weekly" },
     { path: "/newsletter", priority: 0.6, changeFrequency: "weekly" },
     { path: "/indie-book-releases", priority: 0.8, changeFrequency: "monthly" },
     { path: "/tools", priority: 0.6, changeFrequency: "monthly" },
@@ -93,6 +95,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push({
       url: `${BASE_URL}/indie-book-releases/${edition.slug}`,
       lastModified: publishedDate(edition.publishedAt),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+  }
+
+  // Shelves rank above the individual classic reviews they are built from:
+  // "dystopian novels" is a query readers actually make, while "The Great
+  // Gatsby review" is one we cannot win.
+  for (const shelf of getLiveShelves()) {
+    entries.push({
+      url: `${BASE_URL}/shelves/${shelf.slug}`,
+      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.7,
     });

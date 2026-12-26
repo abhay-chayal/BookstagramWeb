@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { reviewsData } from "@/data/reviews";
+import { getShelvesForBook, getSimilarBooks } from "@/data/shelves";
 import styles from "./page.module.css";
 import StaggeredText from "@/components/StaggeredText";
 import FadeIn from "@/components/FadeIn";
@@ -88,6 +89,9 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   if (!review) {
     notFound();
   }
+
+  const similar = getSimilarBooks(review.id, 3);
+  const shelves = getShelvesForBook(review.id);
 
   // Parse rating number for Schema.org (e.g. "4.8/5" -> 4.8)
   const numericRating = review.rating ? parseFloat(review.rating.split("/")[0]) : undefined;
@@ -248,6 +252,53 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
             </Link>
           </div>
         </FadeIn>
+        {/*
+          * The reason this page exists at all, for a reader rather than for
+          * us: somewhere to go next. A review of a famous book is a dead end
+          * otherwise - they finish reading and leave.
+          */}
+        {similar.length > 0 && (
+          <FadeIn direction="up">
+            <section className={styles.readNext} aria-labelledby="read-next">
+              <h2 id="read-next" className={styles.readNextTitle}>
+                If you liked this, read next
+              </h2>
+              <ul className={styles.readNextGrid}>
+                {similar.map((book) => (
+                  <li key={book.id} className={styles.readNextCard}>
+                    <Link href={`/reviews/${book.id}`} className={styles.readNextLink}>
+                      <div className={styles.readNextCover}>
+                        <Image
+                          src={book.coverImage}
+                          alt={`Cover of ${book.bookTitle} by ${book.author}`}
+                          fill
+                          sizes="(max-width: 600px) 30vw, 90px"
+                          className={styles.readNextImg}
+                        />
+                      </div>
+                      <div className={styles.readNextBody}>
+                        <span className={styles.readNextName}>{book.bookTitle}</span>
+                        <span className={styles.readNextAuthor}>{book.author}</span>
+                      </div>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+
+              {shelves.length > 0 && (
+                <p className={styles.shelfLinks}>
+                  On our shelves:{" "}
+                  {shelves.map((shelf, i) => (
+                    <span key={shelf.slug}>
+                      {i > 0 && ", "}
+                      <Link href={`/shelves/${shelf.slug}`}>{shelf.title}</Link>
+                    </span>
+                  ))}
+                </p>
+              )}
+            </section>
+          </FadeIn>
+        )}
       </article>
 
       <PromoteYourBook seed={review.id} />

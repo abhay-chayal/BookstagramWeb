@@ -1,0 +1,109 @@
+.page {
+  min-height: 100vh;
+}
+
+/* The navbar is position: fixed, so a hero needs at least 6rem of top
+   padding or the breadcrumbs slide underneath it. */
+.header {
+  padding: 6rem 0 var(--space-md);
+  background: var(--color-bg-alt);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.eyebrow {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+  margin-bottom: var(--space-xs);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  color: var(--color-primary-navy);
+  margin-bottom: var(--space-sm);
+  line-height: 1.1;
+}
+
+.standfirst {
+  max-width: 62ch;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.section {
+  padding: var(--space-lg) 0 var(--space-xl);
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  /* min() so the track can collapse on a 320px phone instead of forcing the
+     page wider than the screen. */
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: var(--space-md);
+}
+
+.card {
+  margin: 0;
+  background: var(--color-bg-alt);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-accent-rose);
+  transform: translateY(-3px);
+}
+
+.cardLink {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  height: 100%;
+  padding: var(--space-md);
+  text-decoration: none;
+  min-width: 0;
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--color-primary-navy);
+  line-height: 1.25;
+}
+
+.cardCount {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+.cardIntro {
+  color: var(--color-text-body);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  /* The shelf's own opening paragraph, trimmed to a consistent card height. */
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardCta {
+  margin-top: auto;
+  padding-top: var(--space-xs);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-accent-text);
+}

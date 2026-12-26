@@ -1,6 +1,7 @@
 import { reviewsData } from "@/data/reviews";
 import ReviewCard from "@/components/ReviewCard";
 import styles from "./page.module.css";
+import Link from "next/link";
 import StaggeredText from "@/components/StaggeredText";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 
@@ -53,6 +54,11 @@ export default function ReviewsPage() {
             <StaggeredText text="Book Reviews" as="h1" className={styles.title} />
             <p className={styles.subtitle}>
               Every review here is written by us, in full. The first group are books we ran campaigns for — read them and judge the work for yourself.
+            </p>
+            <p className={styles.subtitle}>
+              Looking for something to read rather than a particular title?{" "}
+              <Link href="/shelves">Browse the shelves</Link> — the same books grouped by
+              theme, genre and mood.
             </p>
           </div>
         </div>

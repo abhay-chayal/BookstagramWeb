@@ -32,6 +32,7 @@ export default function Footer() {
             <Link href="/journal">The Journal</Link>
             <Link href="/newsletter">The Newsletter</Link>
             <Link href="/reviews">Book Reviews</Link>
+            <Link href="/shelves">Browse by Theme</Link>
             <Link href="/community">Reviewer Circle</Link>
             <Link href="/indie-book-releases">Indie Book Releases</Link>
             <Link href="/tools/book-launch-timeline">Launch Timeline Planner</Link>

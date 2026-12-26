@@ -2857,6 +2857,385 @@ for every service priced side by side.
       "Typical bookstagrammer rates by account size, why follower counts mislead, the engagement sum to run before you pay, and the rules for paid book posts.",
     relatedArticleSlugs: ["cost-to-promote-a-book-on-instagram", "how-much-does-book-marketing-cost", "demystifying-the-arc-campaign"],
   },
+
+  // 33. READING LIST (read-alike)
+  {
+    id: "art-033",
+    slug: "books-like-dune",
+    title: "Books Like Dune: Where to Go After Arrakis",
+    subtitle: "Dune is four different books depending on which part gripped you. Work out which one you read, and the next book picks itself.",
+    excerpt: "Finished Dune and want the same feeling again? It depends entirely on whether you were there for the world, the politics, the warning or the sheer scale. Six books we have reviewed in full, sorted by which Dune you actually read.",
+    content: `
+Nobody finishes Dune neutral. Either you put it down at page sixty, or you
+spent a fortnight somewhere else entirely and came back slightly altered.
+
+If you are in the second group, the usual recommendation lists will fail you,
+because they assume Dune is one book. It is at least four, stacked on top of
+each other, and which one you read decides what you should pick up next.
+
+So before the recommendations: which part kept you turning pages?
+
+## If it was the world
+
+Some readers finish Dune and what stays with them is not the plot at all. It
+is the sense that Arrakis carried on existing while they were not looking --
+the ecology, the invented religions, the glossary at the back that you ended
+up actually reading.
+
+That appetite is rarer than it sounds, and only a handful of writers have ever
+satisfied it.
+
+**[The Lord of the Rings](/reviews/the-lord-of-the-rings)** is the obvious
+answer and it is obvious for a reason. Tolkien built the languages before he
+built the story, and you can feel it: the world does not exist to host the
+plot, the plot is just the part we happen to be watching. If the appendices
+are what you want, this is the only other book on this list that has them.
+
+**[One Hundred Years of Solitude](/reviews/one-hundred-years-of-solitude)**
+is the unexpected one. It is not science fiction and there is no map, but it
+does the same deep-time trick: generations pass, names repeat, and a place
+accumulates a history that feels far older than the pages you have read. Read
+it if what you loved about Dune was the weight of the past pressing on the
+present.
+
+## If it was the politics
+
+Strip out the sandworms and Dune is a book about houses manoeuvring, resources
+controlled by whoever holds a chokepoint, and a young man learning that every
+ally has a price.
+
+**[1984](/reviews/1984)** is the sharpest short book about power ever written,
+and it is far colder than Dune. Where Herbert shows you power being gathered,
+Orwell shows you power that has already won and no longer needs to justify
+itself to anyone.
+
+**[Animal Farm](/reviews/animal-farm)** is the same argument in a hundred
+pages, and it is the better choice if you want the mechanism rather than the
+atmosphere: how a liberation turns into the thing it replaced, one reasonable
+compromise at a time.
+
+## If it was the warning about messiahs
+
+This is the part most readers miss on a first pass, and Herbert spent the
+sequels being annoyed about it. Dune is not a story about a chosen one
+succeeding. It is a story about what a population will do once it has decided
+someone is chosen, and how little the chosen one can do to stop it.
+
+**[Brave New World](/reviews/brave-new-world)** sits oddly well next to that.
+Huxley's dystopia does not need a messiah because it has removed the appetite
+for one, which is arguably the more frightening solution to the same problem.
+
+**[Frankenstein](/reviews/frankenstein)** is the older ancestor of the whole
+idea: make something, discover it has its own momentum, and spend the rest of
+the book failing to control it. Paul Atreides and Victor Frankenstein have
+more in common than either would like.
+
+## If you simply want more science fiction
+
+Fair enough. Not every reading decision needs a thesis.
+
+**[Project Hail Mary](/reviews/project-hail-mary)** is a completely different
+flavour -- warm, funny, propulsive, one man solving problems -- and it is the
+right palate cleanser after six hundred pages of court intrigue.
+
+**[The Space Traveller's Lover](/reviews/space-travellers-lover)** by Omara
+Williams is a smaller book from a writer you will not have heard of, built
+around an alien sent to end humanity and the woman who complicates the
+assignment. It is closer to Dune than its size suggests, in that it is mostly
+interested in what an outsider notices about us.
+
+**[Flare Chronicles: Into the Blaze](/reviews/flare-chronicles)** by Ryan Null
+is worth knowing about if what you actually want is to start a series at book
+one rather than arriving decades late to a finished classic.
+
+## The honest warning
+
+Dune is a hard act to follow and the first book after it often suffers. If
+nothing lands, that is normal, and it is usually a sign to go sideways rather
+than to chase the same hit. Something short, something funny, something
+written in this century.
+
+You can browse the whole lot by shape instead of by title on our
+[science fiction shelf](/shelves/science-fiction-books), or by how a book
+feels on [the shelves](/shelves).
+`,
+    coverImage: "/images/stock/u-1506703719100-a0f3a48c0f86-1200.jpg",
+    category: "reading-lists",
+    tags: ["Science Fiction","Reading Lists","Dune","What to Read Next"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-26",
+    readingTimeMinutes: 4,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Books Like Dune: What to Read Next",
+    seoDescription:
+      "What to read after Dune, sorted by whether you came for the worldbuilding, the politics or the warning about messiahs. Six books, each reviewed in full.",
+    relatedArticleSlugs: ["books-like-to-kill-a-mockingbird","comfort-reads-for-burnout-recovery"],
+  },
+
+  // 34. READING LIST (read-alike)
+  {
+    id: "art-034",
+    slug: "books-like-to-kill-a-mockingbird",
+    title: "Books Like To Kill a Mockingbird",
+    subtitle: "Most lists treat it as a courtroom novel. Half of what people love about it is the summer, which points at completely different books.",
+    excerpt: "What to read after To Kill a Mockingbird, split by whether you loved the trial or the childhood. Six books we have reviewed in full, each with a reason it belongs here.",
+    content: `
+To Kill a Mockingbird gets recommended as a book about a trial, which is how
+you end up with a stack of courtroom novels that leave you faintly
+disappointed.
+
+The trial is maybe a third of it. The rest is a hot summer, a street, a house
+nobody will go near, and two children with far too little to do. Plenty of
+readers finish it and miss the street more than the verdict.
+
+Both are worth following, and they lead to different shelves.
+
+## If it was the injustice
+
+**[Les Miserables](/reviews/les-misrables)** is the great novel about the gap
+between the law and anything a person would call fair. Hugo gives you a man
+pursued for decades over a loaf of bread and a policeman who is not a villain,
+only someone who cannot imagine the law being wrong. It is enormous, and the
+length is the point: you are meant to feel the pursuit as a weight.
+
+**[The Grapes of Wrath](/reviews/the-grapes-of-wrath)** is the closest in
+setting -- the same country, nearly the same decade -- and far angrier.
+Steinbeck is not interested in one unjust verdict. He is interested in a
+system working exactly as designed, and in who it was designed to crush.
+
+**[Crime and Punishment](/reviews/crime-and-punishment)** goes the other way
+and puts the whole trial inside one man's head. If what held you in Mockingbird
+was the moral argument rather than the courtroom, Dostoevsky is where that
+argument gets its hardest test.
+
+## If it was the childhood
+
+This is the half the recommendation lists forget, and it is where the better
+matches live.
+
+**[The Book Thief](/reviews/the-book-thief)** is the strongest pairing on this
+page. A child in a small street, narrating events she only half understands,
+in a town that has decided something monstrous is normal. Scout's voice and
+Liesel's are doing almost exactly the same work.
+
+**[The Catcher in the Rye](/reviews/the-catcher-in-the-rye)** is the sour
+version. Holden is Scout a few years later and with the protective layer
+stripped off, and the book is much less comfortable to be inside. Read it if
+you want the same clear-eyed child's judgement without the warmth.
+
+**[Little Women](/reviews/little-women)** is the opposite, and some readers
+want exactly that after Mockingbird: a household, sisters, small stakes
+treated seriously. It is not a lesser book for being gentle.
+
+## If it was Atticus
+
+A harder recommendation, because the honest ones are not novels.
+
+**[Infectious Injustice](/reviews/infectious-injustice)** by Justin Cook is a
+first-hand account rather than fiction -- one person going up against
+institutional corruption and documenting what it cost. It does not have
+Atticus's composure, which is rather the point. Real versions of that fight
+look less dignified and take much longer.
+
+**[The Diary of a Young Girl](/reviews/the-diary-of-a-young-girl)** belongs
+here too, for the same reason: it is the actual voice, not a novelist's
+reconstruction of one.
+
+## A note on rereading it
+
+If you read Mockingbird at fourteen because it was set, it is a different book
+at thirty. Not better and not worse, but the adults come into focus and the
+children stop being the whole story. Several of the books above do the same
+thing on a reread, which is as good a definition of a classic as any.
+
+More in the same territory on our
+[books about justice shelf](/shelves/books-about-justice) and the
+[coming-of-age shelf](/shelves/coming-of-age-books).
+`,
+    coverImage: "/images/stock/u-1488190211105-8b0e65b80b4e-1200.jpg",
+    category: "reading-lists",
+    tags: ["Classic Literature","Reading Lists","Harper Lee","What to Read Next"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-26",
+    readingTimeMinutes: 3,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Books Like To Kill a Mockingbird",
+    seoDescription:
+      "What to read after To Kill a Mockingbird, sorted by whether the trial or the childhood is what stayed with you. Six books, each reviewed in full.",
+    relatedArticleSlugs: ["books-like-dune","books-like-educated"],
+  },
+
+  // 35. READING LIST (read-alike)
+  {
+    id: "art-035",
+    slug: "books-like-educated",
+    title: "Books Like Educated by Tara Westover",
+    subtitle: "Memoirs about leaving the family you were born into, and the two very different endings they tend to have.",
+    excerpt: "What to read after Educated: memoirs and novels about getting out, what it costs, and who you become afterwards. Six books we have reviewed in full.",
+    content: `
+Educated is usually shelved as a book about education, which undersells it.
+It is a book about the price of leaving, and about the fact that the price is
+charged in a currency you cannot get back.
+
+Readers who loved it tend to want one of two things next. Either another
+account of someone getting out, or -- more often than people admit -- some
+evidence that it can go differently.
+
+## Another account of getting out
+
+**[Becoming](/reviews/becoming)** is the obvious pairing and the most
+instructive, because it is the same arc with the opposite starting conditions.
+Michelle Obama also travels an enormous distance, but she does it with a family
+behind her rather than against her. Reading the two together tells you
+something neither says alone about how much of the climb is the person and how
+much is who was holding the ladder.
+
+**[The Diary of a Young Girl](/reviews/the-diary-of-a-young-girl)** is a
+harder recommendation and a necessary one. Anne Frank is doing what Westover
+does -- a young mind observing its own confinement with uncomfortable clarity
+-- except she had no way out and did not know it. It changes how you read the
+escape in Educated.
+
+**[Infectious Injustice](/reviews/infectious-injustice)** by Justin Cook is a
+first-hand account of going up against something far larger than yourself and
+being worn down by the process. Less polished than Educated, and in places
+that is the recommendation rather than a complaint: nothing about the telling
+has been smoothed.
+
+## If it was the psychological cost
+
+**[The Bell Jar](/reviews/the-bell-jar)** is the novel to read if what stayed
+with you was the part where getting out does not fix it. Plath is writing
+about a young woman who has achieved the escape on paper and finds the
+machinery underneath still broken. It is bleak and it is honest, and it is not
+the book to pick up in a bad week.
+
+**[Beyond the Rumors](/reviews/beyond-the-rumors)** by Sri Lekha Vempati is
+fiction rather than memoir, but it follows the identical shape: harm done
+early, a life rebuilt somewhere else, and the past arriving at the new life
+anyway. The novel form lets it go places a memoir about living people cannot.
+
+## If you want the argument rather than the story
+
+**[Mindset](/reviews/mindset)** is a strange recommendation after a memoir and
+a useful one. A great deal of Educated is about someone discovering, very
+late, that their capabilities were never fixed. Carol Dweck is making that
+case directly, with research behind it -- some of which has since been argued
+over, which the review goes into.
+
+## One warning about the genre
+
+The escape memoir has a built-in distortion: you only ever read the ones
+written by people who got out and then became writers. That is a narrow
+sample, and it can leave you with the impression that leaving reliably works.
+
+The books above are better than most at saying so themselves. Westover in
+particular is careful never to present the ending as a victory.
+
+More in this territory on our
+[memoirs shelf](/shelves/memoirs-and-true-stories) and the
+[hopeful books shelf](/shelves/hopeful-books-after-a-hard-year).
+`,
+    coverImage: "/images/stock/u-1471107340929-a87cd0f5b5f3-1200.jpg",
+    category: "reading-lists",
+    tags: ["Memoir","Reading Lists","Tara Westover","What to Read Next"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-26",
+    readingTimeMinutes: 3,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Books Like Educated by Tara Westover",
+    seoDescription:
+      "Memoirs and novels to read after Educated, about leaving the family you were born into and what it costs. Six books, each reviewed in full.",
+    relatedArticleSlugs: ["books-like-to-kill-a-mockingbird","books-like-the-midnight-library"],
+  },
+
+  // 36. READING LIST (read-alike)
+  {
+    id: "art-036",
+    slug: "books-like-the-midnight-library",
+    title: "Books Like The Midnight Library",
+    subtitle: "Books about regret and the road not taken, separated into the ones that comfort you and the ones that tell you the truth.",
+    excerpt: "What to read after The Midnight Library: six books about regret, second chances and choosing a life, with a clear note on which are kind and which are not.",
+    content: `
+The Midnight Library works because it takes a question most people carry
+around unexamined -- what if I had chosen differently -- and makes it literal
+enough to walk through.
+
+What people want next usually depends on how they felt at the end. Some
+readers want the warmth again. Others finish it feeling slightly handled, and
+want the same question asked by a book that will not reassure them.
+
+Both lists are below. It is worth knowing which one you are on.
+
+## The kind ones
+
+**[The Alchemist](/reviews/the-alchemist)** is the closest match in intent and
+the other most-recommended book of its type. A short, plain fable about
+following the thing you actually want. It is either exactly what you need or
+far too neat, and readers divide sharply -- the review goes into why.
+
+**[The Hobbit](/reviews/the-hobbit)** is an odd recommendation that keeps
+working. It is a book about a comfortable person who goes out the door, and
+the whole emotional engine is the same one Haig is using: the life you did not
+take is still available, and it is probably uncomfortable.
+
+**[Faucet: For We All Have the Power to Glow](/reviews/faucet)** by Mara
+Aurora is the nonfiction cousin -- reflection and encouragement rather than
+narrative. Pick it up if what you wanted from The Midnight Library was
+permission rather than plot.
+
+## The honest ones
+
+**[The Bell Jar](/reviews/the-bell-jar)** is what The Midnight Library is
+gently circling. Same subject -- a young woman unable to choose a life, and
+the depression underneath the indecision -- with none of the consolation.
+Sylvia Plath does not offer a library of alternatives. It is a much better
+book and a much harder fortnight.
+
+**[Beyond the Rumors](/reviews/beyond-the-rumors)** by Sri Lekha Vempati takes
+the second-chance idea and makes it cost something. The protagonist does get
+her new life, in a new city with a new career, and the novel is mostly about
+discovering that a new life does not come with a clean slate attached.
+
+**[Becoming](/reviews/becoming)** is the non-fictional answer to the same
+question, and it quietly disagrees with the premise. There is no single pivotal
+choice in it. There is a long accumulation of small ones, which is both less
+dramatic and considerably more like how it actually goes.
+
+## The thing the book is actually about
+
+Underneath the premise, The Midnight Library is making an argument about
+regret: that most of it is built on a fantasy of the other life running
+smoothly, and that the fantasy does not survive contact.
+
+That argument is worth more than the mechanism, and it is the reason to read
+on rather than to find another book with a clever structure. Every book above
+is making some version of it.
+
+If you want the comforting half of this list on its own, that is roughly our
+[hopeful books shelf](/shelves/hopeful-books-after-a-hard-year): books that
+earn the ending rather than skipping the hard part.
+`,
+    coverImage: "/images/stock/u-1524995997946-a1c2e315a42f-1200.jpg",
+    category: "reading-lists",
+    tags: ["Reading Lists","Matt Haig","Contemporary Fiction","What to Read Next"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-26",
+    readingTimeMinutes: 3,
+    isFeatured: false,
+    status: "published",
+    seoTitle: "Books Like The Midnight Library",
+    seoDescription:
+      "Six books to read after The Midnight Library, split into the comforting ones and the honest ones. Each one reviewed in full.",
+    relatedArticleSlugs: ["books-like-educated","comfort-reads-for-burnout-recovery"],
+  },
 ];
 
 /**

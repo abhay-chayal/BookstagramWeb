@@ -1,3 +1,5 @@
+import type { Genre, Mood, Theme } from "./taxonomy";
+
 export interface ReviewSection {
   title: string;
   content: string[]; // Can be paragraphs or list items
@@ -6,6 +8,14 @@ export interface ReviewSection {
 
 export interface Review {
   id: string; // The URL slug
+  /**
+   * What the book is, what it is about and how it feels to read. Drives the
+   * shelves in src/data/shelves.ts and the "if you liked this" block on each
+   * review, so a book with no tags is a dead end that nothing links to.
+   */
+  genres: Genre[];
+  themes: Theme[];
+  moods: Mood[];
   bookTitle: string;
   author: string;
   reviewer: string;
@@ -22,6 +32,9 @@ export interface Review {
 export const reviewsData: Review[] = [
   {
     id: "beyond-the-rumors",
+    genres: ["literary-fiction"],
+    themes: ["coming-of-age", "resilience", "identity", "family"],
+    moods: ["hopeful", "contemplative"],
     clientWork: true,
     bookTitle: "Beyond the Rumors: The Journey from Innocence to Wisdom",
     author: "Sri Lekha Vempati",
@@ -84,6 +97,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "queen-of-nordern",
+    genres: ["fantasy"],
+    themes: ["identity", "power", "coming-of-age"],
+    moods: ["epic", "propulsive"],
     clientWork: true,
     bookTitle: "The Queen of Nordern: Warriors of Mirral",
     author: "Zari",
@@ -148,6 +164,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "infectious-injustice",
+    genres: ["memoir"],
+    themes: ["justice", "survival", "resilience"],
+    moods: ["propulsive", "inspiring"],
     clientWork: true,
     bookTitle: "Infectious Injustice: The True Story of Survival and Loss against Corruption",
     author: "Justin Cook",
@@ -211,6 +230,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "space-travellers-lover",
+    genres: ["science-fiction"],
+    themes: ["love", "identity", "war"],
+    moods: ["romantic", "propulsive"],
     clientWork: true,
     bookTitle: "The Space Traveller’s Lover",
     author: "Omara Williams",
@@ -274,6 +296,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "faucet",
+    genres: ["personal-development"],
+    themes: ["purpose", "identity", "resilience"],
+    moods: ["inspiring", "hopeful"],
     clientWork: true,
     bookTitle: "Faucet: For We All Have the Power to Glow",
     author: "Mara Aurora",
@@ -338,6 +363,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "flare-chronicles",
+    genres: ["fantasy"],
+    themes: ["resilience", "power", "identity"],
+    moods: ["propulsive", "epic"],
     clientWork: true,
     bookTitle: "Flare Chronicles: Into the Blaze",
     author: "Ryan Null",
@@ -403,6 +431,9 @@ export const reviewsData: Review[] = [
 ,
   {
     id: "1984",
+    genres: ["dystopian", "classic-literature"],
+    themes: ["power", "freedom", "justice"],
+    moods: ["bleak", "haunting"],
     bookTitle: "1984",
     author: "George Orwell",
     reviewer: "Bookstagram Club",
@@ -460,6 +491,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "to-kill-a-mockingbird",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["justice", "coming-of-age", "class", "family"],
+    moods: ["contemplative", "hopeful"],
     bookTitle: "To Kill a Mockingbird",
     author: "Harper Lee",
     reviewer: "Bookstagram Club",
@@ -517,6 +551,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-great-gatsby",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["ambition", "class", "love"],
+    moods: ["haunting", "contemplative"],
     bookTitle: "The Great Gatsby",
     author: "F. Scott Fitzgerald",
     reviewer: "Bookstagram Club",
@@ -574,6 +611,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "pride-and-prejudice",
+    genres: ["classic-literature"],
+    themes: ["love", "class", "family"],
+    moods: ["romantic", "funny"],
     bookTitle: "Pride and Prejudice",
     author: "Jane Austen",
     reviewer: "Bookstagram Club",
@@ -632,6 +672,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-catcher-in-the-rye",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["coming-of-age", "identity", "mental-health", "grief"],
+    moods: ["contemplative", "bleak"],
     bookTitle: "The Catcher in the Rye",
     author: "J.D. Salinger",
     reviewer: "Bookstagram Club",
@@ -690,6 +733,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-hobbit",
+    genres: ["fantasy", "classic-literature"],
+    themes: ["friendship", "coming-of-age"],
+    moods: ["comforting", "epic"],
     bookTitle: "The Hobbit",
     author: "J.R.R. Tolkien",
     reviewer: "Bookstagram Club",
@@ -748,6 +794,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "fahrenheit-451",
+    genres: ["dystopian", "classic-literature"],
+    themes: ["freedom", "power"],
+    moods: ["bleak", "haunting"],
     bookTitle: "Fahrenheit 451",
     author: "Ray Bradbury",
     reviewer: "Bookstagram Club",
@@ -805,6 +854,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "jane-eyre",
+    genres: ["classic-literature", "gothic"],
+    themes: ["love", "identity", "class", "resilience"],
+    moods: ["romantic", "haunting"],
     bookTitle: "Jane Eyre",
     author: "Charlotte Brontë",
     reviewer: "Bookstagram Club",
@@ -862,6 +914,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "animal-farm",
+    genres: ["dystopian", "classic-literature"],
+    themes: ["power", "justice", "freedom"],
+    moods: ["bleak", "haunting"],
     bookTitle: "Animal Farm",
     author: "George Orwell",
     reviewer: "Bookstagram Club",
@@ -919,6 +974,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-lord-of-the-rings",
+    genres: ["fantasy", "classic-literature"],
+    themes: ["friendship", "power", "war"],
+    moods: ["epic", "hopeful"],
     bookTitle: "The Lord of the Rings",
     author: "J.R.R. Tolkien",
     reviewer: "Bookstagram Club",
@@ -976,6 +1034,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "catch-22",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["war", "freedom", "mortality"],
+    moods: ["funny", "bleak"],
     bookTitle: "Catch-22",
     author: "Joseph Heller",
     reviewer: "Bookstagram Club",
@@ -1033,6 +1094,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "brave-new-world",
+    genres: ["dystopian", "classic-literature"],
+    themes: ["freedom", "power", "identity"],
+    moods: ["bleak", "contemplative"],
     bookTitle: "Brave New World",
     author: "Aldous Huxley",
     reviewer: "Bookstagram Club",
@@ -1090,6 +1154,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-grapes-of-wrath",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["class", "family", "survival", "justice"],
+    moods: ["bleak", "hopeful"],
     bookTitle: "The Grapes of Wrath",
     author: "John Steinbeck",
     reviewer: "Bookstagram Club",
@@ -1147,6 +1214,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-diary-of-a-young-girl",
+    genres: ["memoir", "history"],
+    themes: ["war", "survival", "coming-of-age", "resilience"],
+    moods: ["haunting", "hopeful"],
     bookTitle: "The Diary of a Young Girl",
     author: "Anne Frank",
     reviewer: "Bookstagram Club",
@@ -1204,6 +1274,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "little-women",
+    genres: ["classic-literature"],
+    themes: ["family", "coming-of-age", "ambition"],
+    moods: ["comforting", "hopeful"],
     bookTitle: "Little Women",
     author: "Louisa May Alcott",
     reviewer: "Bookstagram Club",
@@ -1261,6 +1334,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-alchemist",
+    genres: ["literary-fiction"],
+    themes: ["purpose", "identity"],
+    moods: ["hopeful", "inspiring"],
     bookTitle: "The Alchemist",
     author: "Paulo Coelho",
     reviewer: "Bookstagram Club",
@@ -1318,6 +1394,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-kite-runner",
+    genres: ["literary-fiction"],
+    themes: ["grief", "family", "justice", "resilience"],
+    moods: ["haunting", "hopeful"],
     bookTitle: "The Kite Runner",
     author: "Khaled Hosseini",
     reviewer: "Bookstagram Club",
@@ -1375,6 +1454,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-book-thief",
+    genres: ["historical-fiction", "literary-fiction"],
+    themes: ["war", "grief", "coming-of-age", "family"],
+    moods: ["haunting", "hopeful"],
     bookTitle: "The Book Thief",
     author: "Markus Zusak",
     reviewer: "Bookstagram Club",
@@ -1432,6 +1514,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "slaughterhouse-five",
+    genres: ["science-fiction", "classic-literature"],
+    themes: ["war", "mortality", "grief"],
+    moods: ["funny", "haunting"],
     bookTitle: "Slaughterhouse-Five",
     author: "Kurt Vonnegut",
     reviewer: "Bookstagram Club",
@@ -1489,6 +1574,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-picture-of-dorian-gray",
+    genres: ["gothic", "classic-literature"],
+    themes: ["ambition", "mortality", "identity"],
+    moods: ["haunting", "contemplative"],
     bookTitle: "The Picture of Dorian Gray",
     author: "Oscar Wilde",
     reviewer: "Bookstagram Club",
@@ -1546,6 +1634,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "wuthering-heights",
+    genres: ["gothic", "classic-literature"],
+    themes: ["love", "grief", "class"],
+    moods: ["haunting", "bleak"],
     bookTitle: "Wuthering Heights",
     author: "Emily Brontë",
     reviewer: "Bookstagram Club",
@@ -1603,6 +1694,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "moby-dick",
+    genres: ["classic-literature"],
+    themes: ["ambition", "mortality", "survival"],
+    moods: ["epic", "contemplative"],
     bookTitle: "Moby-Dick",
     author: "Herman Melville",
     reviewer: "Bookstagram Club",
@@ -1660,6 +1754,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "frankenstein",
+    genres: ["gothic", "science-fiction", "classic-literature"],
+    themes: ["ambition", "identity", "mortality"],
+    moods: ["haunting", "contemplative"],
     bookTitle: "Frankenstein",
     author: "Mary Shelley",
     reviewer: "Bookstagram Club",
@@ -1717,6 +1814,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-odyssey",
+    genres: ["classic-literature"],
+    themes: ["survival", "family", "friendship"],
+    moods: ["epic", "propulsive"],
     bookTitle: "The Odyssey",
     author: "Homer",
     reviewer: "Bookstagram Club",
@@ -1774,6 +1874,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-handmaids-tale",
+    genres: ["dystopian", "literary-fiction"],
+    themes: ["power", "freedom", "justice", "identity"],
+    moods: ["bleak", "haunting"],
     bookTitle: "The Handmaid's Tale",
     author: "Margaret Atwood",
     reviewer: "Bookstagram Club",
@@ -1831,6 +1934,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-bell-jar",
+    genres: ["literary-fiction", "classic-literature"],
+    themes: ["mental-health", "identity", "coming-of-age"],
+    moods: ["bleak", "contemplative"],
     bookTitle: "The Bell Jar",
     author: "Sylvia Plath",
     reviewer: "Bookstagram Club",
@@ -1888,6 +1994,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "a-tale-of-two-cities",
+    genres: ["classic-literature", "historical-fiction"],
+    themes: ["justice", "class", "love", "mortality"],
+    moods: ["epic", "haunting"],
     bookTitle: "A Tale of Two Cities",
     author: "Charles Dickens",
     reviewer: "Bookstagram Club",
@@ -1945,6 +2054,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "les-misrables",
+    genres: ["classic-literature", "historical-fiction"],
+    themes: ["justice", "class", "resilience", "love"],
+    moods: ["epic", "hopeful"],
     bookTitle: "Les Misérables",
     author: "Victor Hugo",
     reviewer: "Bookstagram Club",
@@ -2002,6 +2114,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "crime-and-punishment",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["justice", "mental-health", "mortality"],
+    moods: ["bleak", "contemplative"],
     bookTitle: "Crime and Punishment",
     author: "Fyodor Dostoevsky",
     reviewer: "Bookstagram Club",
@@ -2059,6 +2174,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-brothers-karamazov",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["family", "justice", "mortality"],
+    moods: ["contemplative", "epic"],
     bookTitle: "The Brothers Karamazov",
     author: "Fyodor Dostoevsky",
     reviewer: "Bookstagram Club",
@@ -2116,6 +2234,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "anna-karenina",
+    genres: ["classic-literature", "literary-fiction"],
+    themes: ["love", "family", "class"],
+    moods: ["epic", "haunting"],
     bookTitle: "Anna Karenina",
     author: "Leo Tolstoy",
     reviewer: "Bookstagram Club",
@@ -2173,6 +2294,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "war-and-peace",
+    genres: ["classic-literature", "historical-fiction"],
+    themes: ["war", "family", "class", "mortality"],
+    moods: ["epic", "contemplative"],
     bookTitle: "War and Peace",
     author: "Leo Tolstoy",
     reviewer: "Bookstagram Club",
@@ -2230,6 +2354,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "one-hundred-years-of-solitude",
+    genres: ["literary-fiction", "classic-literature"],
+    themes: ["family", "mortality", "power"],
+    moods: ["epic", "haunting"],
     bookTitle: "One Hundred Years of Solitude",
     author: "Gabriel García Márquez",
     reviewer: "Bookstagram Club",
@@ -2287,6 +2414,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "don-quixote",
+    genres: ["classic-literature"],
+    themes: ["identity", "friendship", "purpose"],
+    moods: ["funny", "epic"],
     bookTitle: "Don Quixote",
     author: "Miguel de Cervantes",
     reviewer: "Bookstagram Club",
@@ -2344,6 +2474,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-catch",
+    genres: ["thriller"],
+    themes: ["family", "justice"],
+    moods: ["propulsive"],
     bookTitle: "The Catch",
     author: "T.M. Logan",
     reviewer: "Bookstagram Club",
@@ -2401,6 +2534,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-midnight-library",
+    genres: ["literary-fiction"],
+    themes: ["purpose", "mental-health", "identity"],
+    moods: ["hopeful", "comforting"],
     bookTitle: "The Midnight Library",
     author: "Matt Haig",
     reviewer: "Bookstagram Club",
@@ -2458,6 +2594,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "project-hail-mary",
+    genres: ["science-fiction"],
+    themes: ["survival", "friendship", "purpose"],
+    moods: ["propulsive", "hopeful"],
     bookTitle: "Project Hail Mary",
     author: "Andy Weir",
     reviewer: "Bookstagram Club",
@@ -2515,6 +2654,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "dune",
+    genres: ["science-fiction"],
+    themes: ["power", "ambition", "war", "identity"],
+    moods: ["epic", "propulsive"],
     bookTitle: "Dune",
     author: "Frank Herbert",
     reviewer: "Bookstagram Club",
@@ -2572,6 +2714,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-martian",
+    genres: ["science-fiction"],
+    themes: ["survival", "resilience"],
+    moods: ["funny", "propulsive"],
     bookTitle: "The Martian",
     author: "Andy Weir",
     reviewer: "Bookstagram Club",
@@ -2629,6 +2774,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "sapiens-a-brief-history-of-humankind",
+    genres: ["history"],
+    themes: ["power", "class", "purpose"],
+    moods: ["contemplative", "epic"],
     bookTitle: "Sapiens: A Brief History of Humankind",
     author: "Yuval Noah Harari",
     reviewer: "Bookstagram Club",
@@ -2688,6 +2836,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "educated",
+    genres: ["memoir"],
+    themes: ["family", "identity", "resilience", "class"],
+    moods: ["propulsive", "inspiring"],
     bookTitle: "Educated",
     author: "Tara Westover",
     reviewer: "Bookstagram Club",
@@ -2745,6 +2896,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "becoming",
+    genres: ["memoir"],
+    themes: ["identity", "family", "ambition", "resilience"],
+    moods: ["inspiring", "hopeful"],
     bookTitle: "Becoming",
     author: "Michelle Obama",
     reviewer: "Bookstagram Club",
@@ -2804,6 +2958,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "atomic-habits",
+    genres: ["personal-development"],
+    themes: ["habit-and-discipline", "purpose"],
+    moods: ["inspiring"],
     bookTitle: "Atomic Habits",
     author: "James Clear",
     reviewer: "Bookstagram Club",
@@ -2864,6 +3021,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "thinking-fast-and-slow",
+    genres: ["psychology"],
+    themes: ["identity"],
+    moods: ["contemplative"],
     bookTitle: "Thinking, Fast and Slow",
     author: "Daniel Kahneman",
     reviewer: "Bookstagram Club",
@@ -2923,6 +3083,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-subtle-art-of-not-giving-a-fck",
+    genres: ["personal-development"],
+    themes: ["purpose", "identity", "mental-health"],
+    moods: ["funny", "inspiring"],
     bookTitle: "The Subtle Art of Not Giving a F*ck",
     author: "Mark Manson",
     reviewer: "Bookstagram Club",
@@ -2982,6 +3145,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-four-agreements",
+    genres: ["personal-development"],
+    themes: ["purpose", "identity"],
+    moods: ["contemplative", "hopeful"],
     bookTitle: "The Four Agreements",
     author: "Don Miguel Ruiz",
     reviewer: "Bookstagram Club",
@@ -3042,6 +3208,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-power-of-habit",
+    genres: ["psychology", "personal-development"],
+    themes: ["habit-and-discipline"],
+    moods: ["contemplative", "inspiring"],
     bookTitle: "The Power of Habit",
     author: "Charles Duhigg",
     reviewer: "Bookstagram Club",
@@ -3102,6 +3271,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "quiet",
+    genres: ["psychology"],
+    themes: ["identity"],
+    moods: ["contemplative", "inspiring"],
     bookTitle: "Quiet",
     author: "Susan Cain",
     reviewer: "Bookstagram Club",
@@ -3159,6 +3331,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-7-habits-of-highly-effective-people",
+    genres: ["personal-development", "business"],
+    themes: ["habit-and-discipline", "leadership", "purpose"],
+    moods: ["inspiring"],
     bookTitle: "The 7 Habits of Highly Effective People",
     author: "Stephen R. Covey",
     reviewer: "Bookstagram Club",
@@ -3222,6 +3397,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "rich-dad-poor-dad",
+    genres: ["business", "personal-development"],
+    themes: ["money", "class"],
+    moods: ["inspiring"],
     bookTitle: "Rich Dad Poor Dad",
     author: "Robert T. Kiyosaki",
     reviewer: "Bookstagram Club",
@@ -3280,6 +3458,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "good-to-great",
+    genres: ["business"],
+    themes: ["leadership", "ambition"],
+    moods: ["contemplative"],
     bookTitle: "Good to Great",
     author: "Jim Collins",
     reviewer: "Bookstagram Club",
@@ -3340,6 +3521,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "dare-to-lead",
+    genres: ["business", "personal-development"],
+    themes: ["leadership", "identity"],
+    moods: ["inspiring"],
     bookTitle: "Dare to Lead",
     author: "Brené Brown",
     reviewer: "Bookstagram Club",
@@ -3400,6 +3584,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "grit",
+    genres: ["psychology", "personal-development"],
+    themes: ["habit-and-discipline", "resilience", "ambition"],
+    moods: ["inspiring"],
     bookTitle: "Grit",
     author: "Angela Duckworth",
     reviewer: "Bookstagram Club",
@@ -3463,6 +3650,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "mindset",
+    genres: ["psychology", "personal-development"],
+    themes: ["habit-and-discipline", "identity", "ambition"],
+    moods: ["inspiring", "hopeful"],
     bookTitle: "Mindset",
     author: "Carol S. Dweck",
     reviewer: "Bookstagram Club",
@@ -3522,6 +3712,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "outliers",
+    genres: ["psychology"],
+    themes: ["ambition", "class"],
+    moods: ["contemplative"],
     bookTitle: "Outliers",
     author: "Malcolm Gladwell",
     reviewer: "Bookstagram Club",
@@ -3579,6 +3772,9 @@ export const reviewsData: Review[] = [
   },
   {
     id: "the-tipping-point",
+    genres: ["psychology"],
+    themes: ["power"],
+    moods: ["contemplative"],
     bookTitle: "The Tipping Point",
     author: "Malcolm Gladwell",
     reviewer: "Bookstagram Club",
