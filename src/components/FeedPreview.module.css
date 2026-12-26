@@ -97,6 +97,10 @@
 .phoneWrap {
   display: flex;
   justify-content: center;
+  /* The phone inside is 300px wide, which as a grid item's automatic minimum
+     size became the floor for the whole column. Releasing it lets the phone's
+     own max-width: 100% take over on a narrow screen. */
+  min-width: 0;
 }
 
 /* iPhone-proportioned: 19.5:9, thin uniform bezel, titanium-ish rail. */

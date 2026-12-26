@@ -67,6 +67,9 @@
 .statBox {
   display: flex;
   flex-direction: column;
+  /* Lets the three columns narrow and the labels wrap on a small phone,
+     rather than the row holding the page open at 277px. */
+  min-width: 0;
 }
 
 .statNumber {

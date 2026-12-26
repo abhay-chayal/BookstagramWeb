@@ -57,12 +57,15 @@
 .footerLinks {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--space-md) var(--space-lg);
+  /* A 4rem column gap leaves each phone column barely 120px wide. The wider
+     gap is only worth it once there is room for it. */
+  gap: var(--space-md);
 }
 
 @media (min-width: 768px) {
   .footerLinks {
     grid-template-columns: repeat(4, 1fr);
+    column-gap: var(--space-lg);
   }
 }
 
@@ -70,6 +73,16 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-sm);
+  /* Grid and flex items default to min-width: auto, so a track refuses to go
+     narrower than its longest unbreakable word. The contact email is one
+     27-character word: without this it forced its column to 227px and pushed
+     the whole page 41px wider than the phone screen. */
+  min-width: 0;
+}
+
+/* Lets that email break across lines instead of setting the column's floor. */
+.linkGroup a {
+  overflow-wrap: anywhere;
 }
 
 .linkGroup h4 {

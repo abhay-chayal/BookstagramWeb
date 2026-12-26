@@ -11,7 +11,7 @@
 }
 
 .headerTitle {
-  font-size: 4rem;
+  font-size: clamp(2.25rem, 9vw, 4rem);
   margin-bottom: var(--space-sm);
   color: var(--color-primary-navy);
 }

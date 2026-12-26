@@ -253,6 +253,9 @@
 .floatingBarInfo {
   display: flex;
   flex-direction: column;
+  /* Lets the title give way to the button on a narrow screen instead of the
+     pair of them pushing the bar wider than the phone. */
+  min-width: 0;
 }
 
 .floatingBarTitle {
@@ -263,12 +266,15 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 250px;
+  max-width: 100%;
 }
 
 .floatingBarAuthor {
   color: rgba(255, 255, 255, 0.6);
   font-size: 0.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .floatingBuyButton {
@@ -281,6 +287,7 @@
   transition: all var(--transition-normal);
   white-space: nowrap;
   box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
 }
 
 .floatingBuyButton:hover {

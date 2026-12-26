@@ -99,7 +99,7 @@
 }
 
 .featuredContent {
-  padding: var(--space-xl);
+  padding: clamp(1.75rem, 8vw, 8rem);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -218,6 +218,12 @@
   overflow-x: auto;
   padding-bottom: 4px;
   scrollbar-width: thin;
+  /* The strip is meant to scroll, but as a flex item it was sizing itself to
+     all eight pills at once - 1227px on a 375px phone, which dragged the
+     whole page sideways with it. min-width alone does not hold it back here;
+     the explicit cap does. */
+  min-width: 0;
+  max-width: 100%;
 }
 
 .categoryPill {

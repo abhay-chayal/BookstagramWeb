@@ -64,7 +64,7 @@ export default function Home() {
 
       {/* How We Get Your Book Seen */}
       <section className={styles.pillars}>
-        <div className={`container ${styles.sectionContainer}`}>
+        <div className="container">
           <FadeIn direction="up">
             <div className={styles.sectionHeader}>
               <h2 className="text-gradient">How We Get Your Book Seen</h2>
@@ -142,7 +142,7 @@ export default function Home() {
 
       {/* Why Authors Work With Us */}
       <section className={styles.testimonials}>
-        <div className={`container ${styles.sectionContainer}`}>
+        <div className="container">
           <FadeIn direction="up">
             <div className={styles.sectionHeader}>
               <h2>Why Authors Work With Us</h2>
@@ -184,7 +184,7 @@ export default function Home() {
 
       {/* From the Journal */}
       <section className={styles.journalSection}>
-        <div className={`container ${styles.sectionContainer}`}>
+        <div className="container">
           <FadeIn direction="up">
             <div className={styles.journalHeader}>
               <div>
@@ -232,7 +232,7 @@ export default function Home() {
 
       {/* The Newsletter Subscription Banner */}
       <section className={styles.newsletterBanner}>
-        <div className={`container ${styles.sectionContainer}`}>
+        <div className="container">
           <FadeIn direction="up">
             <div className={styles.newsletterCardBox}>
               <span className={styles.newsletterCardEyebrow}>Weekly Dispatch</span>

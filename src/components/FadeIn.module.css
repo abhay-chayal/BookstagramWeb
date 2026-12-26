@@ -25,6 +25,19 @@
   transform: none;
 }
 
+/*
+ * A phone layout is full-bleed, so an element waiting 40px to the right is
+ * 40px of real sideways scroll until it reveals - invisible content the page
+ * can still be dragged into. The sideways slide is a wide-screen flourish
+ * anyway; small screens get the same reveal vertically.
+ */
+@media (max-width: 768px) {
+  .left,
+  .right {
+    transform: translateY(40px);
+  }
+}
+
 .visible {
   opacity: 1;
   transform: none;

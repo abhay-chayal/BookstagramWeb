@@ -455,7 +455,9 @@
   background: linear-gradient(135deg, #1C2530 0%, #2A3F5C 100%);
   color: #ffffff;
   border-radius: var(--radius-2xl);
-  padding: var(--space-xl) var(--space-lg);
+  /* 4rem of side padding is most of a small phone's width: inside a card
+     that is already 257px wide it left only 207px for a 258px button. */
+  padding: clamp(2.5rem, 12vw, 8rem) clamp(1.25rem, 6vw, 4rem);
   text-align: center;
   box-shadow: var(--shadow-lg);
   border: 1px solid rgba(200, 155, 123, 0.25);
@@ -496,8 +498,9 @@
   gap: 10px;
   background: linear-gradient(135deg, #996540 0%, #8A5A39 100%);
   color: #ffffff !important;
-  padding: 14px 34px;
+  padding: 14px clamp(18px, 6vw, 34px);
   border-radius: var(--radius-full);
+  max-width: 100%;
   font-size: 1rem;
   font-weight: 700;
   text-decoration: none;

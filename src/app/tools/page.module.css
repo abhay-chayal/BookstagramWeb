@@ -36,7 +36,7 @@
   padding: 0;
   display: grid;
   gap: var(--space-md);
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
 }
 
 .item {
