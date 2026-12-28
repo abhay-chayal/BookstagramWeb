@@ -17,10 +17,26 @@ export interface Review {
   themes: Theme[];
   moods: Mood[];
   bookTitle: string;
+  /**
+   * The title in the book's own script, where that is not the Latin alphabet.
+   * Shown under the heading, never in place of it, so the page still matches
+   * how an English-language reader would search for the book.
+   */
+  originalTitle?: string;
+  /** Only set it when the book is not in English; English is the assumption. */
+  language?: string;
   author: string;
   reviewer: string;
   /** Leave out until someone has read the book; no badge or schema rating is shown. */
   rating?: string;
+  /**
+   * Overrides for the title and description this page would otherwise build
+   * from the review itself. Set them only when the generated pair is wrong
+   * for a particular book; the generator is the better default everywhere
+   * else, because it is tuned against what Search Console actually shows.
+   */
+  seoTitle?: string;
+  seoDescription?: string;
   coverImage: string;
   amazonLink: string;
   /** True for books we ran an actual campaign for, as opposed to the
@@ -3834,5 +3850,43 @@ export const reviewsData: Review[] = [
           ]
       }
     ]
-  }
+  },
+  {
+    id: "anaganaga-o-nanna",
+    // No shelf matches these tags yet, so the book is reachable from the
+    // reviews index and the "read next" block rather than from /shelves.
+    // That is the taxonomy working as intended: a genre invented for one
+    // book is a note, not a tag.
+    genres: ["literary-fiction"],
+    themes: ["family", "love"],
+    moods: ["contemplative"],
+    bookTitle: "Anaganaga O Nanna",
+    originalTitle: "\u0c05\u0c28\u0c17\u0c28\u0c17\u0c3e \u0c13 \u0c28\u0c3e\u0c28\u0c4d\u0c28",
+    language: "Telugu",
+    author: "Malladi Venkata Krishna Murthy",
+    reviewer: "Bookstagram Club",
+    coverImage: "/images/books/anaganaga-o-nanna.webp",
+    amazonLink: "https://www.telugubooks.in/products/anaganaga-o-nanna",
+    seoTitle: "Anaganaga O Nanna by Malladi | Bookstagram Club",
+    seoDescription:
+      "A Telugu family novel about a father's love and sacrifice. See why Bookstagram Club recommends Anaganaga O Nanna.",
+    sections: [
+      {
+        title: "Introduction",
+        type: "text",
+        content: [
+          "Some fathers never say \u201cI love you\u201d. They show it in what they give up.",
+          "Anaganaga O Nanna is a Telugu family novel about that kind of love, and the bond between a father and his children."
+        ]
+      },
+      {
+        title: "Who It Is For",
+        type: "list",
+        content: [
+          "**Read it if:** you want an emotional family story, or a book to share with your Nanna.",
+          "**Listen with it:** \u201cKanipinche Daivam Nuve Nanna\u201d by Naveen Kesani."
+        ]
+      }
+    ]
+  },
 ];

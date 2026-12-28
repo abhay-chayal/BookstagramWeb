@@ -408,3 +408,20 @@
   color: var(--color-accent-text);
   font-weight: 600;
 }
+
+/* Title in the book's own script, under the English heading.
+   Inter and Playfair carry no Telugu glyphs, so without an explicit fallback
+   the browser picks whatever it likes per glyph and the line can land in a
+   different face from the rest of the page. Name the Telugu faces that ship
+   with Windows, macOS, Android and Linux, in that order. */
+.originalTitle {
+  margin: 0.4rem 0 0;
+  font-family: "Nirmala UI", Gautami, "Telugu MN", "Telugu Sangam MN",
+    "Noto Sans Telugu", "Noto Serif Telugu", "Pothana2000", sans-serif;
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+  line-height: 1.6;
+  color: var(--color-text-muted, rgba(28, 37, 48, 0.68));
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}

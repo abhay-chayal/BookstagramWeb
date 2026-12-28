@@ -36,6 +36,35 @@ function clip(text: string, max: number): string {
   return `${cut.slice(0, lastSpace > 0 ? lastSpace : max).replace(/[,;:.\u2014-]+$/, "")}…`;
 }
 
+/**
+ * The buy link is an Amazon URL for all but a few books, and the button said
+ * so in fixed text. Anaganaga O Nanna is sold on telugubooks.in, where a
+ * button reading "Buy on Amazon" sends the reader somewhere they were not
+ * promised. Name the shop we are actually linking to.
+ */
+/**
+ * BCP-47 code for the `lang` attribute on the original-script title, so
+ * screen readers and the browser's font matching treat it as that language
+ * rather than as English. Returns undefined for anything unmapped: a wrong
+ * code is worse than none, because it makes a reader announce the line in
+ * the wrong voice.
+ */
+const LANGUAGE_TAGS: Record<string, string> = {
+  Telugu: "te",
+};
+
+function buyButtonLabel(url: string): string {
+  let host = "";
+  try {
+    host = new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "Buy the Book";
+  }
+  if (/(^|\.)(amazon\.|a\.co$)/.test(host)) return "Buy on Amazon";
+  if (host === "telugubooks.in") return "Buy on TeluguBooks";
+  return "Buy the Book";
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const review = reviewsData.find((r) => r.id === slug);
@@ -68,15 +97,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     `${mainTitle} by ${review.author} — Review`,
     `${mainTitle} — ${suffix}`,
   ];
-  const title = candidates.find((c) => c.length <= 62) ?? candidates[candidates.length - 1];
+  const generatedTitle =
+    candidates.find((c) => c.length <= 62) ?? candidates[candidates.length - 1];
+
+  // A book may carry its own pair; see the note on seoTitle in reviews.ts.
+  const title = review.seoTitle ?? generatedTitle;
+  const metaDescription = review.seoDescription ?? description;
 
   return {
     alternates: { canonical: `/reviews/${slug}` },
     title: { absolute: title },
-    description,
+    description: metaDescription,
     openGraph: {
       title,
-      description,
+      description: metaDescription,
       images: [{ url: review.coverImage }],
     },
   };
@@ -90,6 +124,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
     notFound();
   }
 
+  const buyLabel = buyButtonLabel(review.amazonLink);
   const similar = getSimilarBooks(review.id, 3);
   const shelves = getShelvesForBook(review.id);
 
@@ -193,9 +228,23 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
 
           <StaggeredText text={review.bookTitle} as="h1" className={styles.title} />
 
+          {review.originalTitle && (
+            <FadeIn direction="up" delay={0.3}>
+              <p
+                className={styles.originalTitle}
+                lang={review.language ? LANGUAGE_TAGS[review.language] : undefined}
+              >
+                {review.originalTitle}
+              </p>
+            </FadeIn>
+          )}
+
           <FadeIn direction="up" delay={0.4}>
             <div className={styles.badges}>
               <div className={styles.badge}>By {review.author}</div>
+              {review.language && (
+                <div className={styles.badge}>{review.language}</div>
+              )}
               {review.rating && (
                 <div className={styles.badge}>
                   <span className={styles.badgeStar}>★</span> {review.rating}
@@ -316,7 +365,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
             rel="noopener noreferrer"
             className={styles.floatingBuyButton}
           >
-            Buy on Amazon
+            {buyLabel}
           </a>
         </div>
       </FadeIn>
