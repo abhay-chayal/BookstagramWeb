@@ -3236,6 +3236,198 @@ earn the ending rather than skipping the hard part.
       "Six books to read after The Midnight Library, split into the comforting ones and the honest ones. Each one reviewed in full.",
     relatedArticleSlugs: ["books-like-educated","comfort-reads-for-burnout-recovery"],
   },
+
+  // 37. READING LIST (year-end / new year challenge)
+  {
+    id: "art-037",
+    slug: "2027-reading-challenge",
+    title: "The 2027 Reading Challenge: 12 Books, One a Month",
+    subtitle:
+      "Twelve prompts you can actually finish, each with two books we have reviewed in full, so you never lose a week deciding what to read.",
+    excerpt:
+      "A reading challenge built for people who have abandoned reading challenges. Twelve monthly prompts, twenty-four suggested books, every one of them reviewed here in full.",
+    content: `
+Most reading challenges fail in the same place. Not in January, when you are
+still enthusiastic, but somewhere in late February, when the book you picked
+for the "read a 700-page classic" prompt is still on page 40 and you have
+stopped reading anything at all rather than admit it.
+
+So this one is twelve books. One a month. That is a book every four weeks,
+which most people can actually do, and finishing twelve feels considerably
+better than abandoning fifty-two.
+
+The other thing that goes wrong with these lists is that they give you a
+prompt and leave you to find the book. "Read something in translation" is not
+help, it is homework. So every prompt below comes with two books we have
+reviewed in full, and you can read our review before you commit a month to
+one of them.
+
+You do not have to take our suggestions. The prompt is the point; the books
+are there so you never lose a week deciding.
+
+## January — Something short enough to actually finish
+
+Start with a win. January is when resolutions die, and nothing kills a
+reading year faster than beginning with a doorstop. Pick something under two
+hundred pages and get one finished book on the board before the month is out.
+
+- **[Animal Farm](/reviews/animal-farm)** — about a hundred pages, and it
+  will stay with you for considerably longer than it takes to read.
+- **[The Alchemist](/reviews/the-alchemist)** — short, plain, and either
+  exactly what you need or far too neat. Readers divide sharply.
+
+## February — A book about a family, not a romance
+
+Everything in February is about falling in love. The more interesting subject
+is the people you did not choose and cannot leave.
+
+- **[Little Women](/reviews/little-women)** — sisters, a household, small
+  stakes taken seriously. It is not a lesser book for being gentle.
+- **[Anaganaga O Nanna](/reviews/anaganaga-o-nanna)** — a Telugu novel about
+  a father's love and what he gives up. If you read Telugu, or have a Nanna
+  who does, this is the one to share.
+
+## March — Something not originally written in English
+
+Roughly three per cent of books published in English are translations, which
+means most readers spend their whole lives inside one literary tradition
+without ever deciding to.
+
+- **[One Hundred Years of Solitude](/reviews/one-hundred-years-of-solitude)**
+  — the one people mean when they say a book changed how they read.
+- **[Crime and Punishment](/reviews/crime-and-punishment)** — a man commits a
+  murder in the first fifty pages and spends four hundred more being
+  interrogated by his own conscience.
+
+## April — A memoir by someone whose life looks nothing like yours
+
+The whole value of the form is the part you cannot imagine from where you are
+standing.
+
+- **[Educated](/reviews/educated)** — the price of leaving the family you
+  were born into, charged in a currency you cannot get back.
+- **[Infectious Injustice](/reviews/infectious-injustice)** — a first-hand
+  account of going up against institutional corruption, and being worn down
+  by the process. Less polished than Educated, and in places that is the
+  recommendation.
+
+More of these on our [memoirs shelf](/shelves/memoirs-and-true-stories).
+
+## May — Something you were made to read at school
+
+You were fourteen and it was homework. It is a different book now, and the
+rereading is the point: the adults come into focus and the children stop
+being the whole story.
+
+- **[To Kill a Mockingbird](/reviews/to-kill-a-mockingbird)** — read as a
+  courtroom novel at school. It is at least half a book about a hot summer
+  and a street.
+- **[The Great Gatsby](/reviews/the-great-gatsby)** — almost nobody gets this
+  one at sixteen. Almost everybody gets it at thirty.
+
+## June — A book that will make you laugh
+
+Reading challenges have a bias towards the improving and the bleak. Correct
+it deliberately or you will quietly stop reading in July.
+
+- **[The Martian](/reviews/the-martian)** — one man, a great many problems,
+  solved cheerfully.
+- **[Catch-22](/reviews/catch-22)** — very funny, and the funniness is how it
+  gets the horror past your defences.
+
+## July — The long one you keep putting off
+
+You have more daylight and fewer obligations. Use them on the book you have
+been meaning to read for a decade.
+
+- **[War and Peace](/reviews/war-and-peace)** — far more readable than its
+  reputation. The reputation is the only hard part.
+- **[The Lord of the Rings](/reviews/the-lord-of-the-rings)** — Tolkien built
+  the languages before the story, and you can feel it on every page.
+
+## August — A book about how people actually work
+
+Not self-improvement. Research about why we do the things we do.
+
+- **[Thinking, Fast and Slow](/reviews/thinking-fast-and-slow)** — the one
+  that explains why your confident judgements are confident rather than
+  correct.
+- **[Quiet](/reviews/quiet)** — on introversion, and worth reading whichever
+  side of it you fall.
+
+The rest are on our
+[books that explain people shelf](/shelves/books-that-explain-people).
+
+## September — A writer nobody has told you to read
+
+Every book on a bestseller table arrived there because something pushed it.
+Pick one that nothing pushed.
+
+- **[Frankenstein](/reviews/frankenstein)** — written by a twenty-year-old,
+  and the ancestor of most science fiction since.
+- **[Beyond the Rumors](/reviews/beyond-the-rumors)** — a debut novel about
+  what remains after a childhood is quietly broken, and what it takes to
+  become someone new.
+
+## October — Something that will unsettle you
+
+The month has a mood. Use it.
+
+- **[Wuthering Heights](/reviews/wuthering-heights)** — not a romance,
+  whatever you were told. A book about two people who are bad for everyone,
+  including each other.
+- **[The Picture of Dorian Gray](/reviews/the-picture-of-dorian-gray)** — a
+  man gets exactly what he asks for.
+
+More on the [gothic shelf](/shelves/gothic-novels).
+
+## November — A book about money, work or ambition
+
+The end of the year is when people start thinking about the next one. Read
+something that sharpens the thinking rather than just motivating it.
+
+- **[Atomic Habits](/reviews/atomic-habits)** — the practical one, and the
+  rare book in this category whose advice survives contact with a real week.
+- **[Outliers](/reviews/outliers)** — on how much of success was never the
+  person. Argued over since publication, which the review goes into.
+
+## December — A book you can give away when you have finished
+
+End the year by passing one on. It is the only prompt on this list with a
+second person in it.
+
+- **[The Midnight Library](/reviews/the-midnight-library)** — about regret
+  and the lives you did not choose. Comforting, and honest about being
+  comforting.
+- **[The Hobbit](/reviews/the-hobbit)** — a comfortable person goes out of
+  the door. Works at any age, which is what makes it a good gift.
+
+## If you want to swap a month out
+
+Nothing here is fixed. The twelve prompts are the structure; the books are
+suggestions from the sixty-three we have reviewed, and you can browse the
+whole lot by how they feel rather than by title on [the shelves](/shelves).
+
+One piece of advice that is worth more than any prompt on this list: if you
+are a hundred pages into a book and not enjoying it, put it down. A reading
+challenge you resent is not a reading challenge, it is a chore with a
+spreadsheet. Twelve finished books you liked beats twelve you endured, and
+nobody is marking this.
+`,
+    coverImage: "/images/stock/u-1544716278-ca5e3f4abd8c-1200.jpg",
+    category: "reading-lists",
+    tags: ["Reading Challenge", "Reading Lists", "2027", "What to Read Next"],
+    authorName: "Abhay",
+    authorRole: "Head Strategist",
+    publishedAt: "2026-12-28",
+    readingTimeMinutes: 6,
+    isFeatured: true,
+    status: "published",
+    seoTitle: "The 2027 Reading Challenge: 12 Books",
+    seoDescription:
+      "Twelve monthly prompts for 2027, each with two books reviewed in full. A reading challenge built to be finished, not abandoned in February.",
+    relatedArticleSlugs: ["books-like-dune", "comfort-reads-for-burnout-recovery", "books-like-the-midnight-library"],
+  },
 ];
 
 /**
